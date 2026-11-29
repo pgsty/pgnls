@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postgres (PostgreSQL) 18\n"
 "Report-Msgid-Bugs-To: pgsql-bugs@lists.postgresql.org\n"
-"POT-Creation-Date: 2026-11-24 03:06+0000\n"
+"POT-Creation-Date: 2026-11-28 22:32+0000\n"
 "PO-Revision-Date: 2026-11-24 11:24+0800\n"
 "Last-Translator: Ruohang Feng <rh@vonng.com>\n"
 "Language-Team: Chinese (Traditional) <pgsql-translators@postgresql.org>\n"
@@ -110,9 +110,9 @@ msgstr "無法開啟檔案 \"%s\" 以讀取: %m"
 #: replication/logical/origin.c:768 replication/logical/origin.c:804
 #: replication/logical/reorderbuffer.c:5508
 #: replication/logical/snapbuild.c:1991 replication/slot.c:2556
-#: replication/slot.c:2597 replication/walsender.c:646
+#: replication/slot.c:2597 replication/walsender.c:647
 #: storage/file/buffile.c:470 storage/file/copydir.c:201
-#: utils/adt/genfile.c:197 utils/adt/misc.c:1028 utils/cache/relmapper.c:829
+#: utils/adt/genfile.c:197 utils/adt/misc.c:1022 utils/cache/relmapper.c:829
 #, c-format
 msgid "could not read file \"%s\": %m"
 msgstr "無法讀取檔案 \"%s\": %m"
@@ -125,7 +125,7 @@ msgstr "無法讀取檔案 \"%s\": %m"
 #: access/transam/xlog.c:3479 access/transam/xlog.c:4370
 #: replication/logical/origin.c:773 replication/logical/origin.c:812
 #: replication/logical/snapbuild.c:1996 replication/slot.c:2560
-#: replication/slot.c:2601 replication/walsender.c:651
+#: replication/slot.c:2601 replication/walsender.c:652
 #: utils/cache/relmapper.c:833
 #, c-format
 msgid "could not read file \"%s\": read %d of %zu"
@@ -146,7 +146,7 @@ msgstr "無法讀取檔案 \"%1$s\": 應讀取 %3$zu，實際讀取 %2$d"
 #: replication/logical/origin.c:706 replication/logical/origin.c:845
 #: replication/logical/reorderbuffer.c:5560
 #: replication/logical/snapbuild.c:1736 replication/logical/snapbuild.c:1862
-#: replication/slot.c:2442 replication/slot.c:2608 replication/walsender.c:661
+#: replication/slot.c:2442 replication/slot.c:2608 replication/walsender.c:662
 #: storage/file/copydir.c:224 storage/file/copydir.c:229
 #: storage/file/copydir.c:284 storage/file/copydir.c:289 storage/file/fd.c:831
 #: storage/file/fd.c:3821 storage/file/fd.c:3927 utils/cache/relmapper.c:841
@@ -188,13 +188,13 @@ msgstr ""
 #: access/transam/xlogrecovery.c:4329 access/transam/xlogrecovery.c:4430
 #: access/transam/xlogutils.c:849 backup/basebackup.c:563
 #: backup/basebackup.c:1616 backup/walsummary.c:220 libpq/hba.c:626
-#: postmaster/syslogger.c:1512 postmaster/walsummarizer.c:1632
+#: postmaster/syslogger.c:1515 postmaster/walsummarizer.c:1632
 #: replication/logical/origin.c:758 replication/logical/reorderbuffer.c:4161
 #: replication/logical/reorderbuffer.c:4715
 #: replication/logical/reorderbuffer.c:5488
 #: replication/logical/snapbuild.c:1691 replication/logical/snapbuild.c:1803
-#: replication/slot.c:2528 replication/walsender.c:619
-#: replication/walsender.c:3135 storage/file/copydir.c:167
+#: replication/slot.c:2528 replication/walsender.c:620
+#: replication/walsender.c:3137 storage/file/copydir.c:167
 #: storage/file/copydir.c:255 storage/file/fd.c:806 storage/file/fd.c:3578
 #: storage/file/fd.c:3808 storage/file/fd.c:3898 storage/smgr/md.c:686
 #: utils/cache/relmapper.c:818 utils/cache/relmapper.c:935
@@ -211,8 +211,8 @@ msgstr "無法開啟檔案 \"%s\": %m"
 #: access/transam/xlog.c:9334 access/transam/xlogfuncs.c:699
 #: backup/basebackup_server.c:173 backup/basebackup_server.c:266
 #: backup/walsummary.c:304 postmaster/postmaster.c:4101
-#: postmaster/syslogger.c:1523 postmaster/syslogger.c:1536
-#: postmaster/syslogger.c:1549 utils/cache/relmapper.c:947
+#: postmaster/syslogger.c:1526 postmaster/syslogger.c:1539
+#: postmaster/syslogger.c:1552 utils/cache/relmapper.c:947
 #, c-format
 msgid "could not write file \"%s\": %m"
 msgstr "無法寫入檔案 \"%s\": %m"
@@ -269,12 +269,12 @@ msgstr "無法對檔案 \"%s\" 執行 fsync: %m"
 #: postmaster/bgworker.c:1023 postmaster/postmaster.c:3571
 #: postmaster/walsummarizer.c:1038
 #: replication/libpqwalreceiver/libpqwalreceiver.c:397
-#: replication/logical/logical.c:305 replication/walsender.c:828
+#: replication/logical/logical.c:305 replication/walsender.c:829
 #: storage/buffer/localbuf.c:753 storage/file/fd.c:915 storage/file/fd.c:1450
 #: storage/file/fd.c:1611 storage/file/fd.c:2595 storage/ipc/procarray.c:1465
 #: storage/ipc/procarray.c:2217 storage/ipc/procarray.c:2231
 #: storage/ipc/procarray.c:2740 storage/ipc/procarray.c:3449
-#: utils/activity/pgstat_shmem.c:538 utils/adt/pg_locale.c:517
+#: utils/activity/pgstat_shmem.c:553 utils/adt/pg_locale.c:517
 #: utils/adt/pg_locale.c:591 utils/adt/pg_locale_icu.c:358
 #: utils/adt/pg_locale_libc.c:207 utils/adt/pg_locale_libc.c:302
 #: utils/adt/pg_locale_libc.c:390 utils/fmgr/dfmgr.c:234
@@ -416,7 +416,7 @@ msgstr "無法同步檔案 \"%s\" 所在的檔案系統: %m"
 #: replication/logical/snapbuild.c:1586 replication/logical/snapbuild.c:2113
 #: storage/file/fd.c:1975 storage/file/fd.c:2063 storage/file/fd.c:3632
 #: utils/adt/dbsize.c:105 utils/adt/dbsize.c:266 utils/adt/dbsize.c:355
-#: utils/adt/genfile.c:437 utils/adt/genfile.c:612 utils/adt/misc.c:340
+#: utils/adt/genfile.c:437 utils/adt/genfile.c:612 utils/adt/misc.c:338
 #, c-format
 msgid "could not stat file \"%s\": %m"
 msgstr "無法取得檔案 \"%s\" 的狀態: %m"
@@ -431,7 +431,7 @@ msgstr "此建置版本不支援同步方法 \"%s\""
 #: ../common/file_utils.c:156 ../common/file_utils.c:304
 #: ../common/pgfnames.c:48 ../common/rmtree.c:63 commands/tablespace.c:735
 #: commands/tablespace.c:745 postmaster/postmaster.c:1496
-#: storage/file/fd.c:3000 storage/file/reinit.c:126 utils/adt/misc.c:256
+#: storage/file/fd.c:3000 storage/file/reinit.c:126 utils/adt/misc.c:254
 #: utils/misc/tzparser.c:340
 #, c-format
 msgid "could not open directory \"%s\": %m"
@@ -450,7 +450,7 @@ msgstr "無法讀取目錄 \"%s\": %m"
 # postmaster/pgarch.c:597
 #: ../common/file_utils.c:520 access/transam/twophase.c:1798
 #: access/transam/xlogarchive.c:389 postmaster/pgarch.c:836
-#: postmaster/syslogger.c:1560 replication/logical/snapbuild.c:1748
+#: postmaster/syslogger.c:1563 replication/logical/snapbuild.c:1748
 #: replication/slot.c:1037 replication/slot.c:2309 replication/slot.c:2458
 #: storage/file/fd.c:841 utils/time/snapmgr.c:1313
 #, c-format
@@ -823,7 +823,7 @@ msgstr "無法從子行程取得結束碼: 錯誤碼 %lu"
 #: access/transam/twophase.c:1718 access/transam/twophase.c:1922
 #: access/transam/xlogarchive.c:119 access/transam/xlogarchive.c:399
 #: backup/walsummary.c:254 postmaster/postmaster.c:1069
-#: postmaster/syslogger.c:1489 replication/logical/origin.c:614
+#: postmaster/syslogger.c:1492 replication/logical/origin.c:614
 #: replication/logical/reorderbuffer.c:4983
 #: replication/logical/snapbuild.c:1629 replication/logical/snapbuild.c:2085
 #: replication/slot.c:2512 storage/file/fd.c:881 storage/file/fd.c:3446
@@ -1006,13 +1006,13 @@ msgstr "無法取得群組 PowerUsers 的 SID: 錯誤碼 %lu\n"
 msgid "could not check access token membership: error code %lu\n"
 msgstr "無法檢查存取權杖的成員資格: 錯誤碼 %lu\n"
 
-#: access/brin/brin.c:414
+#: access/brin/brin.c:420
 #, c-format
 msgid "request for BRIN range summarization for index \"%s\" page %u was not recorded"
 msgstr "未記錄索引 \"%s\" 對頁面 %u 所在範圍的 BRIN 摘要產生請求"
 
 # access/transam/xlog.c:4178
-#: access/brin/brin.c:1397 access/brin/brin.c:1504 access/gin/ginfast.c:1043
+#: access/brin/brin.c:1403 access/brin/brin.c:1510 access/gin/ginfast.c:1043
 #: access/transam/xlogfuncs.c:184 access/transam/xlogfuncs.c:209
 #: access/transam/xlogfuncs.c:242 access/transam/xlogfuncs.c:281
 #: access/transam/xlogfuncs.c:302 access/transam/xlogfuncs.c:323
@@ -1023,13 +1023,13 @@ msgstr "未記錄索引 \"%s\" 對頁面 %u 所在範圍的 BRIN 摘要產生請
 msgid "recovery is in progress"
 msgstr "進行復原中"
 
-#: access/brin/brin.c:1398 access/brin/brin.c:1505
+#: access/brin/brin.c:1404 access/brin/brin.c:1511
 #, c-format
 msgid "BRIN control functions cannot be executed during recovery."
 msgstr "復原期間不能執行 BRIN 控制函式。"
 
 # fe-exec.c:1922
-#: access/brin/brin.c:1403 access/brin/brin.c:1510
+#: access/brin/brin.c:1409 access/brin/brin.c:1516
 #, c-format
 msgid "block number out of range: %<PRId64>"
 msgstr "區塊編號超出範圍: %<PRId64>"
@@ -1037,18 +1037,18 @@ msgstr "區塊編號超出範圍: %<PRId64>"
 # access/index/indexam.c:139 access/index/indexam.c:164
 # access/index/indexam.c:189 commands/comment.c:327 commands/indexcmds.c:873
 # commands/indexcmds.c:903 tcop/utility.c:93
-#: access/brin/brin.c:1447 access/brin/brin.c:1536
+#: access/brin/brin.c:1453 access/brin/brin.c:1542
 #, c-format
 msgid "\"%s\" is not a BRIN index"
 msgstr "\"%s\" 不是 BRIN 索引"
 
-#: access/brin/brin.c:1463 access/brin/brin.c:1552
+#: access/brin/brin.c:1469 access/brin/brin.c:1558
 #, c-format
 msgid "could not open parent table of index \"%s\""
 msgstr "無法開啟索引 \"%s\" 的所屬資料表"
 
 # access/hash/hashutil.c:127
-#: access/brin/brin.c:1472 access/brin/brin.c:1568 access/gin/ginfast.c:1088
+#: access/brin/brin.c:1478 access/brin/brin.c:1574 access/gin/ginfast.c:1088
 #: parser/parse_utilcmd.c:2468
 #, c-format
 msgid "index \"%s\" is not valid"
@@ -1387,7 +1387,7 @@ msgid "failed to re-find tuple within index \"%s\""
 msgstr "無法在索引 \"%s\" 中重新找到元組"
 
 # utils/adt/arrayfuncs.c:2731
-#: access/gin/gininsert.c:1310 access/gin/ginutil.c:152
+#: access/gin/gininsert.c:1319 access/gin/ginutil.c:152
 #: executor/execExpr.c:2251 utils/adt/array_userfuncs.c:1979
 #: utils/adt/arrayfuncs.c:4062 utils/adt/arrayfuncs.c:6767
 #: utils/adt/rowtypes.c:974 utils/sort/tuplesortvariants.c:646
@@ -1492,7 +1492,7 @@ msgstr "無法判斷字串雜湊使用何種定序"
 
 #: access/hash/hashfunc.c:281 access/hash/hashfunc.c:336 catalog/heap.c:722
 #: catalog/heap.c:728 catalog/heap.c:734 commands/createas.c:203
-#: commands/createas.c:515 commands/indexcmds.c:2111 commands/tablecmds.c:20747
+#: commands/createas.c:515 commands/indexcmds.c:2111 commands/tablecmds.c:20717
 #: commands/view.c:80 regex/regc_pg_locale.c:242 utils/adt/formatting.c:1658
 #: utils/adt/formatting.c:1722 utils/adt/formatting.c:1786
 #: utils/adt/formatting.c:1850 utils/adt/like.c:163 utils/adt/like.c:194
@@ -1927,7 +1927,7 @@ msgstr "索引 \"%s\" 正在重建，不能存取"
 # commands/indexcmds.c:903 tcop/utility.c:93
 #: access/index/indexam.c:203 catalog/objectaddress.c:1361
 #: commands/indexcmds.c:3037 commands/tablecmds.c:288 commands/tablecmds.c:312
-#: commands/tablecmds.c:20426 commands/tablecmds.c:22368
+#: commands/tablecmds.c:20396 commands/tablecmds.c:22338
 #, c-format
 msgid "\"%s\" is not an index"
 msgstr "\"%s\" 不是索引"
@@ -2547,7 +2547,7 @@ msgstr "計算得到的 CRC 檢查碼與檔案 \"%s\" 中儲存的值不相符"
 
 #: access/transam/twophase.c:1421 access/transam/xlogrecovery.c:586
 #: postmaster/walsummarizer.c:1039 replication/logical/logical.c:306
-#: replication/walsender.c:829
+#: replication/walsender.c:830
 #, c-format
 msgid "Failed while allocating a WAL reading processor."
 msgstr "配置 WAL 讀取處理器時失敗。"
@@ -2838,7 +2838,7 @@ msgid "could not write to log file \"%s\" at offset %u, length %zu: %m"
 msgstr "無法向日誌檔 \"%s\" 位移 %u 處寫入長度為 %zu 的資料: %m"
 
 #: access/transam/xlog.c:3736 access/transam/xlogutils.c:844
-#: postmaster/walsummarizer.c:1646 replication/walsender.c:3129
+#: postmaster/walsummarizer.c:1646 replication/walsender.c:3131
 #, c-format
 msgid "requested WAL segment %s has already been removed"
 msgstr "要求的 WAL 片段 %s 已被刪除"
@@ -3233,12 +3233,12 @@ msgid "This means that the backup being taken on the standby is corrupt and shou
 msgstr "這意味著正在待命伺服器上製作的備份已損毀，不宜使用。在主伺服器上啟用 \"full_page_writes\" 並執行 CHECKPOINT，然後重試線上備份。"
 
 # commands/tablespace.c:355 commands/tablespace.c:984
-#: access/transam/xlog.c:9060 backup/basebackup.c:1431 utils/adt/misc.c:354
+#: access/transam/xlog.c:9060 backup/basebackup.c:1431 utils/adt/misc.c:352
 #, c-format
 msgid "could not read symbolic link \"%s\": %m"
 msgstr "無法讀取符號連結 \"%s\": %m"
 
-#: access/transam/xlog.c:9067 backup/basebackup.c:1436 utils/adt/misc.c:359
+#: access/transam/xlog.c:9067 backup/basebackup.c:1436 utils/adt/misc.c:357
 #, c-format
 msgid "symbolic link \"%s\" target is too long"
 msgstr "符號連結 \"%s\" 的目標太長"
@@ -4135,7 +4135,7 @@ msgstr "您可以在完成必要的組態變更後重新啟動伺服器。"
 #: access/transam/xlogrecovery.c:4841 access/transam/xlogrecovery.c:4843
 #: catalog/dependency.c:1155 catalog/dependency.c:1162
 #: catalog/dependency.c:1173 commands/tablecmds.c:1551
-#: commands/tablecmds.c:17473 commands/tablespace.c:467 commands/user.c:1302
+#: commands/tablecmds.c:17443 commands/tablespace.c:467 commands/user.c:1302
 #: commands/vacuum.c:226 commands/view.c:441 executor/execExprInterp.c:5322
 #: executor/execExprInterp.c:5330 libpq/auth.c:320
 #: replication/logical/applyparallelworker.c:1057 replication/slot.c:1715
@@ -4791,15 +4791,15 @@ msgstr "使用 %s 時不能使用 IN SCHEMA 子句"
 #: catalog/aclchk.c:1577 catalog/catalog.c:725 catalog/heap.c:3011
 #: catalog/heap.c:3333 catalog/objectaddress.c:1528
 #: catalog/pg_publication.c:574 commands/analyze.c:388 commands/copy.c:1042
-#: commands/sequence.c:1667 commands/tablecmds.c:8362 commands/tablecmds.c:8536
-#: commands/tablecmds.c:8737 commands/tablecmds.c:8873
-#: commands/tablecmds.c:9027 commands/tablecmds.c:9121
-#: commands/tablecmds.c:9224 commands/tablecmds.c:9385
-#: commands/tablecmds.c:9415 commands/tablecmds.c:9570
-#: commands/tablecmds.c:9673 commands/tablecmds.c:9844
-#: commands/tablecmds.c:9957 commands/tablecmds.c:15059
-#: commands/tablecmds.c:15262 commands/tablecmds.c:15424
-#: commands/tablecmds.c:16722 commands/tablecmds.c:19516 commands/trigger.c:957
+#: commands/sequence.c:1667 commands/tablecmds.c:8332 commands/tablecmds.c:8506
+#: commands/tablecmds.c:8707 commands/tablecmds.c:8843
+#: commands/tablecmds.c:8997 commands/tablecmds.c:9091
+#: commands/tablecmds.c:9194 commands/tablecmds.c:9355
+#: commands/tablecmds.c:9385 commands/tablecmds.c:9540
+#: commands/tablecmds.c:9643 commands/tablecmds.c:9814
+#: commands/tablecmds.c:9927 commands/tablecmds.c:15029
+#: commands/tablecmds.c:15232 commands/tablecmds.c:15394
+#: commands/tablecmds.c:16692 commands/tablecmds.c:19486 commands/trigger.c:957
 #: parser/analyze.c:2597 parser/parse_relation.c:781 parser/parse_target.c:1070
 #: parser/parse_type.c:144 parser/parse_utilcmd.c:3681
 #: parser/parse_utilcmd.c:3721 parser/parse_utilcmd.c:3763
@@ -4818,14 +4818,14 @@ msgstr "\"%s\" 是索引"
 
 # access/heap/heapam.c:628 access/heap/heapam.c:663 access/heap/heapam.c:698
 # catalog/aclchk.c:293
-#: catalog/aclchk.c:1829 commands/tablecmds.c:16879 commands/tablecmds.c:20435
+#: catalog/aclchk.c:1829 commands/tablecmds.c:16849 commands/tablecmds.c:20405
 #, c-format
 msgid "\"%s\" is a composite type"
 msgstr "\"%s\" 是複合資料型別"
 
 # commands/comment.c:334 commands/sequence.c:771 tcop/utility.c:83
 #: catalog/aclchk.c:1837 catalog/objectaddress.c:1368 commands/tablecmds.c:270
-#: commands/tablecmds.c:20399 utils/adt/acl.c:2122 utils/adt/acl.c:2152
+#: commands/tablecmds.c:20369 utils/adt/acl.c:2122 utils/adt/acl.c:2152
 #: utils/adt/acl.c:2185 utils/adt/acl.c:2221 utils/adt/acl.c:2252
 #: utils/adt/acl.c:2283
 #, c-format
@@ -5326,7 +5326,7 @@ msgstr "大型物件 %u 不存在"
 
 # catalog/aclchk.c:1689 catalog/aclchk.c:2001
 #: catalog/aclchk.c:3667 commands/collationcmds.c:849
-#: commands/publicationcmds.c:1851 utils/adt/xml.c:3198 utils/adt/xml.c:3651
+#: commands/publicationcmds.c:1852 utils/adt/xml.c:3198 utils/adt/xml.c:3651
 #, c-format
 msgid "schema with OID %u does not exist"
 msgstr "OID 為 %u 的 schema 不存在"
@@ -5450,13 +5450,13 @@ msgid_plural "drop cascades to %d other objects"
 msgstr[0] "刪除會串聯至 %d 個其他物件"
 
 # commands/typecmds.c:1112
-#: catalog/dependency.c:2062
+#: catalog/dependency.c:2083
 #, c-format
 msgid "constant of the type %s cannot be used here"
 msgstr "此處不能使用型別為 %s 的常數"
 
 # catalog/heap.c:1601
-#: catalog/dependency.c:2417
+#: catalog/dependency.c:2438
 #, c-format
 msgid "transition table \"%s\" cannot be referenced in a persistent object"
 msgstr "持久物件中不能引用轉換資料表 \"%s\""
@@ -5468,7 +5468,7 @@ msgstr "持久物件中不能引用轉換資料表 \"%s\""
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: catalog/dependency.c:2609 parser/parse_relation.c:3545
+#: catalog/dependency.c:2630 parser/parse_relation.c:3545
 #: parser/parse_relation.c:3555 statistics/attribute_stats.c:230
 #: statistics/attribute_stats.c:646 statistics/attribute_stats.c:654
 #, c-format
@@ -5489,13 +5489,13 @@ msgstr "目前不允許修改系統目錄。"
 
 # catalog/heap.c:382 commands/tablecmds.c:2897
 #: catalog/heap.c:466 commands/tablecmds.c:2594 commands/tablecmds.c:3046
-#: commands/tablecmds.c:7949
+#: commands/tablecmds.c:7919
 #, c-format
 msgid "tables can have at most %d columns"
 msgstr "資料表最多可以有 %d 個欄位"
 
 # catalog/heap.c:399
-#: catalog/heap.c:484 commands/tablecmds.c:8274
+#: catalog/heap.c:484 commands/tablecmds.c:8244
 #, c-format
 msgid "column name \"%s\" conflicts with a system column name"
 msgstr "欄位名稱 \"%s\" 與系統欄位名稱衝突"
@@ -5661,7 +5661,7 @@ msgstr "不能在系統欄位 \"%s\" 上新增非空條件約束"
 
 # catalog/heap.c:1631 commands/tablecmds.c:3692
 #: catalog/heap.c:3044 catalog/heap.c:3170 catalog/heap.c:3423
-#: catalog/index.c:922 catalog/pg_constraint.c:1028 commands/tablecmds.c:10473
+#: catalog/index.c:922 catalog/pg_constraint.c:1028 commands/tablecmds.c:10443
 #, c-format
 msgid "constraint \"%s\" for relation \"%s\" already exists"
 msgstr "限制 \"%s\" (適用於關聯 \"%s\") 已存在"
@@ -5696,8 +5696,8 @@ msgstr "正在合併限制 \"%s\" 與繼承的定義"
 
 #: catalog/heap.c:3239 catalog/pg_constraint.c:806 catalog/pg_constraint.c:1157
 #: commands/tablecmds.c:3211 commands/tablecmds.c:3531
-#: commands/tablecmds.c:7874 commands/tablecmds.c:8574
-#: commands/tablecmds.c:18316 commands/tablecmds.c:18498
+#: commands/tablecmds.c:7844 commands/tablecmds.c:8544
+#: commands/tablecmds.c:18286 commands/tablecmds.c:18468
 #, c-format
 msgid "too many inheritance parents"
 msgstr "繼承父物件過多"
@@ -6093,21 +6093,21 @@ msgstr "並行操作期間不能建立暫存資料表"
 # commands/trigger.c:141 commands/trigger.c:546 tcop/utility.c:78
 #: catalog/objectaddress.c:1376 commands/policy.c:93 commands/policy.c:373
 #: commands/tablecmds.c:264 commands/tablecmds.c:306 commands/tablecmds.c:2419
-#: commands/tablecmds.c:15197
+#: commands/tablecmds.c:15167
 #, c-format
 msgid "\"%s\" is not a table"
 msgstr "\"%s\" 不是資料表"
 
 # commands/comment.c:348 commands/view.c:113 tcop/utility.c:88
 #: catalog/objectaddress.c:1383 commands/tablecmds.c:276
-#: commands/tablecmds.c:20404 commands/view.c:113
+#: commands/tablecmds.c:20374 commands/view.c:113
 #, c-format
 msgid "\"%s\" is not a view"
 msgstr "\"%s\" 不是檢視表"
 
 # commands/tablecmds.c:2588
 #: catalog/objectaddress.c:1390 commands/matview.c:201 commands/tablecmds.c:282
-#: commands/tablecmds.c:20409
+#: commands/tablecmds.c:20379
 #, c-format
 msgid "\"%s\" is not a materialized view"
 msgstr "\"%s\" 不是實體化檢視表"
@@ -6116,7 +6116,7 @@ msgstr "\"%s\" 不是實體化檢視表"
 # commands/lockcmds.c:68 commands/tablecmds.c:541 commands/tablecmds.c:2594
 # commands/trigger.c:141 commands/trigger.c:546 tcop/utility.c:78
 #: catalog/objectaddress.c:1397 commands/tablecmds.c:300
-#: commands/tablecmds.c:20414
+#: commands/tablecmds.c:20384
 #, c-format
 msgid "\"%s\" is not a foreign table"
 msgstr "\"%s\" 不是外部資料表"
@@ -6932,25 +6932,25 @@ msgid "collation \"%s\" for encoding \"%s\" already exists"
 msgstr "編碼 \"%2$s\" 的定序 \"%1$s\" 已存在"
 
 # commands/tablecmds.c:3455
-#: catalog/pg_constraint.c:767 commands/tablecmds.c:8559
+#: catalog/pg_constraint.c:767 commands/tablecmds.c:8529
 #, c-format
 msgid "cannot change NO INHERIT status of NOT NULL constraint \"%s\" on relation \"%s\""
 msgstr "不能變更關聯 \"%2$s\" 上 NOT NULL 條件約束 \"%1$s\" 的 NO INHERIT 狀態"
 
-#: catalog/pg_constraint.c:769 commands/tablecmds.c:10232
+#: catalog/pg_constraint.c:769 commands/tablecmds.c:10202
 #, c-format
 msgid "You might need to make the existing constraint inheritable using %s."
 msgstr "您可能需要使用 %s 使現有條件約束可繼承。"
 
 # commands/tablecmds.c:3455
-#: catalog/pg_constraint.c:779 commands/tablecmds.c:8915
+#: catalog/pg_constraint.c:779 commands/tablecmds.c:8885
 #, c-format
 msgid "incompatible NOT VALID constraint \"%s\" on relation \"%s\""
 msgstr "關聯 \"%2$s\" 上的 NOT VALID 條件約束 \"%1$s\" 不相容"
 
 # utils/init/miscinit.c:900
-#: catalog/pg_constraint.c:781 commands/tablecmds.c:8917
-#: commands/tablecmds.c:10244 commands/tablecmds.c:19339
+#: catalog/pg_constraint.c:781 commands/tablecmds.c:8887
+#: commands/tablecmds.c:10214 commands/tablecmds.c:19309
 #, c-format
 msgid "You might need to validate it using %s."
 msgstr "您可能需要使用 %s 驗證它。"
@@ -7098,7 +7098,7 @@ msgid "The partition is being detached concurrently or has an unfinished detach.
 msgstr "該分割正在並行分離，或存在尚未完成的分離操作。"
 
 #: catalog/pg_inherits.c:595 commands/tablecmds.c:4948
-#: commands/tablecmds.c:18624
+#: commands/tablecmds.c:18594
 #, c-format
 msgid "Use ALTER TABLE ... DETACH PARTITION ... FINALIZE to complete the pending detach operation."
 msgstr "使用 ALTER TABLE ... DETACH PARTITION ... FINALIZE 完成待處理的分離操作。"
@@ -7877,17 +7877,17 @@ msgid "finished analyzing table \"%s.%s.%s\"\n"
 msgstr "已完成對資料表 \"%s.%s.%s\" 的分析\n"
 
 # commands/analyze.c:916
-#: commands/analyze.c:1345
+#: commands/analyze.c:1349
 #, c-format
 msgid "\"%s\": scanned %d of %u pages, containing %.0f live rows and %.0f dead rows; %d rows in sample, %.0f estimated total rows"
 msgstr "\"%s\": 已掃描 %d 頁 (共 %u 頁), 包括 %.0f 個存活資料列和 %.0f 個死資料列; 樣本中有 %d 個資料列, 估計資料列總數為 %.0f"
 
-#: commands/analyze.c:1429
+#: commands/analyze.c:1433
 #, c-format
 msgid "skipping analyze of \"%s.%s\" inheritance tree --- this inheritance tree contains no child tables"
 msgstr "跳過 \"%s.%s\" 繼承樹的分析: 此繼承樹不包含子資料表"
 
-#: commands/analyze.c:1527
+#: commands/analyze.c:1531
 #, c-format
 msgid "skipping analyze of \"%s.%s\" inheritance tree --- this inheritance tree contains no analyzable child tables"
 msgstr "跳過 \"%s.%s\" 繼承樹的分析: 此繼承樹不包含可分析的子資料表"
@@ -7954,7 +7954,7 @@ msgid "there is no previously clustered index for table \"%s\""
 msgstr "資料表 \"%s\" 沒有先前用於叢集化的索引"
 
 # commands/cluster.c:147 commands/tablecmds.c:5326
-#: commands/cluster.c:190 commands/tablecmds.c:17180 commands/tablecmds.c:19251
+#: commands/cluster.c:190 commands/tablecmds.c:17150 commands/tablecmds.c:19221
 #, c-format
 msgid "index \"%s\" for table \"%s\" does not exist"
 msgstr "索引 \"%s\" 於資料表 \"%s\" 不存在"
@@ -7972,7 +7972,7 @@ msgid "cannot vacuum temporary tables of other sessions"
 msgstr "無法清理其他工作階段的暫存資料表"
 
 # commands/cluster.c:326
-#: commands/cluster.c:507 commands/tablecmds.c:19261
+#: commands/cluster.c:507 commands/tablecmds.c:19231
 #, c-format
 msgid "\"%s\" is not an index for table \"%s\""
 msgstr "\"%s\" 不是資料表 \"%s\" 的索引"
@@ -8055,14 +8055,14 @@ msgstr "定序屬性 \"%s\" 無法辨識"
 # commands/user.c:846 commands/user.c:854 commands/user.c:1356
 # commands/user.c:1364
 #: commands/collationcmds.c:123 commands/collationcmds.c:129
-#: commands/define.c:375 commands/tablecmds.c:9008
+#: commands/define.c:375 commands/tablecmds.c:8978
 #: replication/pgoutput/pgoutput.c:322 replication/pgoutput/pgoutput.c:344
 #: replication/pgoutput/pgoutput.c:362 replication/pgoutput/pgoutput.c:372
 #: replication/pgoutput/pgoutput.c:382 replication/pgoutput/pgoutput.c:392
-#: replication/pgoutput/pgoutput.c:404 replication/walsender.c:1165
-#: replication/walsender.c:1187 replication/walsender.c:1197
-#: replication/walsender.c:1206 replication/walsender.c:1448
-#: replication/walsender.c:1457
+#: replication/pgoutput/pgoutput.c:404 replication/walsender.c:1166
+#: replication/walsender.c:1188 replication/walsender.c:1198
+#: replication/walsender.c:1207 replication/walsender.c:1449
+#: replication/walsender.c:1458
 #, c-format
 msgid "conflicting or redundant options"
 msgstr "選項衝突或重覆"
@@ -8141,9 +8141,9 @@ msgstr "不能重新整理預設定序的版本"
 #. translator: %s is an SQL command
 #. translator: %s is an SQL ALTER command
 #: commands/collationcmds.c:443 commands/subscriptioncmds.c:1477
-#: commands/tablecmds.c:8753 commands/tablecmds.c:8763
-#: commands/tablecmds.c:8765 commands/tablecmds.c:16882
-#: commands/tablecmds.c:20437 commands/tablecmds.c:20458
+#: commands/tablecmds.c:8723 commands/tablecmds.c:8733
+#: commands/tablecmds.c:8735 commands/tablecmds.c:16852
+#: commands/tablecmds.c:20407 commands/tablecmds.c:20428
 #: commands/typecmds.c:3844 commands/typecmds.c:3929 commands/typecmds.c:4283
 #, c-format
 msgid "Use %s instead."
@@ -8298,8 +8298,8 @@ msgid "generated columns are not supported in COPY FROM WHERE conditions"
 msgstr "COPY FROM WHERE 條件不支援產生欄位"
 
 # commands/tablecmds.c:953
-#: commands/copy.c:185 commands/tablecmds.c:15080 commands/tablecmds.c:20584
-#: commands/tablecmds.c:20666 commands/trigger.c:660
+#: commands/copy.c:185 commands/tablecmds.c:15050 commands/tablecmds.c:20554
+#: commands/tablecmds.c:20636 commands/trigger.c:660
 #: rewrite/rewriteHandler.c:985 rewrite/rewriteHandler.c:1020
 #, c-format
 msgid "Column \"%s\" is a generated column."
@@ -8682,19 +8682,19 @@ msgstr "無法讀取 COPY 檔案: %m"
 # commands/copy.c:486 commands/copy.c:535 tcop/fastpath.c:291
 # tcop/postgres.c:284 tcop/postgres.c:307
 #: commands/copyfromparse.c:278 commands/copyfromparse.c:303
-#: replication/walsender.c:749 replication/walsender.c:775 tcop/postgres.c:370
+#: replication/walsender.c:750 replication/walsender.c:776 tcop/postgres.c:370
 #, c-format
 msgid "unexpected EOF on client connection with an open transaction"
 msgstr "交易尚未結束時，客戶端連線非預期地遇到 EOF"
 
 # commands/copy.c:453
-#: commands/copyfromparse.c:294 replication/walsender.c:765
+#: commands/copyfromparse.c:294 replication/walsender.c:766
 #, c-format
 msgid "unexpected message type 0x%02X during COPY from stdin"
 msgstr "從 stdin COPY 期間非預期的訊息型別 0x%02X"
 
 # commands/copy.c:437
-#: commands/copyfromparse.c:317 replication/walsender.c:796
+#: commands/copyfromparse.c:317 replication/walsender.c:797
 #, c-format
 msgid "COPY from stdin failed: %s"
 msgstr "從標準輸入 COPY 失敗: %s"
@@ -9449,7 +9449,7 @@ msgstr "使用 DROP AGGREGATE 刪除聚合函式。"
 # commands/conversioncmds.c:192
 #: commands/dropcmds.c:153 commands/sequence.c:474 commands/tablecmds.c:4046
 #: commands/tablecmds.c:4207 commands/tablecmds.c:4259
-#: commands/tablecmds.c:19714 tcop/utility.c:1328
+#: commands/tablecmds.c:19684 tcop/utility.c:1328
 #, c-format
 msgid "relation \"%s\" does not exist, skipping"
 msgstr "關聯 \"%s\" 不存在，跳過"
@@ -9775,7 +9775,7 @@ msgid "%s can only be called in an event trigger function"
 msgstr "%s 只能在事件觸發器函式中呼叫"
 
 #: commands/explain_state.c:133 commands/explain_state.c:158
-#: replication/walsender.c:1179
+#: replication/walsender.c:1180
 #, c-format
 msgid "unrecognized value for %s option \"%s\": \"%s\""
 msgstr "%s 選項 \"%s\" 的值無法識別: \"%s\""
@@ -10942,9 +10942,9 @@ msgid "could not determine which collation to use for index expression"
 msgstr "無法判斷索引運算式該用何種定序"
 
 # catalog/pg_proc.c:487
-#: commands/indexcmds.c:2118 commands/tablecmds.c:20754 commands/typecmds.c:819
+#: commands/indexcmds.c:2118 commands/tablecmds.c:20724 commands/typecmds.c:819
 #: parser/parse_expr.c:2815 parser/parse_type.c:568 parser/parse_utilcmd.c:4083
-#: utils/adt/misc.c:630
+#: utils/adt/misc.c:628
 #, c-format
 msgid "collations are not supported by type %s"
 msgstr "定序不被型別 %s 支援"
@@ -10991,8 +10991,8 @@ msgid "access method \"%s\" does not support NULLS FIRST/LAST options"
 msgstr "存取方法 \"%s\" 不支援 NULLS FIRST/LAST 選項"
 
 # commands/indexcmds.c:568
-#: commands/indexcmds.c:2298 commands/tablecmds.c:20779
-#: commands/tablecmds.c:20785 commands/typecmds.c:2392
+#: commands/indexcmds.c:2298 commands/tablecmds.c:20749
+#: commands/tablecmds.c:20755 commands/typecmds.c:2392
 #, c-format
 msgid "data type %s has no default operator class for access method \"%s\""
 msgstr "資料型別 %s 沒有存取方法 \"%s\" 的預設運算子類別"
@@ -11040,7 +11040,7 @@ msgid "could not identify a contained-by operator for type %s"
 msgstr "無法確定型別 %s 的被包含運算子"
 
 # commands/indexcmds.c:568
-#: commands/indexcmds.c:2493 commands/tablecmds.c:11009
+#: commands/indexcmds.c:2493 commands/tablecmds.c:10979
 #, c-format
 msgid "Could not translate compare type %d for operator family \"%s\" of access method \"%s\"."
 msgstr "無法為存取方法 \"%3$s\" 的運算子家族 \"%2$s\" 轉換比較型別 %1$d。"
@@ -11570,8 +11570,8 @@ msgstr "運算子屬性 \"%s\" 一旦設定就不能變更"
 #: commands/policy.c:86 commands/policy.c:379 commands/statscmds.c:150
 #: commands/tablecmds.c:1832 commands/tablecmds.c:2432
 #: commands/tablecmds.c:3856 commands/tablecmds.c:6839
-#: commands/tablecmds.c:10765 commands/tablecmds.c:20325
-#: commands/tablecmds.c:20360 commands/trigger.c:319 commands/trigger.c:1352
+#: commands/tablecmds.c:10735 commands/tablecmds.c:20295
+#: commands/tablecmds.c:20330 commands/trigger.c:319 commands/trigger.c:1352
 #: commands/trigger.c:1462 rewrite/rewriteDefine.c:270
 #: rewrite/rewriteDefine.c:766 rewrite/rewriteRemove.c:74
 #, c-format
@@ -11845,7 +11845,7 @@ msgstr "不能向 FOR ALL TABLES 發布新增資料表，也不能從中刪除�
 
 # catalog/namespace.c:200 utils/adt/regproc.c:837
 #: commands/publicationcmds.c:1497 commands/publicationcmds.c:1536
-#: commands/publicationcmds.c:2073 utils/cache/lsyscache.c:3936
+#: commands/publicationcmds.c:2074 utils/cache/lsyscache.c:3936
 #, c-format
 msgid "publication \"%s\" does not exist"
 msgstr "發布 \"%s\" 不存在"
@@ -11864,7 +11864,7 @@ msgstr "發布 \"%s\" 不存在"
 # commands/user.c:620 commands/user.c:826 commands/user.c:838
 # commands/user.c:846 commands/user.c:854 commands/user.c:1356
 # commands/user.c:1364
-#: commands/publicationcmds.c:1699 commands/publicationcmds.c:1762
+#: commands/publicationcmds.c:1699 commands/publicationcmds.c:1763
 #, c-format
 msgid "conflicting or redundant WHERE clauses for table \"%s\""
 msgstr "資料表 \"%s\" 的 WHERE 子句相互衝突或重複"
@@ -11883,63 +11883,63 @@ msgstr "資料表 \"%s\" 的 WHERE 子句相互衝突或重複"
 # commands/user.c:620 commands/user.c:826 commands/user.c:838
 # commands/user.c:846 commands/user.c:854 commands/user.c:1356
 # commands/user.c:1364
-#: commands/publicationcmds.c:1706 commands/publicationcmds.c:1774
+#: commands/publicationcmds.c:1706 commands/publicationcmds.c:1775
 #, c-format
 msgid "conflicting or redundant column lists for table \"%s\""
 msgstr "資料表 \"%s\" 的欄位清單相互衝突或重複"
 
-#: commands/publicationcmds.c:1908
+#: commands/publicationcmds.c:1909
 #, c-format
 msgid "column list must not be specified in ALTER PUBLICATION ... DROP"
 msgstr "ALTER PUBLICATION ... DROP 中不得指定欄位清單"
 
 # catalog/namespace.c:200 utils/adt/regproc.c:837
-#: commands/publicationcmds.c:1920
+#: commands/publicationcmds.c:1921
 #, c-format
 msgid "relation \"%s\" is not part of the publication"
 msgstr "關聯 \"%s\" 不是該發布的一部分"
 
-#: commands/publicationcmds.c:1927
+#: commands/publicationcmds.c:1928
 #, c-format
 msgid "cannot use a WHERE clause when removing a table from a publication"
 msgstr "從發布中移除資料表時不能使用 WHERE 子句"
 
 # commands/tablespace.c:386 commands/tablespace.c:483
-#: commands/publicationcmds.c:1987
+#: commands/publicationcmds.c:1988
 #, c-format
 msgid "tables from schema \"%s\" are not part of the publication"
 msgstr "schema \"%s\" 中的資料表不屬於該發布"
 
 # commands/dbcommands.c:192
-#: commands/publicationcmds.c:2030 commands/publicationcmds.c:2037
+#: commands/publicationcmds.c:2031 commands/publicationcmds.c:2038
 #, c-format
 msgid "permission denied to change owner of publication \"%s\""
 msgstr "權限不足，無法變更發布 \"%s\" 的擁有者"
 
-#: commands/publicationcmds.c:2032
+#: commands/publicationcmds.c:2033
 #, c-format
 msgid "The owner of a FOR ALL TABLES publication must be a superuser."
 msgstr "FOR ALL TABLES 發布的擁有者必須是超級使用者。"
 
-#: commands/publicationcmds.c:2039
+#: commands/publicationcmds.c:2040
 #, c-format
 msgid "The owner of a FOR TABLES IN SCHEMA publication must be a superuser."
 msgstr "FOR TABLES IN SCHEMA 發布的擁有者必須是超級使用者。"
 
 # catalog/aclchk.c:1386 catalog/aclchk.c:1889
-#: commands/publicationcmds.c:2105
+#: commands/publicationcmds.c:2106
 #, c-format
 msgid "publication with OID %u does not exist"
 msgstr "OID 為 %u 的發布不存在"
 
 # utils/misc/guc.c:3792
-#: commands/publicationcmds.c:2138
+#: commands/publicationcmds.c:2139
 #, c-format
 msgid "invalid value for publication parameter \"%s\": \"%s\""
 msgstr "發布參數 \"%s\" 的值無效: \"%s\""
 
 # utils/misc/guc.c:1466
-#: commands/publicationcmds.c:2139
+#: commands/publicationcmds.c:2140
 #, c-format
 msgid "Valid values are \"%s\" and \"%s\"."
 msgstr "有效值為 \"%s\" 和 \"%s\"。"
@@ -12118,8 +12118,8 @@ msgid "cannot change ownership of identity sequence"
 msgstr "不能變更識別序列的歸屬"
 
 # commands/cluster.c:326
-#: commands/sequence.c:1683 commands/tablecmds.c:16869
-#: commands/tablecmds.c:19734
+#: commands/sequence.c:1683 commands/tablecmds.c:16839
+#: commands/tablecmds.c:19704
 #, c-format
 msgid "Sequence \"%s\" is linked to table \"%s\"."
 msgstr "序列 \"%s\" 連結至資料表 \"%s\"。"
@@ -12195,13 +12195,13 @@ msgid "duplicate expression in statistics definition"
 msgstr "統計資訊定義中有重複的運算式"
 
 # commands/tablecmds.c:3292
-#: commands/statscmds.c:677 commands/tablecmds.c:9548
+#: commands/statscmds.c:677 commands/tablecmds.c:9518
 #, c-format
 msgid "statistics target %d is too low"
 msgstr "統計資料目標 %d 太低"
 
 # commands/tablecmds.c:3300
-#: commands/statscmds.c:685 commands/tablecmds.c:9556
+#: commands/statscmds.c:685 commands/tablecmds.c:9526
 #, c-format
 msgid "lowering statistics target to %d"
 msgstr "正在將統計資料目標降至 %d"
@@ -12553,7 +12553,7 @@ msgid "Use DROP MATERIALIZED VIEW to remove a materialized view."
 msgstr "使用 DROP MATERIALIZED VIEW 刪除實體化檢視表。"
 
 # tcop/utility.c:92
-#: commands/tablecmds.c:286 commands/tablecmds.c:310 commands/tablecmds.c:22411
+#: commands/tablecmds.c:286 commands/tablecmds.c:310 commands/tablecmds.c:22381
 #: parser/parse_utilcmd.c:2442
 #, c-format
 msgid "index \"%s\" does not exist"
@@ -12582,8 +12582,8 @@ msgid "Use DROP TYPE to remove a type."
 msgstr "使用 DROP TYPE 刪除資料型別。"
 
 # tcop/utility.c:77
-#: commands/tablecmds.c:298 commands/tablecmds.c:16708
-#: commands/tablecmds.c:19436
+#: commands/tablecmds.c:298 commands/tablecmds.c:16678
+#: commands/tablecmds.c:19406
 #, c-format
 msgid "foreign table \"%s\" does not exist"
 msgstr "外部資料表 \"%s\" 不存在"
@@ -12618,7 +12618,7 @@ msgid "cannot create temporary table within security-restricted operation"
 msgstr "安全性限制作業中不可建立暫存資料表"
 
 # commands/copy.c:2716 parser/parse_target.c:648 parser/parse_target.c:658
-#: commands/tablecmds.c:890 commands/tablecmds.c:18133
+#: commands/tablecmds.c:890 commands/tablecmds.c:18103
 #, c-format
 msgid "relation \"%s\" would be inherited from more than once"
 msgstr "會多次從關聯 \"%s\" 繼承"
@@ -12649,7 +12649,7 @@ msgid "Table \"%s\" contains indexes that are unique."
 msgstr "資料表 \"%s\" 包含唯一索引。"
 
 # utils/adt/regproc.c:644 utils/adt/regproc.c:1276
-#: commands/tablecmds.c:1447 commands/tablecmds.c:15615
+#: commands/tablecmds.c:1447 commands/tablecmds.c:15585
 #, c-format
 msgid "too many array dimensions"
 msgstr "陣列維度過多"
@@ -12706,7 +12706,7 @@ msgid "cannot truncate temporary tables of other sessions"
 msgstr "不能截斷其他工作階段的暫存資料表"
 
 # commands/tablecmds.c:730
-#: commands/tablecmds.c:2707 commands/tablecmds.c:18030
+#: commands/tablecmds.c:2707 commands/tablecmds.c:18000
 #, c-format
 msgid "cannot inherit from partitioned table \"%s\""
 msgstr "不能從分割資料表 \"%s\" 繼承"
@@ -12731,20 +12731,20 @@ msgid "cannot create a temporary relation as partition of permanent relation \"%
 msgstr "不能建立暫存關聯作為持久關聯 \"%s\" 的分割"
 
 # commands/tablecmds.c:730
-#: commands/tablecmds.c:2741 commands/tablecmds.c:18009
+#: commands/tablecmds.c:2741 commands/tablecmds.c:17979
 #, c-format
 msgid "cannot inherit from temporary relation \"%s\""
 msgstr "不能繼承自暫存關聯 \"%s\""
 
 # commands/tablecmds.c:730
-#: commands/tablecmds.c:2751 commands/tablecmds.c:18017
+#: commands/tablecmds.c:2751 commands/tablecmds.c:17987
 #, c-format
 msgid "cannot inherit from temporary relation of another session"
 msgstr "不能從另一個工作階段的暫存關聯繼承"
 
 # utils/adt/geo_ops.c:4878 utils/adt/geo_ops.c:4901
 #: commands/tablecmds.c:2906 commands/tablecmds.c:2960
-#: commands/tablecmds.c:15297 parser/parse_utilcmd.c:1440
+#: commands/tablecmds.c:15267 parser/parse_utilcmd.c:1440
 #: parser/parse_utilcmd.c:1484 parser/parse_utilcmd.c:1926
 #: parser/parse_utilcmd.c:2034
 #, c-format
@@ -12785,13 +12785,13 @@ msgid "A child table column cannot be generated unless its parent column is."
 msgstr "只有父資料表中對應的欄位是產生欄位時，子資料表欄位才可為產生欄位。"
 
 #: commands/tablecmds.c:3104 commands/tablecmds.c:3398
-#: commands/tablecmds.c:18295
+#: commands/tablecmds.c:18265
 #, c-format
 msgid "column \"%s\" inherits from generated column of different kind"
 msgstr "欄位 \"%s\" 繼承自不同種類的產生欄位"
 
 #: commands/tablecmds.c:3106 commands/tablecmds.c:3400
-#: commands/tablecmds.c:18296
+#: commands/tablecmds.c:18266
 #, c-format
 msgid "Parent column is %s, child column is %s."
 msgstr "父資料表欄位為 %s，子資料表欄位為 %s。"
@@ -12874,7 +12874,7 @@ msgstr "欄位 \"%s\" 發生定序衝突"
 # parser/parse_coerce.c:1110 parser/parse_coerce.c:1127
 # parser/parse_coerce.c:1173
 #: commands/tablecmds.c:3314 commands/tablecmds.c:3480
-#: commands/tablecmds.c:7865 parser/parse_expr.c:4800
+#: commands/tablecmds.c:7835 parser/parse_expr.c:4800
 #, c-format
 msgid "\"%s\" versus \"%s\""
 msgstr "\"%s\" 對 \"%s\""
@@ -13056,119 +13056,119 @@ msgid "ALTER action %s cannot be performed on relation \"%s\""
 msgstr "不能對關聯 \"%2$s\" 執行 ALTER 操作 %1$s"
 
 # commands/tablecmds.c:4711
-#: commands/tablecmds.c:7466 commands/tablecmds.c:7472
+#: commands/tablecmds.c:7436 commands/tablecmds.c:7442
 #, c-format
 msgid "cannot alter type \"%s\" because column \"%s.%s\" uses it"
 msgstr "不能修改型別 \"%s\"，因為欄位 \"%s.%s\" 使用它"
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:7478
+#: commands/tablecmds.c:7448
 #, c-format
 msgid "cannot alter foreign table \"%s\" because column \"%s.%s\" uses its row type"
 msgstr "不能修改外部資料表 \"%s\"，因為欄位 \"%s.%s\" 使用它的資料列型別"
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:7484
+#: commands/tablecmds.c:7454
 #, c-format
 msgid "cannot alter table \"%s\" because column \"%s.%s\" uses its row type"
 msgstr "不能修改資料表 \"%s\"，因為欄位 \"%s.%s\" 使用它的資料列型別"
 
 # commands/tablecmds.c:4711
-#: commands/tablecmds.c:7504 commands/tablecmds.c:7510
+#: commands/tablecmds.c:7474 commands/tablecmds.c:7480
 #, c-format
 msgid "cannot alter type \"%s\" because %s uses it"
 msgstr "無法修改型別 \"%s\"，因為 %s 使用該型別"
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:7516
+#: commands/tablecmds.c:7486
 #, c-format
 msgid "cannot alter foreign table \"%s\" because %s uses its row type"
 msgstr "無法修改外部資料表 \"%s\"，因為 %s 使用其資料列型別"
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:7521
+#: commands/tablecmds.c:7491
 #, c-format
 msgid "cannot alter table \"%s\" because %s uses its row type"
 msgstr "無法修改資料表 \"%s\"，因為 %s 使用其資料列型別"
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:7694
+#: commands/tablecmds.c:7664
 #, c-format
 msgid "cannot alter type \"%s\" because it is the type of a typed table"
 msgstr "不能修改型別 \"%s\"，因為它是型別化資料表的型別"
 
 # catalog/dependency.c:154
-#: commands/tablecmds.c:7696
+#: commands/tablecmds.c:7666
 #, c-format
 msgid "Use ALTER ... CASCADE to alter the typed tables too."
 msgstr "用 ALTER ... CASCADE 一併更改型別化資料表。"
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:7742
+#: commands/tablecmds.c:7712
 #, c-format
 msgid "type %s is the row type of another table"
 msgstr "型別 %s 是另一張資料表的資料列型別"
 
-#: commands/tablecmds.c:7744
+#: commands/tablecmds.c:7714
 #, c-format
 msgid "A typed table must use a stand-alone composite type created with CREATE TYPE."
 msgstr "型別化資料表必須使用透過 CREATE TYPE 建立的獨立複合型別。"
 
 # utils/cache/typcache.c:414
-#: commands/tablecmds.c:7749
+#: commands/tablecmds.c:7719
 #, c-format
 msgid "type %s is not a composite type"
 msgstr "型別 %s 不是複合型別"
 
 # utils/adt/pseudotypes.c:253
-#: commands/tablecmds.c:7776
+#: commands/tablecmds.c:7746
 #, c-format
 msgid "cannot add column to typed table"
 msgstr "不能新增欄位至型別化資料表"
 
 # utils/adt/pseudotypes.c:253
-#: commands/tablecmds.c:7828
+#: commands/tablecmds.c:7798
 #, c-format
 msgid "cannot add column to a partition"
 msgstr "不能將欄位新增到分割"
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:7857 commands/tablecmds.c:18251
+#: commands/tablecmds.c:7827 commands/tablecmds.c:18221
 #, c-format
 msgid "child table \"%s\" has different type for column \"%s\""
 msgstr "子資料表 \"%s\" 的欄位 \"%s\" 有不同的型別"
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:7863 commands/tablecmds.c:18257
+#: commands/tablecmds.c:7833 commands/tablecmds.c:18227
 #, c-format
 msgid "child table \"%s\" has different collation for column \"%s\""
 msgstr "子資料表 \"%s\" 的欄位 \"%s\" 有不同的定序"
 
 # commands/tablecmds.c:2862
-#: commands/tablecmds.c:7881
+#: commands/tablecmds.c:7851
 #, c-format
 msgid "merging definition of column \"%s\" for child \"%s\""
 msgstr "正在合併欄位 \"%s\" 定義 (適用於子系 \"%s\")"
 
-#: commands/tablecmds.c:7934
+#: commands/tablecmds.c:7904
 #, c-format
 msgid "cannot recursively add identity column to table that has child tables"
 msgstr "不能將識別欄位遞迴新增到具有子資料表的資料表"
 
 # commands/tablecmds.c:2807
-#: commands/tablecmds.c:8204
+#: commands/tablecmds.c:8174
 #, c-format
 msgid "column must be added to child tables too"
 msgstr "欄位也必須被加入子資料表"
 
 # commands/tablecmds.c:1328 commands/tablecmds.c:2889
-#: commands/tablecmds.c:8282
+#: commands/tablecmds.c:8252
 #, c-format
 msgid "column \"%s\" of relation \"%s\" already exists, skipping"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 已存在，跳過"
 
 # commands/tablecmds.c:1328 commands/tablecmds.c:2889
-#: commands/tablecmds.c:8289
+#: commands/tablecmds.c:8259
 #, c-format
 msgid "column \"%s\" of relation \"%s\" already exists"
 msgstr "欄位 \"%s\" (屬於關聯 \"%s\") 已存在"
@@ -13176,13 +13176,13 @@ msgstr "欄位 \"%s\" (屬於關聯 \"%s\") 已存在"
 # commands/tablecmds.c:3079 commands/tablecmds.c:3172
 # commands/tablecmds.c:3222 commands/tablecmds.c:3318
 # commands/tablecmds.c:3379 commands/tablecmds.c:4573
-#: commands/tablecmds.c:8380 commands/tablecmds.c:8543
-#: commands/tablecmds.c:8744 commands/tablecmds.c:8882
-#: commands/tablecmds.c:9036 commands/tablecmds.c:9130
-#: commands/tablecmds.c:9233 commands/tablecmds.c:9424
-#: commands/tablecmds.c:9590 commands/tablecmds.c:9681
-#: commands/tablecmds.c:9852 commands/tablecmds.c:15069
-#: commands/tablecmds.c:16731 commands/tablecmds.c:19525
+#: commands/tablecmds.c:8350 commands/tablecmds.c:8513
+#: commands/tablecmds.c:8714 commands/tablecmds.c:8852
+#: commands/tablecmds.c:9006 commands/tablecmds.c:9100
+#: commands/tablecmds.c:9203 commands/tablecmds.c:9394
+#: commands/tablecmds.c:9560 commands/tablecmds.c:9651
+#: commands/tablecmds.c:9822 commands/tablecmds.c:15039
+#: commands/tablecmds.c:16701 commands/tablecmds.c:19495
 #, c-format
 msgid "cannot alter system column \"%s\""
 msgstr "不能修改系統欄位 \"%s\""
@@ -13194,26 +13194,26 @@ msgstr "不能修改系統欄位 \"%s\""
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:8386 commands/tablecmds.c:8750
-#: commands/tablecmds.c:14830
+#: commands/tablecmds.c:8356 commands/tablecmds.c:8720
+#: commands/tablecmds.c:14800
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is an identity column"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 是識別欄位"
 
-#: commands/tablecmds.c:8403
+#: commands/tablecmds.c:8373
 #, c-format
 msgid "column \"%s\" is marked NOT NULL in parent table"
 msgstr "欄位 \"%s\" 在父資料表中標記為 NOT NULL"
 
 # commands/tablecmds.c:2807
-#: commands/tablecmds.c:8621 commands/tablecmds.c:10664
+#: commands/tablecmds.c:8591 commands/tablecmds.c:10634
 #, c-format
 msgid "constraint must be added to child tables too"
 msgstr "限制也必須新增至子資料表"
 
-#: commands/tablecmds.c:8622 commands/tablecmds.c:8860
-#: commands/tablecmds.c:8992 commands/tablecmds.c:9109
-#: commands/tablecmds.c:10025 commands/tablecmds.c:12858
+#: commands/tablecmds.c:8592 commands/tablecmds.c:8830
+#: commands/tablecmds.c:8962 commands/tablecmds.c:9079
+#: commands/tablecmds.c:9995 commands/tablecmds.c:12828
 #, c-format
 msgid "Do not specify the ONLY keyword."
 msgstr "不要指定 ONLY 關鍵字。"
@@ -13225,48 +13225,48 @@ msgstr "不要指定 ONLY 關鍵字。"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:8759
+#: commands/tablecmds.c:8729
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is a generated column"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 是產生欄位"
 
 # utils/adt/pseudotypes.c:253
-#: commands/tablecmds.c:8859
+#: commands/tablecmds.c:8829
 #, c-format
 msgid "cannot add identity to a column of only the partitioned table"
 msgstr "不能僅為分割資料表本身的欄位新增識別屬性"
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:8865
+#: commands/tablecmds.c:8835
 #, c-format
 msgid "cannot add identity to a column of a partition"
 msgstr "不能為分割的欄位新增識別屬性"
 
-#: commands/tablecmds.c:8893
+#: commands/tablecmds.c:8863
 #, c-format
 msgid "column \"%s\" of relation \"%s\" must be declared NOT NULL before identity can be added"
 msgstr "在新增識別屬性之前，必須宣告關聯 \"%2$s\" 的欄位 \"%1$s\" 為 NOT NULL"
 
 # commands/tablecmds.c:1328 commands/tablecmds.c:2889
-#: commands/tablecmds.c:8924
+#: commands/tablecmds.c:8894
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is already an identity column"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 已是識別欄位"
 
 # commands/tablecmds.c:1328 commands/tablecmds.c:2889
-#: commands/tablecmds.c:8930
+#: commands/tablecmds.c:8900
 #, c-format
 msgid "column \"%s\" of relation \"%s\" already has a default value"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 已具有預設值"
 
 # commands/dbcommands.c:504
-#: commands/tablecmds.c:8991
+#: commands/tablecmds.c:8961
 #, c-format
 msgid "cannot change identity column of only the partitioned table"
 msgstr "不能僅變更分割資料表本身的識別欄位"
 
 # sql_help.h:45
-#: commands/tablecmds.c:8997
+#: commands/tablecmds.c:8967
 #, c-format
 msgid "cannot change identity column of a partition"
 msgstr "不能變更分割的識別欄位"
@@ -13278,18 +13278,18 @@ msgstr "不能變更分割的識別欄位"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9042 commands/tablecmds.c:9138
+#: commands/tablecmds.c:9012 commands/tablecmds.c:9108
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is not an identity column"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 不是識別欄位"
 
 # rewrite/rewriteHandler.c:1374
-#: commands/tablecmds.c:9108
+#: commands/tablecmds.c:9078
 #, c-format
 msgid "cannot drop identity from a column of only the partitioned table"
 msgstr "不能僅刪除分割資料表本身欄位的識別屬性"
 
-#: commands/tablecmds.c:9114
+#: commands/tablecmds.c:9084
 #, c-format
 msgid "cannot drop identity from a column of a partition"
 msgstr "不能刪除分割的欄位的識別屬性"
@@ -13301,7 +13301,7 @@ msgstr "不能刪除分割的欄位的識別屬性"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9143
+#: commands/tablecmds.c:9113
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is not an identity column, skipping"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 不是識別欄位，跳過"
@@ -13313,12 +13313,12 @@ msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 不是識別欄位，跳過"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9240 commands/tablecmds.c:9445
+#: commands/tablecmds.c:9210 commands/tablecmds.c:9415
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is not a generated column"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 不是產生欄位"
 
-#: commands/tablecmds.c:9251
+#: commands/tablecmds.c:9221
 #, c-format
 msgid "ALTER TABLE / SET EXPRESSION is not supported for virtual generated columns in tables with check constraints"
 msgstr "對於包含檢查條件約束的資料表中的虛擬產生欄位，不支援 ALTER TABLE / SET EXPRESSION"
@@ -13330,30 +13330,30 @@ msgstr "對於包含檢查條件約束的資料表中的虛擬產生欄位，不
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9252 commands/tablecmds.c:9270
-#: commands/tablecmds.c:9437
+#: commands/tablecmds.c:9222 commands/tablecmds.c:9240
+#: commands/tablecmds.c:9407
 #, c-format
 msgid "Column \"%s\" of relation \"%s\" is a virtual generated column."
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 是虛擬產生欄位。"
 
-#: commands/tablecmds.c:9269
+#: commands/tablecmds.c:9239
 #, c-format
 msgid "ALTER TABLE / SET EXPRESSION is not supported for virtual generated columns in tables that are part of a publication"
 msgstr "對於屬於發布的資料表中的虛擬產生欄位，不支援 ALTER TABLE / SET EXPRESSION"
 
 # commands/tablecmds.c:2807
-#: commands/tablecmds.c:9371
+#: commands/tablecmds.c:9341
 #, c-format
 msgid "ALTER TABLE / DROP EXPRESSION must be applied to child tables too"
 msgstr "ALTER TABLE / DROP EXPRESSION 也必須套用到子資料表"
 
 # commands/tablecmds.c:1317
-#: commands/tablecmds.c:9393
+#: commands/tablecmds.c:9363
 #, c-format
 msgid "cannot drop generation expression from inherited column"
 msgstr "不能刪除繼承欄位的產生運算式"
 
-#: commands/tablecmds.c:9436
+#: commands/tablecmds.c:9406
 #, c-format
 msgid "ALTER TABLE / DROP EXPRESSION is not supported for virtual generated columns"
 msgstr "虛擬產生欄位不支援 ALTER TABLE / DROP EXPRESSION"
@@ -13365,12 +13365,12 @@ msgstr "虛擬產生欄位不支援 ALTER TABLE / DROP EXPRESSION"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9450
+#: commands/tablecmds.c:9420
 #, c-format
 msgid "column \"%s\" of relation \"%s\" is not a generated column, skipping"
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 不是產生欄位，跳過"
 
-#: commands/tablecmds.c:9528
+#: commands/tablecmds.c:9498
 #, c-format
 msgid "cannot refer to non-index column by number"
 msgstr "不能按欄位編號引用非索引關聯的欄位"
@@ -13382,43 +13382,43 @@ msgstr "不能按欄位編號引用非索引關聯的欄位"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9580
+#: commands/tablecmds.c:9550
 #, c-format
 msgid "column number %d of relation \"%s\" does not exist"
 msgstr "關聯 \"%2$s\" 的欄位編號 %1$d 不存在"
 
 # commands/tablecmds.c:4580
-#: commands/tablecmds.c:9600
+#: commands/tablecmds.c:9570
 #, c-format
 msgid "cannot alter statistics on virtual generated column \"%s\""
 msgstr "不能修改虛擬產生欄位 \"%s\" 的統計資訊"
 
 # commands/view.c:187
-#: commands/tablecmds.c:9609
+#: commands/tablecmds.c:9579
 #, c-format
 msgid "cannot alter statistics on included column \"%s\" of index \"%s\""
 msgstr "不能修改索引 \"%2$s\" 的包含欄位 \"%1$s\" 的統計資訊"
 
 # commands/tablecmds.c:4711
-#: commands/tablecmds.c:9614
+#: commands/tablecmds.c:9584
 #, c-format
 msgid "cannot alter statistics on non-expression column \"%s\" of index \"%s\""
 msgstr "不能修改索引 \"%2$s\" 的非運算式欄位 \"%1$s\" 的統計資訊"
 
 # sql_help.h:97
-#: commands/tablecmds.c:9616
+#: commands/tablecmds.c:9586
 #, c-format
 msgid "Alter statistics on table column instead."
 msgstr "改為修改資料表欄位的統計資訊。"
 
 # utils/adt/nabstime.c:244
-#: commands/tablecmds.c:9715
+#: commands/tablecmds.c:9685
 #, c-format
 msgid "ignoring reserved attribute option \"%s\""
 msgstr "忽略保留的屬性選項 \"%s\""
 
 # rewrite/rewriteHandler.c:1374
-#: commands/tablecmds.c:9899
+#: commands/tablecmds.c:9869
 #, c-format
 msgid "cannot drop column from typed table"
 msgstr "不能從型別化資料表刪除欄位"
@@ -13430,186 +13430,186 @@ msgstr "不能從型別化資料表刪除欄位"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:9963
+#: commands/tablecmds.c:9933
 #, c-format
 msgid "column \"%s\" of relation \"%s\" does not exist, skipping"
 msgstr "欄位 \"%s\" 不在關聯 \"%s\"，跳過"
 
 # commands/tablecmds.c:3448
-#: commands/tablecmds.c:9976
+#: commands/tablecmds.c:9946
 #, c-format
 msgid "cannot drop system column \"%s\""
 msgstr "不能刪除系統欄位 \"%s\""
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:9986
+#: commands/tablecmds.c:9956
 #, c-format
 msgid "cannot drop inherited column \"%s\""
 msgstr "不能刪除繼承的欄位 \"%s\""
 
-#: commands/tablecmds.c:9999
+#: commands/tablecmds.c:9969
 #, c-format
 msgid "cannot drop column \"%s\" because it is part of the partition key of relation \"%s\""
 msgstr "不能刪除欄位 \"%s\"，因為它是關聯 \"%s\" 分割索引鍵的一部分"
 
 # rewrite/rewriteHandler.c:1374
-#: commands/tablecmds.c:10024
+#: commands/tablecmds.c:9994
 #, c-format
 msgid "cannot drop column from only the partitioned table when partitions exist"
 msgstr "存在分割時，不能只從分割資料表本身刪除欄位"
 
-#: commands/tablecmds.c:10190
+#: commands/tablecmds.c:10160
 #, c-format
 msgid "column \"%s\" of table \"%s\" is not marked NOT NULL"
 msgstr "資料表 \"%2$s\" 的欄位 \"%1$s\" 未標記為 NOT NULL"
 
 # commands/tablecmds.c:1307
-#: commands/tablecmds.c:10227 commands/tablecmds.c:10239
+#: commands/tablecmds.c:10197 commands/tablecmds.c:10209
 #, c-format
 msgid "cannot create primary key on column \"%s\""
 msgstr "不能為欄位 \"%s\" 建立主索引鍵"
 
 #. translator: fourth %s is a constraint characteristic such as NOT VALID
-#: commands/tablecmds.c:10229 commands/tablecmds.c:10241
+#: commands/tablecmds.c:10199 commands/tablecmds.c:10211
 #, c-format
 msgid "The constraint \"%s\" on column \"%s\" of table \"%s\", marked %s, is incompatible with a primary key."
 msgstr "資料表 \"%3$s\" 的欄位 \"%2$s\" 上的條件約束 \"%1$s\" 標記為 %4$s，與主索引鍵不相容。"
 
-#: commands/tablecmds.c:10369
+#: commands/tablecmds.c:10339
 #, c-format
 msgid "ALTER TABLE / ADD CONSTRAINT USING INDEX is not supported on partitioned tables"
 msgstr "分割資料表不支援 ALTER TABLE / ADD CONSTRAINT USING INDEX"
 
-#: commands/tablecmds.c:10394
+#: commands/tablecmds.c:10364
 #, c-format
 msgid "ALTER TABLE / ADD CONSTRAINT USING INDEX will rename index \"%s\" to \"%s\""
 msgstr "ALTER TABLE / ADD CONSTRAINT USING INDEX 會將索引 \"%s\" 重新命名為 \"%s\""
 
-#: commands/tablecmds.c:10751
+#: commands/tablecmds.c:10721
 #, c-format
 msgid "cannot use ONLY for foreign key on partitioned table \"%s\" referencing relation \"%s\""
 msgstr "不能對分割資料表 \"%1$s\" 上引用關聯 \"%2$s\" 的外來鍵使用 ONLY"
 
 # commands/tablecmds.c:3756
-#: commands/tablecmds.c:10759 commands/tablecmds.c:11386
+#: commands/tablecmds.c:10729 commands/tablecmds.c:11356
 #, c-format
 msgid "referenced relation \"%s\" is not a table"
 msgstr "被參照的關聯 \"%s\" 不是資料表"
 
-#: commands/tablecmds.c:10782
+#: commands/tablecmds.c:10752
 #, c-format
 msgid "constraints on permanent tables may reference only permanent tables"
 msgstr "持久資料表上的條件約束只能引用持久資料表"
 
-#: commands/tablecmds.c:10789
+#: commands/tablecmds.c:10759
 #, c-format
 msgid "constraints on unlogged tables may reference only permanent or unlogged tables"
 msgstr "不記錄 WAL 的資料表上的條件約束只能引用持久資料表或不記錄 WAL 的資料表"
 
 # commands/tablecmds.c:2199
-#: commands/tablecmds.c:10795
+#: commands/tablecmds.c:10765
 #, c-format
 msgid "constraints on temporary tables may reference only temporary tables"
 msgstr "暫時資料表的限制只能參照暫時資料表"
 
 # commands/tablecmds.c:2199
-#: commands/tablecmds.c:10799
+#: commands/tablecmds.c:10769
 #, c-format
 msgid "constraints on temporary tables must involve temporary tables of this session"
 msgstr "暫存資料表上的條件約束所涉及的資料表必須是本工作階段的暫存資料表"
 
-#: commands/tablecmds.c:10814 commands/tablecmds.c:10842
+#: commands/tablecmds.c:10784 commands/tablecmds.c:10812
 #, c-format
 msgid "foreign key uses PERIOD on the referenced table but not the referencing table"
 msgstr "外來鍵在被引用資料表上使用 PERIOD，但在引用資料表上沒有使用"
 
-#: commands/tablecmds.c:10854
+#: commands/tablecmds.c:10824
 #, c-format
 msgid "foreign key uses PERIOD on the referencing table but not the referenced table"
 msgstr "外來鍵在引用資料表上使用 PERIOD，但在被引用資料表上沒有使用"
 
-#: commands/tablecmds.c:10868
+#: commands/tablecmds.c:10838
 #, c-format
 msgid "foreign key must use PERIOD when referencing a primary key using WITHOUT OVERLAPS"
 msgstr "引用使用 WITHOUT OVERLAPS 的主索引鍵時，外來鍵必須使用 PERIOD"
 
-#: commands/tablecmds.c:10892 commands/tablecmds.c:10898
+#: commands/tablecmds.c:10862 commands/tablecmds.c:10868
 #, c-format
 msgid "invalid %s action for foreign key constraint containing generated column"
 msgstr "包含產生欄位的外來鍵條件約束的 %s 動作無效"
 
 # commands/comment.c:928
-#: commands/tablecmds.c:10913
+#: commands/tablecmds.c:10883
 #, c-format
 msgid "foreign key constraints on virtual generated columns are not supported"
 msgstr "不支援虛擬產生欄位上的外來鍵條件約束"
 
-#: commands/tablecmds.c:10927 commands/tablecmds.c:10936
+#: commands/tablecmds.c:10897 commands/tablecmds.c:10906
 #, c-format
 msgid "unsupported %s action for foreign key constraint using PERIOD"
 msgstr "使用 PERIOD 的外來鍵條件約束不支援 %s 動作"
 
 # commands/tablecmds.c:3842 commands/tablecmds.c:4330
-#: commands/tablecmds.c:10951
+#: commands/tablecmds.c:10921
 #, c-format
 msgid "number of referencing and referenced columns for foreign key disagree"
 msgstr "外來鍵的參考欄位數和被參考欄位數不一致"
 
 # parser/parse_oper.c:249 parser/parse_oper.c:314
-#: commands/tablecmds.c:11007
+#: commands/tablecmds.c:10977
 #, c-format
 msgid "could not identify an overlaps operator for foreign key"
 msgstr "無法確定外來鍵所需的重疊運算子"
 
 # parser/parse_oper.c:185 utils/adt/arrayfuncs.c:2581
 # utils/adt/ri_triggers.c:3641
-#: commands/tablecmds.c:11008
+#: commands/tablecmds.c:10978
 #, c-format
 msgid "could not identify an equality operator for foreign key"
 msgstr "無法確定外來鍵所需的相等運算子"
 
 # commands/tablecmds.c:3863
-#: commands/tablecmds.c:11073 commands/tablecmds.c:11107
+#: commands/tablecmds.c:11043 commands/tablecmds.c:11077
 #, c-format
 msgid "foreign key constraint \"%s\" cannot be implemented"
 msgstr "外來鍵限制 \"%s\" 不能實作"
 
 # commands/tablecmds.c:3866
-#: commands/tablecmds.c:11075
+#: commands/tablecmds.c:11045
 #, c-format
 msgid "Key columns \"%s\" of the referencing table and \"%s\" of the referenced table are of incompatible types: %s and %s."
 msgstr "引用資料表的索引鍵欄位 \"%s\" 與被引用資料表的索引鍵欄位 \"%s\" 型別不相容: %s 和 %s。"
 
-#: commands/tablecmds.c:11108
+#: commands/tablecmds.c:11078
 #, c-format
 msgid "Key columns \"%s\" of the referencing table and \"%s\" of the referenced table have incompatible collations: \"%s\" and \"%s\".  If either collation is nondeterministic, then both collations have to be the same."
 msgstr "引用資料表的索引鍵欄位 \"%s\" 與被引用資料表的索引鍵欄位 \"%s\" 定序不相容: \"%s\" 和 \"%s\"。如果任一定序是非確定性的，則兩個定序必須相同。"
 
-#: commands/tablecmds.c:11314
+#: commands/tablecmds.c:11284
 #, c-format
 msgid "column \"%s\" referenced in ON DELETE SET action must be part of foreign key"
 msgstr "ON DELETE SET 動作中引用的欄位 \"%s\" 必須是外來鍵的一部分"
 
 # commands/typecmds.c:617 commands/typecmds.c:1504
-#: commands/tablecmds.c:11698 commands/tablecmds.c:12131
+#: commands/tablecmds.c:11668 commands/tablecmds.c:12101
 #: parser/parse_utilcmd.c:941 parser/parse_utilcmd.c:1086
 #, c-format
 msgid "foreign key constraints are not supported on foreign tables"
 msgstr "外部資料表上不支援外來鍵條件約束"
 
-#: commands/tablecmds.c:12114
+#: commands/tablecmds.c:12084
 #, c-format
 msgid "cannot attach table \"%s\" as a partition because it is referenced by foreign key \"%s\""
 msgstr "不能將資料表 \"%s\" 附加為分割，因為外來鍵 \"%s\" 引用它"
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:12395
+#: commands/tablecmds.c:12365
 #, c-format
 msgid "constraint \"%s\" enforceability conflicts with constraint \"%s\" on relation \"%s\""
 msgstr "條件約束 \"%1$s\" 的強制執行屬性與關聯 \"%3$s\" 上的條件約束 \"%2$s\" 衝突"
 
 # commands/tablecmds.c:2807
-#: commands/tablecmds.c:12857
+#: commands/tablecmds.c:12827
 #, c-format
 msgid "constraint must be altered in child tables too"
 msgstr "也必須修改子資料表中的條件約束"
@@ -13621,8 +13621,8 @@ msgstr "也必須修改子資料表中的條件約束"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:12886 commands/tablecmds.c:13591
-#: commands/tablecmds.c:14709 commands/tablecmds.c:14938
+#: commands/tablecmds.c:12856 commands/tablecmds.c:13561
+#: commands/tablecmds.c:14679 commands/tablecmds.c:14908
 #, c-format
 msgid "constraint \"%s\" of relation \"%s\" does not exist"
 msgstr "限制 \"%s\" (屬於關聯 \"%s\") 不存在"
@@ -13634,13 +13634,13 @@ msgstr "限制 \"%s\" (屬於關聯 \"%s\") 不存在"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:12893
+#: commands/tablecmds.c:12863
 #, c-format
 msgid "constraint \"%s\" of relation \"%s\" is not a foreign key constraint"
 msgstr "關聯 \"%2$s\" 的條件約束 \"%1$s\" 不是外來鍵條件約束"
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:12898
+#: commands/tablecmds.c:12868
 #, c-format
 msgid "cannot alter enforceability of constraint \"%s\" of relation \"%s\""
 msgstr "不能修改關聯 \"%2$s\" 的條件約束 \"%1$s\" 的強制執行屬性"
@@ -13652,105 +13652,105 @@ msgstr "不能修改關聯 \"%2$s\" 的條件約束 \"%1$s\" 的強制執行屬�
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:12904
+#: commands/tablecmds.c:12874
 #, c-format
 msgid "constraint \"%s\" of relation \"%s\" is not a not-null constraint"
 msgstr "關聯 \"%2$s\" 的條件約束 \"%1$s\" 不是非空條件約束"
 
 # commands/comment.c:928
-#: commands/tablecmds.c:12910
+#: commands/tablecmds.c:12880
 #, c-format
 msgid "not-null constraint \"%s\" on partitioned table \"%s\" cannot be NO INHERIT"
 msgstr "分割資料表 \"%2$s\" 上的非空條件約束 \"%1$s\" 不能為 NO INHERIT"
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:12918
+#: commands/tablecmds.c:12888
 #, c-format
 msgid "cannot alter inherited constraint \"%s\" on relation \"%s\""
 msgstr "不能修改關聯 \"%2$s\" 上的繼承條件約束 \"%1$s\""
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:12958
+#: commands/tablecmds.c:12928
 #, c-format
 msgid "cannot alter constraint \"%s\" on relation \"%s\""
 msgstr "不能修改關聯 \"%2$s\" 上的條件約束 \"%1$s\""
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:12961
+#: commands/tablecmds.c:12931
 #, c-format
 msgid "Constraint \"%s\" is derived from constraint \"%s\" of relation \"%s\"."
 msgstr "條件約束 \"%1$s\" 衍生自關聯 \"%3$s\" 的條件約束 \"%2$s\"。"
 
-#: commands/tablecmds.c:12963
+#: commands/tablecmds.c:12933
 #, c-format
 msgid "You may alter the constraint it derives from instead."
 msgstr "可以改為修改它所衍生自的條件約束。"
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:13600
+#: commands/tablecmds.c:13570
 #, c-format
 msgid "cannot validate constraint \"%s\" of relation \"%s\""
 msgstr "不能驗證關聯 \"%2$s\" 的條件約束 \"%1$s\""
 
 # input.c:213
-#: commands/tablecmds.c:13602
+#: commands/tablecmds.c:13572
 #, c-format
 msgid "This operation is not supported for this type of constraint."
 msgstr "此類條件約束不支援此操作。"
 
-#: commands/tablecmds.c:13607
+#: commands/tablecmds.c:13577
 #, c-format
 msgid "cannot validate NOT ENFORCED constraint"
 msgstr "不能驗證 NOT ENFORCED 條件約束"
 
 # commands/tablecmds.c:2807
-#: commands/tablecmds.c:13819 commands/tablecmds.c:13919
+#: commands/tablecmds.c:13789 commands/tablecmds.c:13889
 #, c-format
 msgid "constraint must be validated on child tables too"
 msgstr "也必須驗證子資料表中的條件約束"
 
 # commands/tablecmds.c:3968
-#: commands/tablecmds.c:13996
+#: commands/tablecmds.c:13966
 #, c-format
 msgid "column \"%s\" referenced in foreign key constraint does not exist"
 msgstr "外來鍵限制中所參考的欄位 \"%s\" 不存在"
 
-#: commands/tablecmds.c:14002
+#: commands/tablecmds.c:13972
 #, c-format
 msgid "system columns cannot be used in foreign keys"
 msgstr "系統欄位不能用於外來鍵"
 
 # commands/tablecmds.c:3973
-#: commands/tablecmds.c:14006
+#: commands/tablecmds.c:13976
 #, c-format
 msgid "cannot have more than %d keys in a foreign key"
 msgstr "外來鍵的欄位數不能超過 %d"
 
 # commands/tablecmds.c:4042
-#: commands/tablecmds.c:14074
+#: commands/tablecmds.c:14044
 #, c-format
 msgid "cannot use a deferrable primary key for referenced table \"%s\""
 msgstr "不能使用被引用資料表 \"%s\" 的可延遲主索引鍵"
 
 # commands/tablecmds.c:4042
-#: commands/tablecmds.c:14091
+#: commands/tablecmds.c:14061
 #, c-format
 msgid "there is no primary key for referenced table \"%s\""
 msgstr "被參考的資料表 \"%s\" 沒有主索引鍵"
 
-#: commands/tablecmds.c:14164
+#: commands/tablecmds.c:14134
 #, c-format
 msgid "foreign key referenced-columns list must not contain duplicates"
 msgstr "外來鍵的被引用欄位清單不得包含重複欄位"
 
 # commands/tablecmds.c:4160
-#: commands/tablecmds.c:14267
+#: commands/tablecmds.c:14237
 #, c-format
 msgid "cannot use a deferrable unique constraint for referenced table \"%s\""
 msgstr "不能使用被引用資料表 \"%s\" 的可延遲唯一條件約束"
 
 # commands/tablecmds.c:4160
-#: commands/tablecmds.c:14272
+#: commands/tablecmds.c:14242
 #, c-format
 msgid "there is no unique constraint matching given keys for referenced table \"%s\""
 msgstr "沒有唯一限制符合被參考資料表 \"%s\" 之指定索引鍵"
@@ -13762,366 +13762,366 @@ msgstr "沒有唯一限制符合被參考資料表 \"%s\" 之指定索引鍵"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:14713
+#: commands/tablecmds.c:14683
 #, c-format
 msgid "constraint \"%s\" of relation \"%s\" does not exist, skipping"
 msgstr "關聯 \"%2$s\" 的限制 \"%1$s\" 不存在，跳過"
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:14758
+#: commands/tablecmds.c:14728
 #, c-format
 msgid "cannot drop inherited constraint \"%s\" of relation \"%s\""
 msgstr "不能捨棄繼承的限制 \"%s\" (屬於關聯 \"%s\")"
 
 # commands/tablecmds.c:3115
-#: commands/tablecmds.c:14810
+#: commands/tablecmds.c:14780
 #, c-format
 msgid "column \"%s\" is in a primary key"
 msgstr "欄位 \"%s\" 是主索引鍵的一部分"
 
 # commands/tablecmds.c:3115
-#: commands/tablecmds.c:14818
+#: commands/tablecmds.c:14788
 #, c-format
 msgid "column \"%s\" is in index used as replica identity"
 msgstr "欄位 \"%s\" 包含在用作 REPLICA IDENTITY 的索引中"
 
 # catalog/pg_aggregate.c:165 catalog/pg_proc.c:124 executor/functions.c:1082
-#: commands/tablecmds.c:15051
+#: commands/tablecmds.c:15021
 #, c-format
 msgid "cannot alter column type of typed table"
 msgstr "不能更改型別化資料表的欄位型別"
 
-#: commands/tablecmds.c:15079
+#: commands/tablecmds.c:15049
 #, c-format
 msgid "cannot specify USING when altering type of generated column"
 msgstr "修改產生欄位的資料型別時不能指定 USING"
 
 # commands/tablecmds.c:4580
-#: commands/tablecmds.c:15091
+#: commands/tablecmds.c:15061
 #, c-format
 msgid "cannot alter inherited column \"%s\""
 msgstr "不能修改繼承的欄位 \"%s\""
 
 # commands/tablecmds.c:2741
-#: commands/tablecmds.c:15100
+#: commands/tablecmds.c:15070
 #, c-format
 msgid "cannot alter column \"%s\" because it is part of the partition key of relation \"%s\""
 msgstr "不能修改欄位 \"%1$s\"，因為它是關聯 \"%2$s\" 分割索引鍵的一部分"
 
 # commands/tablecmds.c:4738
-#: commands/tablecmds.c:15155
+#: commands/tablecmds.c:15125
 #, c-format
 msgid "result of USING clause for column \"%s\" cannot be cast automatically to type %s"
 msgstr "欄位 \"%s\" 的 USING 子句結果不能自動轉換為型別 %s"
 
 # utils/init/miscinit.c:900
-#: commands/tablecmds.c:15158
+#: commands/tablecmds.c:15128
 #, c-format
 msgid "You might need to add an explicit cast."
 msgstr "可能需要加入明確的型別轉換。"
 
 # commands/tablecmds.c:4647
-#: commands/tablecmds.c:15162
+#: commands/tablecmds.c:15132
 #, c-format
 msgid "column \"%s\" cannot be cast automatically to type %s"
 msgstr "欄位 \"%s\" 不能自動轉換為型別 %s"
 
 # utils/init/miscinit.c:900
 #. translator: USING is SQL, don't translate it
-#: commands/tablecmds.c:15166
+#: commands/tablecmds.c:15136
 #, c-format
 msgid "You might need to specify \"USING %s::%s\"."
 msgstr "可能需要指定 \"USING %s::%s\"。"
 
 # commands/tablecmds.c:3455
-#: commands/tablecmds.c:15269
+#: commands/tablecmds.c:15239
 #, c-format
 msgid "cannot alter inherited column \"%s\" of relation \"%s\""
 msgstr "不能修改關聯 \"%2$s\" 的繼承欄位 \"%1$s\""
 
-#: commands/tablecmds.c:15298
+#: commands/tablecmds.c:15268
 #, c-format
 msgid "USING expression contains a whole-row table reference."
 msgstr "USING 運算式包含整列資料表引用。"
 
 # commands/tablecmds.c:4673
-#: commands/tablecmds.c:15309
+#: commands/tablecmds.c:15279
 #, c-format
 msgid "type of inherited column \"%s\" must be changed in child tables too"
 msgstr "繼承之欄位 \"%s\" 的型別也必須在子資料表中變更"
 
 # commands/tablecmds.c:4711
-#: commands/tablecmds.c:15435
+#: commands/tablecmds.c:15405
 #, c-format
 msgid "cannot alter type of column \"%s\" twice"
 msgstr "不能修改欄位 \"%s\" 的型別兩次"
 
 # commands/tablecmds.c:4738
-#: commands/tablecmds.c:15473
+#: commands/tablecmds.c:15443
 #, c-format
 msgid "generation expression for column \"%s\" cannot be cast automatically to type %s"
 msgstr "欄位 \"%s\" 的產生運算式不能自動轉換為型別 %s"
 
 # commands/tablecmds.c:4738
-#: commands/tablecmds.c:15478
+#: commands/tablecmds.c:15448
 #, c-format
 msgid "default for column \"%s\" cannot be cast automatically to type %s"
 msgstr "欄位 \"%s\" 的預設值不能自動轉換為型別 %s"
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:15831
+#: commands/tablecmds.c:15801
 #, c-format
 msgid "cannot alter type of a column used by a function or procedure"
 msgstr "不能修改函式或程序所使用的欄位的型別"
 
 # commands/tablecmds.c:4839
-#: commands/tablecmds.c:15832 commands/tablecmds.c:15847
-#: commands/tablecmds.c:15867 commands/tablecmds.c:15886
-#: commands/tablecmds.c:15945
+#: commands/tablecmds.c:15802 commands/tablecmds.c:15817
+#: commands/tablecmds.c:15837 commands/tablecmds.c:15856
+#: commands/tablecmds.c:15915
 #, c-format
 msgid "%s depends on column \"%s\""
 msgstr "%s 依存於欄位 \"%s\""
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:15846
+#: commands/tablecmds.c:15816
 #, c-format
 msgid "cannot alter type of a column used by a view or rule"
 msgstr "不能修改被檢視或規則使用的欄位型別"
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:15866
+#: commands/tablecmds.c:15836
 #, c-format
 msgid "cannot alter type of a column used in a trigger definition"
 msgstr "不能修改觸發器定義中使用的欄位型別"
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:15885
+#: commands/tablecmds.c:15855
 #, c-format
 msgid "cannot alter type of a column used in a policy definition"
 msgstr "不能修改原則定義中使用的欄位的型別"
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:15916
+#: commands/tablecmds.c:15886
 #, c-format
 msgid "cannot alter type of a column used by a generated column"
 msgstr "不能修改產生欄位所使用的欄位的型別"
 
 # commands/tablecmds.c:4580
-#: commands/tablecmds.c:15917
+#: commands/tablecmds.c:15887
 #, c-format
 msgid "Column \"%s\" is used by generated column \"%s\"."
 msgstr "產生欄位 \"%2$s\" 使用欄位 \"%1$s\"。"
 
 # commands/tablecmds.c:4838
-#: commands/tablecmds.c:15944
+#: commands/tablecmds.c:15914
 #, c-format
 msgid "cannot alter type of a column used by a publication WHERE clause"
 msgstr "不能修改發布的 WHERE 子句所使用的欄位的型別"
 
 # commands/view.c:187
-#: commands/tablecmds.c:16839 commands/tablecmds.c:16851
+#: commands/tablecmds.c:16809 commands/tablecmds.c:16821
 #, c-format
 msgid "cannot change owner of index \"%s\""
 msgstr "不能變更索引 \"%s\" 的擁有者"
 
-#: commands/tablecmds.c:16841 commands/tablecmds.c:16853
+#: commands/tablecmds.c:16811 commands/tablecmds.c:16823
 #, c-format
 msgid "Change the ownership of the index's table instead."
 msgstr "改為變更該索引所屬資料表的擁有者。"
 
 # executor/execMain.c:814
-#: commands/tablecmds.c:16867
+#: commands/tablecmds.c:16837
 #, c-format
 msgid "cannot change owner of sequence \"%s\""
 msgstr "不能變更序列 \"%s\" 的擁有者"
 
 # commands/view.c:187
-#: commands/tablecmds.c:16892
+#: commands/tablecmds.c:16862
 #, c-format
 msgid "cannot change owner of relation \"%s\""
 msgstr "不能變更關聯 \"%s\" 的擁有者"
 
 # commands/tablecmds.c:5395
-#: commands/tablecmds.c:17359
+#: commands/tablecmds.c:17329
 #, c-format
 msgid "cannot have multiple SET TABLESPACE subcommands"
 msgstr "不允許多個 SET TABLESPACE 子命令"
 
 # commands/copy.c:1012
-#: commands/tablecmds.c:17438
+#: commands/tablecmds.c:17408
 #, c-format
 msgid "cannot set options for relation \"%s\""
 msgstr "不能為關聯 \"%s\" 設定選項"
 
-#: commands/tablecmds.c:17472 commands/view.c:440
+#: commands/tablecmds.c:17442 commands/view.c:440
 #, c-format
 msgid "WITH CHECK OPTION is supported only on automatically updatable views"
 msgstr "WITH CHECK OPTION 僅支援自動可更新的檢視表"
 
-#: commands/tablecmds.c:17725
+#: commands/tablecmds.c:17695
 #, c-format
 msgid "only tables, indexes, and materialized views exist in tablespaces"
 msgstr "表空間中只存在資料表、索引和實體化檢視表"
 
-#: commands/tablecmds.c:17737
+#: commands/tablecmds.c:17707
 #, c-format
 msgid "cannot move relations in to or out of pg_global tablespace"
 msgstr "不能將關聯移入或移出 pg_global 表空間"
 
 # commands/tablecmds.c:724 parser/analyze.c:1055 parser/analyze.c:1261
-#: commands/tablecmds.c:17829
+#: commands/tablecmds.c:17799
 #, c-format
 msgid "aborting because lock on relation \"%s.%s\" is not available"
 msgstr "由於關聯 \"%s.%s\" 上的鎖定不可用而中止"
 
 # describe.c:1542
-#: commands/tablecmds.c:17845
+#: commands/tablecmds.c:17815
 #, c-format
 msgid "no matching relations in tablespace \"%s\" found"
 msgstr "表空間 \"%s\" 中未找到符合的關聯"
 
 # commands/dbcommands.c:504
-#: commands/tablecmds.c:17967
+#: commands/tablecmds.c:17937
 #, c-format
 msgid "cannot change inheritance of typed table"
 msgstr "不能變更型別化資料表的繼承關係"
 
 # commands/dbcommands.c:504
-#: commands/tablecmds.c:17972 commands/tablecmds.c:18556
+#: commands/tablecmds.c:17942 commands/tablecmds.c:18526
 #, c-format
 msgid "cannot change inheritance of a partition"
 msgstr "不能變更分割的繼承關聯"
 
 # commands/dbcommands.c:504
-#: commands/tablecmds.c:17977
+#: commands/tablecmds.c:17947
 #, c-format
 msgid "cannot change inheritance of partitioned table"
 msgstr "不能變更分割資料表的繼承關聯"
 
 # commands/tablecmds.c:2199
-#: commands/tablecmds.c:18024
+#: commands/tablecmds.c:17994
 #, c-format
 msgid "cannot inherit to temporary relation of another session"
 msgstr "不能為另一個工作階段的暫存關聯新增繼承關聯"
 
 # commands/tablecmds.c:730
-#: commands/tablecmds.c:18037
+#: commands/tablecmds.c:18007
 #, c-format
 msgid "cannot inherit from a partition"
 msgstr "不能從分割繼承"
 
-#: commands/tablecmds.c:18059 commands/tablecmds.c:21107
+#: commands/tablecmds.c:18029 commands/tablecmds.c:21077
 #, c-format
 msgid "circular inheritance not allowed"
 msgstr "不允許循環繼承"
 
 # rewrite/rewriteDefine.c:363
-#: commands/tablecmds.c:18060 commands/tablecmds.c:21108
+#: commands/tablecmds.c:18030 commands/tablecmds.c:21078
 #, c-format
 msgid "\"%s\" is already a child of \"%s\"."
 msgstr "\"%s\" 已經是 \"%s\" 的子系。"
 
 # commands/comment.c:836 commands/trigger.c:483 commands/trigger.c:697
-#: commands/tablecmds.c:18073
+#: commands/tablecmds.c:18043
 #, c-format
 msgid "trigger \"%s\" prevents table \"%s\" from becoming an inheritance child"
 msgstr "觸發器 \"%s\" 阻止資料表 \"%s\" 成為繼承子資料表"
 
-#: commands/tablecmds.c:18075
+#: commands/tablecmds.c:18045
 #, c-format
 msgid "ROW triggers with transition tables are not supported in inheritance hierarchies."
 msgstr "繼承階層中不支援帶有轉換資料表的資料列層級觸發器。"
 
-#: commands/tablecmds.c:18276 commands/tablecmds.c:18525
+#: commands/tablecmds.c:18246 commands/tablecmds.c:18495
 #, c-format
 msgid "column \"%s\" in child table \"%s\" must be marked NOT NULL"
 msgstr "子資料表 \"%2$s\" 中的欄位 \"%1$s\" 必須標記為 NOT NULL"
 
-#: commands/tablecmds.c:18286
+#: commands/tablecmds.c:18256
 #, c-format
 msgid "column \"%s\" in child table must be a generated column"
 msgstr "子資料表中的欄位 \"%s\" 必須是產生欄位"
 
-#: commands/tablecmds.c:18290
+#: commands/tablecmds.c:18260
 #, c-format
 msgid "column \"%s\" in child table must not be a generated column"
 msgstr "子資料表中的欄位 \"%s\" 不得是產生欄位"
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:18336
+#: commands/tablecmds.c:18306
 #, c-format
 msgid "child table is missing column \"%s\""
 msgstr "子資料表缺少欄位 \"%s\""
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:18453
+#: commands/tablecmds.c:18423
 #, c-format
 msgid "child table \"%s\" has different definition for check constraint \"%s\""
 msgstr "子資料表 \"%s\" 有檢查限制 \"%s\" 的不同定義"
 
-#: commands/tablecmds.c:18462
+#: commands/tablecmds.c:18432
 #, c-format
 msgid "constraint \"%s\" conflicts with non-inherited constraint on child table \"%s\""
 msgstr "條件約束 \"%1$s\" 與子資料表 \"%2$s\" 上的不可繼承條件約束衝突"
 
-#: commands/tablecmds.c:18473
+#: commands/tablecmds.c:18443
 #, c-format
 msgid "constraint \"%s\" conflicts with NOT VALID constraint on child table \"%s\""
 msgstr "條件約束 \"%s\" 與子資料表 \"%s\" 上的 NOT VALID 條件約束衝突"
 
-#: commands/tablecmds.c:18484
+#: commands/tablecmds.c:18454
 #, c-format
 msgid "constraint \"%s\" conflicts with NOT ENFORCED constraint on child table \"%s\""
 msgstr "條件約束 \"%s\" 與子資料表 \"%s\" 上的 NOT ENFORCED 條件約束衝突"
 
-#: commands/tablecmds.c:18533
+#: commands/tablecmds.c:18503
 #, c-format
 msgid "child table is missing constraint \"%s\""
 msgstr "子資料表缺少限制 \"%s\""
 
 # commands/conversioncmds.c:151
-#: commands/tablecmds.c:18620
+#: commands/tablecmds.c:18590
 #, c-format
 msgid "partition \"%s\" already pending detach in partitioned table \"%s.%s\""
 msgstr "分割 \"%s\" 在分割資料表 \"%s.%s\" 中已有待完成的分離操作"
 
 # catalog/namespace.c:200 utils/adt/regproc.c:837
-#: commands/tablecmds.c:18649 commands/tablecmds.c:18697
+#: commands/tablecmds.c:18619 commands/tablecmds.c:18667
 #, c-format
 msgid "relation \"%s\" is not a partition of relation \"%s\""
 msgstr "關聯 \"%s\" 不是關聯 \"%s\" 的分割"
 
 # catalog/namespace.c:200 utils/adt/regproc.c:837
-#: commands/tablecmds.c:18703
+#: commands/tablecmds.c:18673
 #, c-format
 msgid "relation \"%s\" is not a parent of relation \"%s\""
 msgstr "關聯 \"%s\" 不是關聯 \"%s\" 的父系"
 
 # commands/functioncmds.c:179 parser/parse_oper.c:113 parser/parse_oper.c:124
-#: commands/tablecmds.c:18979
+#: commands/tablecmds.c:18949
 #, c-format
 msgid "typed tables cannot inherit"
 msgstr "型別化資料表不能繼承"
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:19009
+#: commands/tablecmds.c:18979
 #, c-format
 msgid "table is missing column \"%s\""
 msgstr "資料表缺少欄位 \"%s\""
 
-#: commands/tablecmds.c:19020
+#: commands/tablecmds.c:18990
 #, c-format
 msgid "table has column \"%s\" where type requires \"%s\""
 msgstr "資料表有欄位 \"%s\"，但型別要求此處為欄位 \"%s\""
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:19029
+#: commands/tablecmds.c:18999
 #, c-format
 msgid "table \"%s\" has different type for column \"%s\""
 msgstr "資料表 \"%s\" 的欄位 \"%s\" 有不同的型別"
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:19043
+#: commands/tablecmds.c:19013
 #, c-format
 msgid "table has extra column \"%s\""
 msgstr "資料表有額外欄位 \"%s\""
@@ -14129,140 +14129,140 @@ msgstr "資料表有額外欄位 \"%s\""
 # commands/comment.c:341 commands/indexcmds.c:136 commands/indexcmds.c:937
 # commands/lockcmds.c:68 commands/tablecmds.c:541 commands/tablecmds.c:2594
 # commands/trigger.c:141 commands/trigger.c:546 tcop/utility.c:78
-#: commands/tablecmds.c:19095
+#: commands/tablecmds.c:19065
 #, c-format
 msgid "\"%s\" is not a typed table"
 msgstr "\"%s\" 不是型別化資料表"
 
 # commands/indexcmds.c:406
-#: commands/tablecmds.c:19275
+#: commands/tablecmds.c:19245
 #, c-format
 msgid "cannot use non-unique index \"%s\" as replica identity"
 msgstr "不能將非唯一索引 \"%s\" 用作 REPLICA IDENTITY"
 
-#: commands/tablecmds.c:19281
+#: commands/tablecmds.c:19251
 #, c-format
 msgid "cannot use non-immediate index \"%s\" as replica identity"
 msgstr "不能將唯一性檢查可延遲的索引 \"%s\" 用作 REPLICA IDENTITY"
 
 # commands/indexcmds.c:406
-#: commands/tablecmds.c:19287
+#: commands/tablecmds.c:19257
 #, c-format
 msgid "cannot use expression index \"%s\" as replica identity"
 msgstr "不能將運算式索引 \"%s\" 用作 REPLICA IDENTITY"
 
 # commands/cluster.c:339
-#: commands/tablecmds.c:19293
+#: commands/tablecmds.c:19263
 #, c-format
 msgid "cannot use partial index \"%s\" as replica identity"
 msgstr "不能將部分索引 \"%s\" 用作 REPLICA IDENTITY"
 
-#: commands/tablecmds.c:19312
+#: commands/tablecmds.c:19282
 #, c-format
 msgid "index \"%s\" cannot be used as replica identity because column %d is a system column"
 msgstr "索引 \"%s\" 不能用作 REPLICA IDENTITY，因為欄位 %d 是系統欄位"
 
-#: commands/tablecmds.c:19319
+#: commands/tablecmds.c:19289
 #, c-format
 msgid "index \"%s\" cannot be used as replica identity because column \"%s\" is nullable"
 msgstr "索引 \"%s\" 不能用作 REPLICA IDENTITY，因為欄位 \"%s\" 允許為 NULL"
 
-#: commands/tablecmds.c:19334
+#: commands/tablecmds.c:19304
 #, c-format
 msgid "cannot use index \"%s\" as replica identity"
 msgstr "不能將索引 \"%s\" 用作 REPLICA IDENTITY"
 
 # commands/typecmds.c:1814
 #. translator: third %s is a constraint characteristic such as NOT VALID
-#: commands/tablecmds.c:19337
+#: commands/tablecmds.c:19307
 #, c-format
 msgid "The constraint \"%s\" on column \"%s\" is marked %s."
 msgstr "欄位 \"%2$s\" 上的條件約束 \"%1$s\" 標記為 %3$s。"
 
 # rewrite/rewriteDefine.c:407
-#: commands/tablecmds.c:19588
+#: commands/tablecmds.c:19558
 #, c-format
 msgid "cannot change logged status of table \"%s\" because it is temporary"
 msgstr "不能變更資料表 \"%s\" 的 WAL 記錄狀態，因為它是暫存資料表"
 
 # rewrite/rewriteDefine.c:407
-#: commands/tablecmds.c:19612
+#: commands/tablecmds.c:19582
 #, c-format
 msgid "cannot change table \"%s\" to unlogged because it is part of a publication"
 msgstr "不能將資料表 \"%s\" 變更為不記錄 WAL，因為它屬於某個發布"
 
 # commands/aggregatecmds.c:115
-#: commands/tablecmds.c:19614
+#: commands/tablecmds.c:19584
 #, c-format
 msgid "Unlogged relations cannot be replicated."
 msgstr "不能複寫不記錄 WAL 的關聯。"
 
 # rewrite/rewriteDefine.c:427
-#: commands/tablecmds.c:19659
+#: commands/tablecmds.c:19629
 #, c-format
 msgid "could not change table \"%s\" to logged because it references unlogged table \"%s\""
 msgstr "無法將資料表 \"%s\" 變更為記錄 WAL，因為它引用不記錄 WAL 的資料表 \"%s\""
 
 # rewrite/rewriteDefine.c:427
-#: commands/tablecmds.c:19669
+#: commands/tablecmds.c:19639
 #, c-format
 msgid "could not change table \"%s\" to unlogged because it references logged table \"%s\""
 msgstr "無法將資料表 \"%s\" 變更為不記錄 WAL，因為它引用記錄 WAL 的資料表 \"%s\""
 
-#: commands/tablecmds.c:19733
+#: commands/tablecmds.c:19703
 #, c-format
 msgid "cannot move an owned sequence into another schema"
 msgstr "不能將歸屬於欄位的序列移至另一個 schema"
 
 # commands/conversioncmds.c:151
-#: commands/tablecmds.c:19841
+#: commands/tablecmds.c:19811
 #, c-format
 msgid "relation \"%s\" already exists in schema \"%s\""
 msgstr "關聯 \"%s\" 已經存在於 schema \"%s\""
 
 # commands/tablecmds.c:2588
-#: commands/tablecmds.c:20266
+#: commands/tablecmds.c:20236
 #, c-format
 msgid "\"%s\" is not a table or materialized view"
 msgstr "\"%s\" 不是資料表或實體化檢視表"
 
 # access/heap/heapam.c:628 access/heap/heapam.c:663 access/heap/heapam.c:698
 # catalog/aclchk.c:293
-#: commands/tablecmds.c:20419
+#: commands/tablecmds.c:20389
 #, c-format
 msgid "\"%s\" is not a composite type"
 msgstr "\"%s\" 不是複合型別"
 
 # commands/view.c:187
-#: commands/tablecmds.c:20449
+#: commands/tablecmds.c:20419
 #, c-format
 msgid "cannot change schema of index \"%s\""
 msgstr "不能變更索引 \"%s\" 所屬的 schema"
 
-#: commands/tablecmds.c:20451 commands/tablecmds.c:20465
+#: commands/tablecmds.c:20421 commands/tablecmds.c:20435
 #, c-format
 msgid "Change the schema of the table instead."
 msgstr "改為變更資料表所屬的 schema。"
 
 # utils/adt/numeric.c:1761
-#: commands/tablecmds.c:20455
+#: commands/tablecmds.c:20425
 #, c-format
 msgid "cannot change schema of composite type \"%s\""
 msgstr "不能變更複合型別 \"%s\" 所屬的 schema"
 
 # executor/execMain.c:820
-#: commands/tablecmds.c:20463
+#: commands/tablecmds.c:20433
 #, c-format
 msgid "cannot change schema of TOAST table \"%s\""
 msgstr "不能變更 TOAST 資料表 \"%s\" 所屬的 schema"
 
-#: commands/tablecmds.c:20495
+#: commands/tablecmds.c:20465
 #, c-format
 msgid "cannot use \"list\" partition strategy with more than one column"
 msgstr "使用 \"list\" 分割策略時，分割索引鍵不能包含多個欄位"
 
 # commands/indexcmds.c:318 commands/indexcmds.c:456 parser/analyze.c:1299
-#: commands/tablecmds.c:20561
+#: commands/tablecmds.c:20531
 #, c-format
 msgid "column \"%s\" named in partition key does not exist"
 msgstr "分割索引鍵中指定的欄位 \"%s\" 不存在"
@@ -14270,195 +14270,195 @@ msgstr "分割索引鍵中指定的欄位 \"%s\" 不存在"
 # commands/tablecmds.c:3079 commands/tablecmds.c:3172
 # commands/tablecmds.c:3222 commands/tablecmds.c:3318
 # commands/tablecmds.c:3379 commands/tablecmds.c:4573
-#: commands/tablecmds.c:20569
+#: commands/tablecmds.c:20539
 #, c-format
 msgid "cannot use system column \"%s\" in partition key"
 msgstr "不能在分割索引鍵中使用系統欄位 \"%s\""
 
 # commands/tablecmds.c:4580
-#: commands/tablecmds.c:20583 commands/tablecmds.c:20665
+#: commands/tablecmds.c:20553 commands/tablecmds.c:20635
 #, c-format
 msgid "cannot use generated column in partition key"
 msgstr "不能在分割索引鍵中使用產生欄位"
 
-#: commands/tablecmds.c:20652
+#: commands/tablecmds.c:20622
 #, c-format
 msgid "partition key expressions cannot contain system column references"
 msgstr "分割索引鍵運算式不能包含系統欄位引用"
 
 # commands/indexcmds.c:509
-#: commands/tablecmds.c:20716
+#: commands/tablecmds.c:20686
 #, c-format
 msgid "functions in partition key expression must be marked IMMUTABLE"
 msgstr "分割索引鍵運算式中的函式必須標記為 IMMUTABLE"
 
 # commands/tablecmds.c:3973
-#: commands/tablecmds.c:20725
+#: commands/tablecmds.c:20695
 #, c-format
 msgid "cannot use constant expression as partition key"
 msgstr "不能將常數運算式用作分割索引鍵"
 
 # access/common/tupdesc.c:679
-#: commands/tablecmds.c:20746
+#: commands/tablecmds.c:20716
 #, c-format
 msgid "could not determine which collation to use for partition expression"
 msgstr "無法判斷分割運算式該用何種定序"
 
 # commands/indexcmds.c:570
-#: commands/tablecmds.c:20781
+#: commands/tablecmds.c:20751
 #, c-format
 msgid "You must specify a hash operator class or define a default hash operator class for the data type."
 msgstr "您必須為該資料型別指定雜湊運算子類別或定義預設的雜湊運算子類別。"
 
 # commands/indexcmds.c:570
-#: commands/tablecmds.c:20787
+#: commands/tablecmds.c:20757
 #, c-format
 msgid "You must specify a btree operator class or define a default btree operator class for the data type."
 msgstr "您必須為該資料型別指定 btree 運算子類別或定義預設的 btree 運算子類別。"
 
 # rewrite/rewriteDefine.c:363
-#: commands/tablecmds.c:21047
+#: commands/tablecmds.c:21017
 #, c-format
 msgid "\"%s\" is already a partition"
 msgstr "\"%s\" 已是分割"
 
 # utils/adt/pseudotypes.c:253
-#: commands/tablecmds.c:21053
+#: commands/tablecmds.c:21023
 #, c-format
 msgid "cannot attach a typed table as partition"
 msgstr "不能將型別化資料表附加為分割"
 
-#: commands/tablecmds.c:21069
+#: commands/tablecmds.c:21039
 #, c-format
 msgid "cannot attach inheritance child as partition"
 msgstr "不能將繼承子資料表附加為分割"
 
 # commands/dbcommands.c:504
-#: commands/tablecmds.c:21083
+#: commands/tablecmds.c:21053
 #, c-format
 msgid "cannot attach inheritance parent as partition"
 msgstr "不能將繼承父資料表附加為分割"
 
-#: commands/tablecmds.c:21117
+#: commands/tablecmds.c:21087
 #, c-format
 msgid "cannot attach a temporary relation as partition of permanent relation \"%s\""
 msgstr "不能將暫存關聯附加為持久關聯 \"%s\" 的分割"
 
 # commands/tablecmds.c:730
-#: commands/tablecmds.c:21125
+#: commands/tablecmds.c:21095
 #, c-format
 msgid "cannot attach a permanent relation as partition of temporary relation \"%s\""
 msgstr "不能將持久關聯附加為暫存關聯 \"%s\" 的分割"
 
 # commands/tablecmds.c:573
-#: commands/tablecmds.c:21133
+#: commands/tablecmds.c:21103
 #, c-format
 msgid "cannot attach as partition of temporary relation of another session"
 msgstr "不能附加為另一個工作階段的暫存關聯的分割"
 
 # commands/tablecmds.c:5435
-#: commands/tablecmds.c:21140
+#: commands/tablecmds.c:21110
 #, c-format
 msgid "cannot attach temporary relation of another session as partition"
 msgstr "不能將另一個工作階段的暫存關聯附加為分割"
 
 # commands/tablecmds.c:2850
-#: commands/tablecmds.c:21160
+#: commands/tablecmds.c:21130
 #, c-format
 msgid "table \"%s\" being attached contains an identity column \"%s\""
 msgstr "正在附加的資料表 \"%s\" 包含識別欄位 \"%s\""
 
-#: commands/tablecmds.c:21162
+#: commands/tablecmds.c:21132
 #, c-format
 msgid "The new partition may not contain an identity column."
 msgstr "新分割不得包含識別欄位。"
 
 # parser/parse_func.c:1219 parser/parse_target.c:496
-#: commands/tablecmds.c:21170
+#: commands/tablecmds.c:21140
 #, c-format
 msgid "table \"%s\" contains column \"%s\" not found in parent \"%s\""
 msgstr "資料表 \"%1$s\" 包含父資料表 \"%3$s\" 中找不到的欄位 \"%2$s\""
 
-#: commands/tablecmds.c:21173
+#: commands/tablecmds.c:21143
 #, c-format
 msgid "The new partition may contain only the columns present in parent."
 msgstr "新分割只能包含父資料表中已有的欄位。"
 
 # commands/comment.c:836 commands/trigger.c:483 commands/trigger.c:697
-#: commands/tablecmds.c:21185
+#: commands/tablecmds.c:21155
 #, c-format
 msgid "trigger \"%s\" prevents table \"%s\" from becoming a partition"
 msgstr "觸發器 \"%s\" 阻止資料表 \"%s\" 成為分割"
 
 # commands/tablespace.c:386 commands/tablespace.c:483
-#: commands/tablecmds.c:21187
+#: commands/tablecmds.c:21157
 #, c-format
 msgid "ROW triggers with transition tables are not supported on partitions."
 msgstr "分割上不支援帶有轉換資料表的資料列層級觸發器。"
 
-#: commands/tablecmds.c:21369
+#: commands/tablecmds.c:21339
 #, c-format
 msgid "cannot attach foreign table \"%s\" as partition of partitioned table \"%s\""
 msgstr "不能將外部資料表 \"%s\" 附加為分割資料表 \"%s\" 的分割"
 
 # commands/indexcmds.c:956
-#: commands/tablecmds.c:21372
+#: commands/tablecmds.c:21342
 #, c-format
 msgid "Partitioned table \"%s\" contains unique indexes."
 msgstr "分割資料表 \"%s\" 包含唯一索引。"
 
-#: commands/tablecmds.c:21696
+#: commands/tablecmds.c:21666
 #, c-format
 msgid "cannot detach partitions concurrently when a default partition exists"
 msgstr "存在預設分割時，不能並行分離分割"
 
-#: commands/tablecmds.c:21808
+#: commands/tablecmds.c:21778
 #, c-format
 msgid "partitioned table \"%s\" was removed concurrently"
 msgstr "分割資料表 \"%s\" 已被並行刪除"
 
-#: commands/tablecmds.c:21814
+#: commands/tablecmds.c:21784
 #, c-format
 msgid "partition \"%s\" was removed concurrently"
 msgstr "分割 \"%s\" 已被並行刪除"
 
 # commands/view.c:187
-#: commands/tablecmds.c:22448 commands/tablecmds.c:22468
-#: commands/tablecmds.c:22489 commands/tablecmds.c:22508
-#: commands/tablecmds.c:22565
+#: commands/tablecmds.c:22418 commands/tablecmds.c:22438
+#: commands/tablecmds.c:22459 commands/tablecmds.c:22478
+#: commands/tablecmds.c:22535
 #, c-format
 msgid "cannot attach index \"%s\" as a partition of index \"%s\""
 msgstr "不能將索引 \"%s\" 附加為索引 \"%s\" 的分割"
 
-#: commands/tablecmds.c:22451
+#: commands/tablecmds.c:22421
 #, c-format
 msgid "Index \"%s\" is already attached to another index."
 msgstr "索引 \"%s\" 已附加到另一個索引。"
 
 # commands/cluster.c:326
-#: commands/tablecmds.c:22471
+#: commands/tablecmds.c:22441
 #, c-format
 msgid "Index \"%s\" is not an index on any partition of table \"%s\"."
 msgstr "索引 \"%s\" 不是資料表 \"%s\" 的任何分割上的索引。"
 
 # sql_help.h:65
-#: commands/tablecmds.c:22492
+#: commands/tablecmds.c:22462
 #, c-format
 msgid "The index definitions do not match."
 msgstr "索引定義不符。"
 
-#: commands/tablecmds.c:22511
+#: commands/tablecmds.c:22481
 #, c-format
 msgid "The index \"%s\" belongs to a constraint in table \"%s\" but no constraint exists for index \"%s\"."
 msgstr "索引 \"%s\" 屬於資料表 \"%s\" 中的條件約束，但不存在索引 \"%s\" 的條件約束。"
 
-#: commands/tablecmds.c:22568
+#: commands/tablecmds.c:22538
 #, c-format
 msgid "Another index is already attached for partition \"%s\"."
 msgstr "已為分割 \"%s\" 附加另一個索引。"
 
 # access/transam/xlog.c:4550
-#: commands/tablecmds.c:22696
+#: commands/tablecmds.c:22666
 #, c-format
 msgid "invalid primary key definition"
 msgstr "無效的主索引鍵定義"
@@ -14470,30 +14470,30 @@ msgstr "無效的主索引鍵定義"
 # parser/parse_relation.c:1647 parser/parse_relation.c:1705
 # parser/parse_relation.c:1919 parser/parse_type.c:94
 # utils/adt/ruleutils.c:1300
-#: commands/tablecmds.c:22697
+#: commands/tablecmds.c:22667
 #, c-format
 msgid "Column \"%s\" of relation \"%s\" is not marked NOT NULL."
 msgstr "關聯 \"%2$s\" 的欄位 \"%1$s\" 未標記為 NOT NULL。"
 
-#: commands/tablecmds.c:22832
+#: commands/tablecmds.c:22802
 #, c-format
 msgid "column data type %s does not support compression"
 msgstr "欄位的資料型別 %s 不支援壓縮"
 
 # fe-connect.c:2675
-#: commands/tablecmds.c:22839
+#: commands/tablecmds.c:22809
 #, c-format
 msgid "invalid compression method \"%s\""
 msgstr "無效的壓縮方法 \"%s\""
 
 # commands/tablecmds.c:3360
-#: commands/tablecmds.c:22865
+#: commands/tablecmds.c:22835
 #, c-format
 msgid "invalid storage type \"%s\""
 msgstr "不合法的儲存型別 \"%s\""
 
 # commands/tablecmds.c:3391
-#: commands/tablecmds.c:22875
+#: commands/tablecmds.c:22845
 #, c-format
 msgid "column data type %s can only have storage PLAIN"
 msgstr "欄位資料型別 %s 只能使用 PLAIN 儲存方式"
@@ -26290,7 +26290,7 @@ msgstr "正在從主伺服器取得時間軸 %u 的歷史檔案"
 msgid "could not write to WAL segment %s at offset %d, length %lu: %m"
 msgstr "無法向 WAL 片段 %s 位移 %d 處寫入長度為 %lu 的資料: %m"
 
-#: replication/walsender.c:522
+#: replication/walsender.c:523
 #, c-format
 msgid "cannot use %s with a logical replication slot"
 msgstr "不能將 %s 與邏輯複寫槽一起使用"
@@ -26300,7 +26300,7 @@ msgstr "不能將 %s 與邏輯複寫槽一起使用"
 # access/transam/xlog.c:2930 libpq/hba.c:911 libpq/hba.c:935
 # utils/error/elog.c:1118 utils/init/miscinit.c:783 utils/init/miscinit.c:889
 # utils/misc/database.c:68
-#: replication/walsender.c:626 storage/smgr/md.c:1880
+#: replication/walsender.c:627 storage/smgr/md.c:1880
 #, c-format
 msgid "could not seek to end of file \"%s\": %m"
 msgstr "無法定位至檔案 \"%s\" 的結尾: %m"
@@ -26310,27 +26310,27 @@ msgstr "無法定位至檔案 \"%s\" 的結尾: %m"
 # access/transam/xlog.c:2930 libpq/hba.c:911 libpq/hba.c:935
 # utils/error/elog.c:1118 utils/init/miscinit.c:783 utils/init/miscinit.c:889
 # utils/misc/database.c:68
-#: replication/walsender.c:630
+#: replication/walsender.c:631
 #, c-format
 msgid "could not seek to beginning of file \"%s\": %m"
 msgstr "無法定位到檔案 \"%s\" 的起始位置: %m"
 
-#: replication/walsender.c:846
+#: replication/walsender.c:847
 #, c-format
 msgid "cannot use a logical replication slot for physical replication"
 msgstr "不能將邏輯複寫槽用於實體複寫"
 
-#: replication/walsender.c:912
+#: replication/walsender.c:913
 #, c-format
 msgid "requested starting point %X/%X on timeline %u is not in this server's history"
 msgstr "請求的起點 %X/%X (時間軸 %u) 不在此伺服器的歷史中"
 
-#: replication/walsender.c:915
+#: replication/walsender.c:916
 #, c-format
 msgid "This server's history forked from timeline %u at %X/%X."
 msgstr "此伺服器的歷史在 %2$X/%3$X 處從時間軸 %1$u 分叉。"
 
-#: replication/walsender.c:959
+#: replication/walsender.c:960
 #, c-format
 msgid "requested starting point %X/%X is ahead of the WAL flush position of this server %X/%X"
 msgstr "請求的起點 %X/%X 超前於此伺服器的 WAL 排清位置 %X/%X"
@@ -26338,7 +26338,7 @@ msgstr "請求的起點 %X/%X 超前於此伺服器的 WAL 排清位置 %X/%X"
 #  translator: %s represents an SQL statement name
 # access/transam/xact.c:2183
 #. translator: %s is a CREATE_REPLICATION_SLOT statement
-#: replication/walsender.c:1285
+#: replication/walsender.c:1286
 #, c-format
 msgid "%s must not be called inside a transaction"
 msgstr "%s 不得在交易區塊中呼叫"
@@ -26346,27 +26346,27 @@ msgstr "%s 不得在交易區塊中呼叫"
 #  translator: %s represents an SQL statement name
 # access/transam/xact.c:2183
 #. translator: %s is a CREATE_REPLICATION_SLOT statement
-#: replication/walsender.c:1295
+#: replication/walsender.c:1296
 #, c-format
 msgid "%s must be called inside a transaction"
 msgstr "%s 必須在交易區塊中呼叫"
 
 #. translator: %s is a CREATE_REPLICATION_SLOT statement
-#: replication/walsender.c:1301
+#: replication/walsender.c:1302
 #, c-format
 msgid "%s must be called in REPEATABLE READ isolation mode transaction"
 msgstr "%s 必須在隔離層級為 REPEATABLE READ 的交易中呼叫"
 
 # utils/misc/guc.c:5753
 #. translator: %s is a CREATE_REPLICATION_SLOT statement
-#: replication/walsender.c:1306
+#: replication/walsender.c:1307
 #, c-format
 msgid "%s must be called in a read-only transaction"
 msgstr "%s 必須在唯讀交易中呼叫"
 
 # commands/variable.c:483
 #. translator: %s is a CREATE_REPLICATION_SLOT statement
-#: replication/walsender.c:1312
+#: replication/walsender.c:1313
 #, c-format
 msgid "%s must be called before any query"
 msgstr "%s 必須在任何查詢之前呼叫"
@@ -26374,35 +26374,35 @@ msgstr "%s 必須在任何查詢之前呼叫"
 #  translator: %s is a SQL statement name
 # executor/functions.c:117
 #. translator: %s is a CREATE_REPLICATION_SLOT statement
-#: replication/walsender.c:1318
+#: replication/walsender.c:1319
 #, c-format
 msgid "%s must not be called in a subtransaction"
 msgstr "%s 不得在子交易中呼叫"
 
 # tcop/postgres.c:2032
-#: replication/walsender.c:1495
+#: replication/walsender.c:1496
 #, c-format
 msgid "terminating walsender process after promotion"
 msgstr "升級後正在終止 WAL 發送行程"
 
-#: replication/walsender.c:2046
+#: replication/walsender.c:2047
 #, c-format
 msgid "cannot execute new commands while WAL sender is in stopping mode"
 msgstr "當 WAL 發送行程處於停止模式時，不能執行新命令"
 
-#: replication/walsender.c:2103
+#: replication/walsender.c:2104
 #, c-format
 msgid "cannot execute SQL commands in WAL sender for physical replication"
 msgstr "用於實體複寫的 WAL 發送行程中不能執行 SQL 命令"
 
-#: replication/walsender.c:2134
+#: replication/walsender.c:2135
 #, c-format
 msgid "received replication command: %s"
 msgstr "收到的複寫命令: %s"
 
 # tcop/fastpath.c:304 tcop/postgres.c:845 tcop/postgres.c:1166
 # tcop/postgres.c:1650
-#: replication/walsender.c:2142 tcop/fastpath.c:208 tcop/postgres.c:1138
+#: replication/walsender.c:2143 tcop/fastpath.c:208 tcop/postgres.c:1138
 #: tcop/postgres.c:1495 tcop/postgres.c:1747 tcop/postgres.c:2256
 #: tcop/postgres.c:2693 tcop/postgres.c:2770
 #, c-format
@@ -26412,26 +26412,26 @@ msgstr "目前交易已中止，忽略指令直到交易區塊結尾"
 # commands/copy.c:403 commands/copy.c:421 commands/copy.c:425
 # commands/copy.c:486 commands/copy.c:535 tcop/fastpath.c:291
 # tcop/postgres.c:284 tcop/postgres.c:307
-#: replication/walsender.c:2301 replication/walsender.c:2336
+#: replication/walsender.c:2302 replication/walsender.c:2337
 #, c-format
 msgid "unexpected EOF on standby connection"
 msgstr "待命伺服器連線出現非預期 EOF"
 
 # tcop/postgres.c:334 tcop/postgres.c:346 tcop/postgres.c:357
 # tcop/postgres.c:369 tcop/postgres.c:3162
-#: replication/walsender.c:2324
+#: replication/walsender.c:2325
 #, c-format
 msgid "invalid standby message type \"%c\""
 msgstr "無效的待命伺服器訊息型別 \"%c\""
 
 # utils/adt/regproc.c:1209
-#: replication/walsender.c:2413
+#: replication/walsender.c:2414
 #, c-format
 msgid "unexpected message type \"%c\""
 msgstr "非預期的訊息型別 \"%c\""
 
 # tcop/postgres.c:2032
-#: replication/walsender.c:2830
+#: replication/walsender.c:2831
 #, c-format
 msgid "terminating walsender process due to replication timeout"
 msgstr "因複寫逾時，正在結束 WAL 發送行程"
@@ -27958,59 +27958,59 @@ msgstr "只有具有 \"%s\" 角色權限的角色才能終止自動清理工作�
 msgid "rotation not possible because log collection not active"
 msgstr "不可能輪替，因為日誌收集不在使用中"
 
-#: storage/ipc/standby.c:330
+#: storage/ipc/standby.c:337
 #, c-format
 msgid "recovery still waiting after %ld.%03d ms: %s"
 msgstr "復原在 %ld.%03d 毫秒後仍在等待: %s"
 
-#: storage/ipc/standby.c:339
+#: storage/ipc/standby.c:346
 #, c-format
 msgid "recovery finished waiting after %ld.%03d ms: %s"
 msgstr "復原在 %ld.%03d 毫秒後結束等待: %s"
 
 # tcop/postgres.c:2042
-#: storage/ipc/standby.c:921 tcop/postgres.c:3228
+#: storage/ipc/standby.c:947 tcop/postgres.c:3228
 #, c-format
 msgid "canceling statement due to conflict with recovery"
 msgstr "因為與復原衝突，正在取消陳述式"
 
-#: storage/ipc/standby.c:922 tcop/postgres.c:2578
+#: storage/ipc/standby.c:948 tcop/postgres.c:2578
 #, c-format
 msgid "User transaction caused buffer deadlock with recovery."
 msgstr "使用者交易造成與復原之間的緩衝區死結。"
 
 # utils/error/elog.c:1350 utils/error/elog.c:1360
-#: storage/ipc/standby.c:1494
+#: storage/ipc/standby.c:1520
 msgid "unknown reason"
 msgstr "未知原因"
 
-#: storage/ipc/standby.c:1499
+#: storage/ipc/standby.c:1525
 msgid "recovery conflict on buffer pin"
 msgstr "緩衝區釘選引起的復原衝突"
 
 # access/transam/xlog.c:3866
-#: storage/ipc/standby.c:1502
+#: storage/ipc/standby.c:1528
 msgid "recovery conflict on lock"
 msgstr "鎖定引起的復原衝突"
 
 # sql_help.h:289
-#: storage/ipc/standby.c:1505
+#: storage/ipc/standby.c:1531
 msgid "recovery conflict on tablespace"
 msgstr "表空間引起的復原衝突"
 
-#: storage/ipc/standby.c:1508
+#: storage/ipc/standby.c:1534
 msgid "recovery conflict on snapshot"
 msgstr "快照引起的復原衝突"
 
-#: storage/ipc/standby.c:1511
+#: storage/ipc/standby.c:1537
 msgid "recovery conflict on replication slot"
 msgstr "複寫槽引起的復原衝突"
 
-#: storage/ipc/standby.c:1514
+#: storage/ipc/standby.c:1540
 msgid "recovery conflict on buffer deadlock"
 msgstr "緩衝區死結引起的復原衝突"
 
-#: storage/ipc/standby.c:1517
+#: storage/ipc/standby.c:1543
 msgid "recovery conflict on database"
 msgstr "資料庫引起的復原衝突"
 
@@ -29496,7 +29496,7 @@ msgstr "無法開啟統計資料檔 \"%s\": %m"
 # postmaster/pgstat.c:2501 postmaster/pgstat.c:2533 postmaster/pgstat.c:2596
 # postmaster/pgstat.c:2629 postmaster/pgstat.c:2650 postmaster/pgstat.c:2696
 # postmaster/pgstat.c:2729
-#: utils/activity/pgstat.c:2032
+#: utils/activity/pgstat.c:2038
 #, c-format
 msgid "corrupted statistics file \"%s\""
 msgstr "統計檔 \"%s\" 已損毀"
@@ -29507,7 +29507,7 @@ msgstr "統計檔 \"%s\" 已損毀"
 msgid "function call to dropped function"
 msgstr "呼叫已刪除的函式"
 
-#: utils/activity/pgstat_shmem.c:539
+#: utils/activity/pgstat_shmem.c:554
 #, c-format
 msgid "Failed while allocating entry %u/%u/%<PRIu64>."
 msgstr "配置項目 %u/%u/%<PRIu64> 時失敗。"
@@ -30174,7 +30174,7 @@ msgstr "money 超出範圍"
 #: utils/adt/numeric.c:3301 utils/adt/numeric.c:3324 utils/adt/numeric.c:3409
 #: utils/adt/numeric.c:3427 utils/adt/numeric.c:3523 utils/adt/numeric.c:9454
 #: utils/adt/numeric.c:9978 utils/adt/numeric.c:10094 utils/adt/numeric.c:11605
-#: utils/adt/timestamp.c:3776
+#: utils/adt/timestamp.c:3778
 #, c-format
 msgid "division by zero"
 msgstr "除以零"
@@ -30266,23 +30266,23 @@ msgstr "date 超出 timestamp 範圍"
 
 # utils/adt/formatting.c:3994
 #: utils/adt/date.c:1187 utils/adt/date.c:1270 utils/adt/date.c:1286
-#: utils/adt/date.c:2280 utils/adt/date.c:3076 utils/adt/timestamp.c:4736
-#: utils/adt/timestamp.c:4827 utils/adt/timestamp.c:4975
-#: utils/adt/timestamp.c:5076 utils/adt/timestamp.c:5191
-#: utils/adt/timestamp.c:5243 utils/adt/timestamp.c:5500
-#: utils/adt/timestamp.c:5701 utils/adt/timestamp.c:5748
-#: utils/adt/timestamp.c:5972 utils/adt/timestamp.c:6019
-#: utils/adt/timestamp.c:6100 utils/adt/timestamp.c:6244
+#: utils/adt/date.c:2280 utils/adt/date.c:3076 utils/adt/timestamp.c:4738
+#: utils/adt/timestamp.c:4829 utils/adt/timestamp.c:4977
+#: utils/adt/timestamp.c:5078 utils/adt/timestamp.c:5193
+#: utils/adt/timestamp.c:5245 utils/adt/timestamp.c:5502
+#: utils/adt/timestamp.c:5703 utils/adt/timestamp.c:5750
+#: utils/adt/timestamp.c:5974 utils/adt/timestamp.c:6021
+#: utils/adt/timestamp.c:6102 utils/adt/timestamp.c:6246
 #, c-format
 msgid "unit \"%s\" not supported for type %s"
 msgstr "型別 %2$s 不支援單位 \"%1$s\""
 
 # utils/adt/date.c:1671 utils/adt/date.c:1690
 #: utils/adt/date.c:1295 utils/adt/date.c:2296 utils/adt/date.c:3096
-#: utils/adt/timestamp.c:4841 utils/adt/timestamp.c:5093
-#: utils/adt/timestamp.c:5257 utils/adt/timestamp.c:5460
-#: utils/adt/timestamp.c:5757 utils/adt/timestamp.c:6028
-#: utils/adt/timestamp.c:6069 utils/adt/timestamp.c:6305
+#: utils/adt/timestamp.c:4843 utils/adt/timestamp.c:5095
+#: utils/adt/timestamp.c:5259 utils/adt/timestamp.c:5462
+#: utils/adt/timestamp.c:5759 utils/adt/timestamp.c:6030
+#: utils/adt/timestamp.c:6071 utils/adt/timestamp.c:6307
 #, c-format
 msgid "unit \"%s\" not recognized for type %s"
 msgstr "型別 %2$s 無法識別單位 \"%1$s\""
@@ -30313,27 +30313,27 @@ msgstr "型別 %2$s 無法識別單位 \"%1$s\""
 #: utils/adt/json.c:423 utils/adt/timestamp.c:250 utils/adt/timestamp.c:282
 #: utils/adt/timestamp.c:707 utils/adt/timestamp.c:716
 #: utils/adt/timestamp.c:794 utils/adt/timestamp.c:827
-#: utils/adt/timestamp.c:3129 utils/adt/timestamp.c:3138
-#: utils/adt/timestamp.c:3155 utils/adt/timestamp.c:3160
-#: utils/adt/timestamp.c:3179 utils/adt/timestamp.c:3192
-#: utils/adt/timestamp.c:3203 utils/adt/timestamp.c:3209
-#: utils/adt/timestamp.c:3215 utils/adt/timestamp.c:3220
-#: utils/adt/timestamp.c:3273 utils/adt/timestamp.c:3282
-#: utils/adt/timestamp.c:3303 utils/adt/timestamp.c:3308
-#: utils/adt/timestamp.c:3329 utils/adt/timestamp.c:3342
-#: utils/adt/timestamp.c:3356 utils/adt/timestamp.c:3364
-#: utils/adt/timestamp.c:3370 utils/adt/timestamp.c:3375
-#: utils/adt/timestamp.c:4451 utils/adt/timestamp.c:4603
-#: utils/adt/timestamp.c:4679 utils/adt/timestamp.c:4745
-#: utils/adt/timestamp.c:4835 utils/adt/timestamp.c:4914
-#: utils/adt/timestamp.c:4984 utils/adt/timestamp.c:5087
-#: utils/adt/timestamp.c:5565 utils/adt/timestamp.c:5839
-#: utils/adt/timestamp.c:6373 utils/adt/timestamp.c:6383
-#: utils/adt/timestamp.c:6388 utils/adt/timestamp.c:6394
-#: utils/adt/timestamp.c:6434 utils/adt/timestamp.c:6521
-#: utils/adt/timestamp.c:6562 utils/adt/timestamp.c:6566
-#: utils/adt/timestamp.c:6620 utils/adt/timestamp.c:6624
-#: utils/adt/timestamp.c:6630 utils/adt/timestamp.c:6671 utils/adt/xml.c:2576
+#: utils/adt/timestamp.c:3131 utils/adt/timestamp.c:3140
+#: utils/adt/timestamp.c:3157 utils/adt/timestamp.c:3162
+#: utils/adt/timestamp.c:3181 utils/adt/timestamp.c:3194
+#: utils/adt/timestamp.c:3205 utils/adt/timestamp.c:3211
+#: utils/adt/timestamp.c:3217 utils/adt/timestamp.c:3222
+#: utils/adt/timestamp.c:3275 utils/adt/timestamp.c:3284
+#: utils/adt/timestamp.c:3305 utils/adt/timestamp.c:3310
+#: utils/adt/timestamp.c:3331 utils/adt/timestamp.c:3344
+#: utils/adt/timestamp.c:3358 utils/adt/timestamp.c:3366
+#: utils/adt/timestamp.c:3372 utils/adt/timestamp.c:3377
+#: utils/adt/timestamp.c:4453 utils/adt/timestamp.c:4605
+#: utils/adt/timestamp.c:4681 utils/adt/timestamp.c:4747
+#: utils/adt/timestamp.c:4837 utils/adt/timestamp.c:4916
+#: utils/adt/timestamp.c:4986 utils/adt/timestamp.c:5089
+#: utils/adt/timestamp.c:5567 utils/adt/timestamp.c:5841
+#: utils/adt/timestamp.c:6375 utils/adt/timestamp.c:6385
+#: utils/adt/timestamp.c:6390 utils/adt/timestamp.c:6396
+#: utils/adt/timestamp.c:6436 utils/adt/timestamp.c:6523
+#: utils/adt/timestamp.c:6564 utils/adt/timestamp.c:6568
+#: utils/adt/timestamp.c:6622 utils/adt/timestamp.c:6626
+#: utils/adt/timestamp.c:6632 utils/adt/timestamp.c:6673 utils/adt/xml.c:2576
 #: utils/adt/xml.c:2583 utils/adt/xml.c:2603 utils/adt/xml.c:2610
 #, c-format
 msgid "timestamp out of range"
@@ -30391,8 +30391,8 @@ msgstr "不能從時間值中減去無限時間間隔"
 #: utils/adt/date.c:2180 utils/adt/date.c:2732 utils/adt/float.c:1043
 #: utils/adt/float.c:1119 utils/adt/int.c:664 utils/adt/int.c:711
 #: utils/adt/int.c:746 utils/adt/int8.c:413 utils/adt/numeric.c:2705
-#: utils/adt/timestamp.c:3873 utils/adt/timestamp.c:3910
-#: utils/adt/timestamp.c:3951
+#: utils/adt/timestamp.c:3875 utils/adt/timestamp.c:3912
+#: utils/adt/timestamp.c:3953
 #, c-format
 msgid "invalid preceding or following size in window function"
 msgstr "視窗函式的 PRECEDING 或 FOLLOWING 邊界位移無效"
@@ -30421,13 +30421,13 @@ msgid "time zone displacement out of range"
 msgstr "時區位移超出範圍"
 
 # utils/adt/timestamp.c:3819 utils/adt/timestamp.c:3968
-#: utils/adt/date.c:3197 utils/adt/timestamp.c:6416 utils/adt/timestamp.c:6653
+#: utils/adt/date.c:3197 utils/adt/timestamp.c:6418 utils/adt/timestamp.c:6655
 #, c-format
 msgid "interval time zone \"%s\" must be finite"
 msgstr "以時間間隔表示的時區 \"%s\" 必須為有限值"
 
 # utils/adt/timestamp.c:3819 utils/adt/timestamp.c:3968
-#: utils/adt/date.c:3204 utils/adt/timestamp.c:6423 utils/adt/timestamp.c:6660
+#: utils/adt/date.c:3204 utils/adt/timestamp.c:6425 utils/adt/timestamp.c:6662
 #, c-format
 msgid "interval time zone \"%s\" must not include months or days"
 msgstr "以時間間隔表示的時區 \"%s\" 不得包含月或天"
@@ -31132,7 +31132,7 @@ msgstr "無效的 int2vector 資料"
 
 # utils/adt/numeric.c:848
 #: utils/adt/int.c:1558 utils/adt/int8.c:1433 utils/adt/numeric.c:1773
-#: utils/adt/timestamp.c:6720 utils/adt/timestamp.c:6806
+#: utils/adt/timestamp.c:6722 utils/adt/timestamp.c:6808
 #, c-format
 msgid "step size cannot equal zero"
 msgstr "步長不可等於零"
@@ -31907,77 +31907,77 @@ msgid "PID %d is not a PostgreSQL server process"
 msgstr "PID %d 不是 PostgreSQL 伺服器行程"
 
 # utils/adt/misc.c:156
-#: utils/adt/misc.c:237
+#: utils/adt/misc.c:235
 #, c-format
 msgid "global tablespace never has databases"
 msgstr "全域表空間絕不會有資料庫"
 
 # utils/adt/misc.c:177
-#: utils/adt/misc.c:259
+#: utils/adt/misc.c:257
 #, c-format
 msgid "%u is not a tablespace OID"
 msgstr "%u 不是表空間的 OID"
 
-#: utils/adt/misc.c:454
+#: utils/adt/misc.c:452
 msgid "unreserved"
 msgstr "未保留"
 
-#: utils/adt/misc.c:458
+#: utils/adt/misc.c:456
 msgid "unreserved (cannot be function or type name)"
 msgstr "未保留 (不可以是函式或型別名稱)"
 
-#: utils/adt/misc.c:462
+#: utils/adt/misc.c:460
 msgid "reserved (can be function or type name)"
 msgstr "已保留 (可以是函式或型別名稱)"
 
-#: utils/adt/misc.c:466
+#: utils/adt/misc.c:464
 msgid "reserved"
 msgstr "已保留"
 
-#: utils/adt/misc.c:477
+#: utils/adt/misc.c:475
 msgid "can be bare label"
 msgstr "可直接用作標籤"
 
-#: utils/adt/misc.c:482
+#: utils/adt/misc.c:480
 msgid "requires AS"
 msgstr "需要 AS"
 
 # access/transam/xlog.c:3671
-#: utils/adt/misc.c:897 utils/adt/misc.c:911 utils/adt/misc.c:950
-#: utils/adt/misc.c:956 utils/adt/misc.c:962 utils/adt/misc.c:985
+#: utils/adt/misc.c:891 utils/adt/misc.c:905 utils/adt/misc.c:944
+#: utils/adt/misc.c:950 utils/adt/misc.c:956 utils/adt/misc.c:979
 #, c-format
 msgid "string is not a valid identifier: \"%s\""
 msgstr "字串不是有效的識別字: \"%s\""
 
-#: utils/adt/misc.c:899
+#: utils/adt/misc.c:893
 #, c-format
 msgid "String has unclosed double quotes."
 msgstr "字串有未封閉的雙引號。"
 
 # commands/portalcmds.c:54 commands/portalcmds.c:174
 # commands/portalcmds.c:219
-#: utils/adt/misc.c:913
+#: utils/adt/misc.c:907
 #, c-format
 msgid "Quoted identifier must not be empty."
 msgstr "帶引號的識別字不得為空。"
 
-#: utils/adt/misc.c:952
+#: utils/adt/misc.c:946
 #, c-format
 msgid "No valid identifier before \".\"."
 msgstr "\".\" 符號前沒有有效的識別字。"
 
-#: utils/adt/misc.c:958
+#: utils/adt/misc.c:952
 #, c-format
 msgid "No valid identifier after \".\"."
 msgstr "\".\" 符號後沒有有效的識別字。"
 
 # utils/adt/timestamp.c:3034 utils/adt/timestamp.c:3718
-#: utils/adt/misc.c:1018
+#: utils/adt/misc.c:1012
 #, c-format
 msgid "log format \"%s\" is not supported"
 msgstr "不支援日誌格式 \"%s\""
 
-#: utils/adt/misc.c:1019
+#: utils/adt/misc.c:1013
 #, c-format
 msgid "The supported log formats are \"stderr\", \"csvlog\", and \"jsonlog\"."
 msgstr "支援的日誌格式為 \"stderr\", \"csvlog\" 和 \"jsonlog\"。"
@@ -33071,21 +33071,21 @@ msgstr "timestamp 超出範圍: \"%g\""
 # utils/adt/timestamp.c:2519 utils/adt/timestamp.c:3041
 #: utils/adt/timestamp.c:948 utils/adt/timestamp.c:1507
 #: utils/adt/timestamp.c:1517 utils/adt/timestamp.c:1578
-#: utils/adt/timestamp.c:2870 utils/adt/timestamp.c:2879
-#: utils/adt/timestamp.c:2894 utils/adt/timestamp.c:2968
-#: utils/adt/timestamp.c:2985 utils/adt/timestamp.c:3042
-#: utils/adt/timestamp.c:3085 utils/adt/timestamp.c:3463
-#: utils/adt/timestamp.c:3521 utils/adt/timestamp.c:3544
-#: utils/adt/timestamp.c:3553 utils/adt/timestamp.c:3577
-#: utils/adt/timestamp.c:3600 utils/adt/timestamp.c:3609
-#: utils/adt/timestamp.c:3744 utils/adt/timestamp.c:3845
-#: utils/adt/timestamp.c:4260 utils/adt/timestamp.c:4297
-#: utils/adt/timestamp.c:4345 utils/adt/timestamp.c:4354
-#: utils/adt/timestamp.c:4446 utils/adt/timestamp.c:4493
-#: utils/adt/timestamp.c:4502 utils/adt/timestamp.c:4598
-#: utils/adt/timestamp.c:4651 utils/adt/timestamp.c:4661
-#: utils/adt/timestamp.c:4886 utils/adt/timestamp.c:4896
-#: utils/adt/timestamp.c:5251
+#: utils/adt/timestamp.c:2872 utils/adt/timestamp.c:2881
+#: utils/adt/timestamp.c:2896 utils/adt/timestamp.c:2970
+#: utils/adt/timestamp.c:2987 utils/adt/timestamp.c:3044
+#: utils/adt/timestamp.c:3087 utils/adt/timestamp.c:3465
+#: utils/adt/timestamp.c:3523 utils/adt/timestamp.c:3546
+#: utils/adt/timestamp.c:3555 utils/adt/timestamp.c:3579
+#: utils/adt/timestamp.c:3602 utils/adt/timestamp.c:3611
+#: utils/adt/timestamp.c:3746 utils/adt/timestamp.c:3847
+#: utils/adt/timestamp.c:4262 utils/adt/timestamp.c:4299
+#: utils/adt/timestamp.c:4347 utils/adt/timestamp.c:4356
+#: utils/adt/timestamp.c:4448 utils/adt/timestamp.c:4495
+#: utils/adt/timestamp.c:4504 utils/adt/timestamp.c:4600
+#: utils/adt/timestamp.c:4653 utils/adt/timestamp.c:4663
+#: utils/adt/timestamp.c:4888 utils/adt/timestamp.c:4898
+#: utils/adt/timestamp.c:5253
 #, c-format
 msgid "interval out of range"
 msgstr "interval 超過範圍"
@@ -33119,34 +33119,34 @@ msgstr "interval(%d) 精確度必須介於 %d 和 %d 之間"
 # utils/adt/int8.c:751 utils/adt/int8.c:776 utils/adt/int8.c:796
 # utils/adt/int8.c:816 utils/adt/int8.c:842 utils/adt/int8.c:1010
 # utils/adt/int8.c:1049 utils/adt/numeric.c:1838 utils/adt/varbit.c:1313
-#: utils/adt/timestamp.c:4635 utils/adt/timestamp.c:4870
+#: utils/adt/timestamp.c:4637 utils/adt/timestamp.c:4872
 #, c-format
 msgid "origin out of range"
 msgstr "基準時間超出範圍"
 
-#: utils/adt/timestamp.c:4640 utils/adt/timestamp.c:4875
+#: utils/adt/timestamp.c:4642 utils/adt/timestamp.c:4877
 #, c-format
 msgid "timestamps cannot be binned into infinite intervals"
 msgstr "不能按無限時間間隔對時間戳記分組"
 
-#: utils/adt/timestamp.c:4645 utils/adt/timestamp.c:4880
+#: utils/adt/timestamp.c:4647 utils/adt/timestamp.c:4882
 #, c-format
 msgid "timestamps cannot be binned into intervals containing months or years"
 msgstr "不能按包含月或年的時間間隔對時間戳記分組"
 
 # utils/adt/numeric.c:835
-#: utils/adt/timestamp.c:4656 utils/adt/timestamp.c:4891
+#: utils/adt/timestamp.c:4658 utils/adt/timestamp.c:4893
 #, c-format
 msgid "stride must be greater than zero"
 msgstr "步長必須大於零"
 
-#: utils/adt/timestamp.c:5193 utils/adt/timestamp.c:5245
+#: utils/adt/timestamp.c:5195 utils/adt/timestamp.c:5247
 #, c-format
 msgid "Months usually have fractional weeks."
 msgstr "一個月通常不是整週數。"
 
 # utils/adt/numeric.c:848
-#: utils/adt/timestamp.c:6725 utils/adt/timestamp.c:6811
+#: utils/adt/timestamp.c:6727 utils/adt/timestamp.c:6813
 #, c-format
 msgid "step size cannot be infinite"
 msgstr "步長不能為無限"
