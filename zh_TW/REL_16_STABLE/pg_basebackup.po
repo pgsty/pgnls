@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pg_basebackup (PostgreSQL) 16\n"
 "Report-Msgid-Bugs-To: pgsql-bugs@lists.postgresql.org\n"
-"POT-Creation-Date: 2026-11-24 00:11+0000\n"
+"POT-Creation-Date: 2026-11-28 23:02+0000\n"
 "PO-Revision-Date: 2026-11-10 09:59+0800\n"
 "Last-Translator: Ruohang Feng <rh@vonng.com>\n"
 "Language-Team: Chinese (Traditional) <pgsql-translators@postgresql.org>\n"
@@ -157,7 +157,7 @@ msgstr "無法開啟目錄 \"%s\": %m"
 
 # access/transam/slru.c:967 commands/tablespace.c:577
 # commands/tablespace.c:721
-#: ../../common/file_utils.c:196 pg_receivewal.c:471
+#: ../../common/file_utils.c:196 pg_receivewal.c:482
 #, c-format
 msgid "could not read directory \"%s\": %m"
 msgstr "無法讀取目錄 \"%s\": %m"
@@ -169,7 +169,7 @@ msgstr "無法讀取目錄 \"%s\": %m"
 # utils/misc/database.c:68
 #: ../../common/file_utils.c:228 ../../common/file_utils.c:287
 #: ../../common/file_utils.c:361 ../../fe_utils/recovery_gen.c:121
-#: pg_receivewal.c:386
+#: pg_receivewal.c:387
 #, c-format
 msgid "could not open file \"%s\": %m"
 msgstr "無法開啟檔案 \"%s\": %m"
@@ -324,7 +324,7 @@ msgstr "無法寫入壓縮檔 \"%s\": %s"
 msgid "could not close compressed file \"%s\": %m"
 msgstr "無法關閉壓縮檔 \"%s\": %m"
 
-#: bbstreamer_gzip.c:245 walmethods.c:879
+#: bbstreamer_gzip.c:245 walmethods.c:880
 #, c-format
 msgid "could not initialize compression library"
 msgstr "無法初始化壓縮程式庫"
@@ -774,7 +774,7 @@ msgstr "無法從就緒的管道讀取: %m"
 msgid "could not parse write-ahead log location \"%s\""
 msgstr "無法解析預寫式日誌位置 \"%s\""
 
-#: pg_basebackup.c:585 pg_receivewal.c:600
+#: pg_basebackup.c:585 pg_receivewal.c:611
 #, c-format
 msgid "could not finish writing WAL files: %m"
 msgstr "無法完成寫入 WAL 檔: %m"
@@ -1129,9 +1129,9 @@ msgstr "無效的 wal-method 選項 \"%s\"，必須為 \"fetch\", \"stream\" 或
 #: pg_basebackup.c:2598 pg_basebackup.c:2610 pg_basebackup.c:2622
 #: pg_basebackup.c:2630 pg_basebackup.c:2643 pg_basebackup.c:2649
 #: pg_basebackup.c:2658 pg_basebackup.c:2670 pg_basebackup.c:2681
-#: pg_basebackup.c:2689 pg_receivewal.c:748 pg_receivewal.c:760
-#: pg_receivewal.c:767 pg_receivewal.c:776 pg_receivewal.c:783
-#: pg_receivewal.c:793 pg_recvlogical.c:839 pg_recvlogical.c:851
+#: pg_basebackup.c:2689 pg_receivewal.c:759 pg_receivewal.c:771
+#: pg_receivewal.c:778 pg_receivewal.c:787 pg_receivewal.c:794
+#: pg_receivewal.c:804 pg_recvlogical.c:839 pg_recvlogical.c:851
 #: pg_recvlogical.c:861 pg_recvlogical.c:868 pg_recvlogical.c:875
 #: pg_recvlogical.c:882 pg_recvlogical.c:889 pg_recvlogical.c:896
 #: pg_recvlogical.c:903 pg_recvlogical.c:910
@@ -1139,7 +1139,7 @@ msgstr "無效的 wal-method 選項 \"%s\"，必須為 \"fetch\", \"stream\" 或
 msgid "Try \"%s --help\" for more information."
 msgstr "用 \"%s --help\" 取得更多資訊。"
 
-#: pg_basebackup.c:2470 pg_receivewal.c:758 pg_recvlogical.c:849
+#: pg_basebackup.c:2470 pg_receivewal.c:769 pg_recvlogical.c:849
 #, c-format
 msgid "too many command-line arguments (first is \"%s\")"
 msgstr "命令列參數過多(第一個多餘參數是 \"%s\")"
@@ -1160,13 +1160,13 @@ msgid "cannot specify both output directory and backup target"
 msgstr "不能同時指定輸出目錄和備份目標"
 
 # access/transam/xlog.c:3720
-#: pg_basebackup.c:2541 pg_receivewal.c:802
+#: pg_basebackup.c:2541 pg_receivewal.c:813
 #, c-format
 msgid "unrecognized compression algorithm: \"%s\""
 msgstr "無法識別的壓縮演算法: \"%s\""
 
 # fe-connect.c:2675
-#: pg_basebackup.c:2547 pg_receivewal.c:809
+#: pg_basebackup.c:2547 pg_receivewal.c:820
 #, c-format
 msgid "invalid compression specification: %s"
 msgstr "無效的壓縮設定: %s"
@@ -1202,7 +1202,7 @@ msgid "--no-slot cannot be used with slot name"
 msgstr "--no-slot 不能與槽名稱一同使用"
 
 #. translator: second %s is an option name
-#: pg_basebackup.c:2620 pg_receivewal.c:774
+#: pg_basebackup.c:2620 pg_receivewal.c:785
 #, c-format
 msgid "%s needs a slot to be specified using --slot"
 msgstr "%s 需要使用 --slot 指定槽"
@@ -1377,7 +1377,7 @@ msgid "compressed segment file \"%s\" has incorrect uncompressed size %d, skippi
 msgstr "壓縮片段檔 \"%s\" 的未壓縮大小 %d 不正確，跳過"
 
 # libpq/be-secure.c:649
-#: pg_receivewal.c:390
+#: pg_receivewal.c:391
 #, c-format
 msgid "could not create LZ4 decompression context: %s"
 msgstr "無法建立 LZ4 解壓縮上下文: %s"
@@ -1386,83 +1386,89 @@ msgstr "無法建立 LZ4 解壓縮上下文: %s"
 # access/transam/xlog.c:5397 access/transam/xlog.c:5448
 # access/transam/xlog.c:5520 access/transam/xlog.c:5545
 # access/transam/xlog.c:5583
-#: pg_receivewal.c:402
+#: pg_receivewal.c:403
 #, c-format
 msgid "could not read file \"%s\": %m"
 msgstr "無法讀取檔案 \"%s\": %m"
 
-#: pg_receivewal.c:420
+#: pg_receivewal.c:421
 #, c-format
 msgid "could not decompress file \"%s\": %s"
 msgstr "無法解壓縮檔案 \"%s\": %s"
 
-#: pg_receivewal.c:443
+#: pg_receivewal.c:447
 #, c-format
 msgid "could not free LZ4 decompression context: %s"
 msgstr "無法釋放 LZ4 解壓縮上下文: %s"
 
-#: pg_receivewal.c:448
+#: pg_receivewal.c:452
 #, c-format
 msgid "compressed segment file \"%s\" has incorrect uncompressed size %zu, skipping"
 msgstr "壓縮片段檔 \"%s\" 的未壓縮大小 %zu 不正確，跳過"
 
-#: pg_receivewal.c:453
+#: pg_receivewal.c:459
+#, fuzzy, c-format
+#| msgid "compressed segment file \"%s\" has incorrect uncompressed size %d, skipping"
+msgid "compressed segment file \"%s\" is incomplete, skipping"
+msgstr "壓縮片段檔 \"%s\" 的未壓縮大小 %d 不正確，跳過"
+
+#: pg_receivewal.c:464
 #, c-format
 msgid "cannot check file \"%s\": compression with %s not supported by this build"
 msgstr "不能檢查檔案 \"%s\": 此建置版本不支援 %s 壓縮"
 
-#: pg_receivewal.c:578
+#: pg_receivewal.c:589
 #, c-format
 msgid "starting log streaming at %X/%X (timeline %u)"
 msgstr "開始日誌串流，位置 %X/%X (時間軸 %u)"
 
-#: pg_receivewal.c:693 pg_recvlogical.c:787
+#: pg_receivewal.c:704 pg_recvlogical.c:787
 #, c-format
 msgid "could not parse end position \"%s\""
 msgstr "無法解析結束位置 \"%s\""
 
-#: pg_receivewal.c:766
+#: pg_receivewal.c:777
 #, c-format
 msgid "cannot use --create-slot together with --drop-slot"
 msgstr "不能同時使用 --create-slot 和 --drop-slot"
 
-#: pg_receivewal.c:782
+#: pg_receivewal.c:793
 #, c-format
 msgid "cannot use --synchronous together with --no-sync"
 msgstr "不能同時使用 --synchronous 和 --no-sync"
 
-#: pg_receivewal.c:792
+#: pg_receivewal.c:803
 #, c-format
 msgid "no target directory specified"
 msgstr "未指定目標目錄"
 
-#: pg_receivewal.c:816
+#: pg_receivewal.c:827
 #, c-format
 msgid "compression with %s is not yet supported"
 msgstr "尚未支援 %s 壓縮"
 
-#: pg_receivewal.c:859
+#: pg_receivewal.c:870
 #, c-format
 msgid "replication connection using slot \"%s\" is unexpectedly database specific"
 msgstr "使用槽 \"%s\" 的複寫連線意外地只能用於特定資料庫"
 
-#: pg_receivewal.c:878 pg_recvlogical.c:958
+#: pg_receivewal.c:889 pg_recvlogical.c:958
 #, c-format
 msgid "dropping replication slot \"%s\""
 msgstr "刪除複寫槽 \"%s\""
 
-#: pg_receivewal.c:889 pg_recvlogical.c:968
+#: pg_receivewal.c:900 pg_recvlogical.c:968
 #, c-format
 msgid "creating replication slot \"%s\""
 msgstr "建立複寫槽 \"%s\""
 
-#: pg_receivewal.c:918 pg_recvlogical.c:992
+#: pg_receivewal.c:929 pg_recvlogical.c:992
 #, c-format
 msgid "disconnected"
 msgstr "連線中斷"
 
 #. translator: check source for value for %d
-#: pg_receivewal.c:922 pg_recvlogical.c:996
+#: pg_receivewal.c:933 pg_recvlogical.c:996
 #, c-format
 msgid "disconnected; waiting %d seconds to try again"
 msgstr "連線中斷，等待 %d 秒後重試"
@@ -1775,7 +1781,7 @@ msgstr "時間軸結束後出現意外的結果集: 收到 %d 列和 %d 欄，�
 msgid "could not parse next timeline's starting point \"%s\""
 msgstr "無法解析下一個時間軸的起始點 \"%s\""
 
-#: receivelog.c:795 receivelog.c:1042 walmethods.c:1204
+#: receivelog.c:795 receivelog.c:1042 walmethods.c:1205
 #, c-format
 msgid "could not fsync file \"%s\": %s"
 msgstr "無法對檔案 \"%s\" 執行 fsync: %s"
@@ -1885,31 +1891,31 @@ msgstr "無法建立複寫槽 \"%s\": 收到 %d 列和 %d 欄，預期 %d 列和
 msgid "could not drop replication slot \"%s\": got %d rows and %d fields, expected %d rows and %d fields"
 msgstr "無法刪除複寫槽 \"%s\": 收到 %d 列和 %d 欄，預期 %d 列和 %d 欄"
 
-#: walmethods.c:724 walmethods.c:1267
+#: walmethods.c:725 walmethods.c:1268
 msgid "could not compress data"
 msgstr "無法壓縮資料"
 
-#: walmethods.c:753
+#: walmethods.c:754
 msgid "could not reset compression stream"
 msgstr "無法重設壓縮串流"
 
-#: walmethods.c:891
+#: walmethods.c:892
 msgid "implementation error: tar files can't have more than one open file"
 msgstr "實作錯誤: tar 檔不能有多個已開啟的檔案"
 
-#: walmethods.c:906
+#: walmethods.c:907
 msgid "could not create tar header"
 msgstr "無法建立 tar 標頭"
 
-#: walmethods.c:923 walmethods.c:964 walmethods.c:1169 walmethods.c:1182
+#: walmethods.c:924 walmethods.c:965 walmethods.c:1170 walmethods.c:1183
 msgid "could not change compression parameters"
 msgstr "無法變更壓縮參數"
 
-#: walmethods.c:1055
+#: walmethods.c:1056
 msgid "unlink not supported with compression"
 msgstr "壓縮模式不支援 unlink"
 
-#: walmethods.c:1291
+#: walmethods.c:1292
 msgid "could not close compression stream"
 msgstr "無法關閉壓縮串流"
 
