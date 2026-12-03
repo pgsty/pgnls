@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postgres (PostgreSQL) 19\n"
 "Report-Msgid-Bugs-To: pgsql-bugs@lists.postgresql.org\n"
-"POT-Creation-Date: 2026-11-28 22:17+0000\n"
-"PO-Revision-Date: 2026-11-24 11:24+0800\n"
+"POT-Creation-Date: 2026-12-03 21:46+0000\n"
+"PO-Revision-Date: 2026-12-04 07:02+0800\n"
 "Last-Translator: Ruohang Feng <rh@vonng.com>\n"
 "Language-Team: Chinese (Simplified) <pgsql-translators@postgresql.org>\n"
 "Language: zh_CN\n"
@@ -174,7 +174,7 @@ msgstr ""
 #: replication/logical/reorderbuffer.c:5516
 #: replication/logical/snapbuild.c:1695 replication/logical/snapbuild.c:1807
 #: replication/slot.c:2740 replication/walsender.c:655
-#: replication/walsender.c:3366 storage/file/copydir.c:168
+#: replication/walsender.c:3368 storage/file/copydir.c:168
 #: storage/file/copydir.c:256 storage/file/fd.c:807 storage/file/fd.c:3563
 #: storage/file/fd.c:3793 storage/file/fd.c:3883 storage/smgr/md.c:697
 #: utils/cache/relmapper.c:819 utils/cache/relmapper.c:936
@@ -4671,7 +4671,7 @@ msgstr "无法确定用于字符串哈希的排序规则"
 
 #: access/hash/hashfunc.c:281 access/hash/hashfunc.c:336 catalog/heap.c:723
 #: catalog/heap.c:729 catalog/heap.c:735 commands/createas.c:203
-#: commands/createas.c:515 commands/indexcmds.c:2129 commands/tablecmds.c:21291
+#: commands/createas.c:515 commands/indexcmds.c:2147 commands/tablecmds.c:21291
 #: commands/view.c:79 regex/regc_pg_locale.c:48 utils/adt/formatting.c:1639
 #: utils/adt/formatting.c:1703 utils/adt/formatting.c:1767
 #: utils/adt/formatting.c:1831 utils/adt/like.c:151 utils/adt/like.c:182
@@ -5154,7 +5154,7 @@ msgid "cannot access index \"%s\" while it is being reindexed"
 msgstr "索引 \"%s\" 正在重建，不能访问"
 
 #: access/index/indexam.c:204 catalog/objectaddress.c:1370
-#: commands/indexcmds.c:3058 commands/tablecmds.c:290 commands/tablecmds.c:314
+#: commands/indexcmds.c:3076 commands/tablecmds.c:290 commands/tablecmds.c:314
 #: commands/tablecmds.c:20970 commands/tablecmds.c:22896
 #, c-format
 msgid "\"%s\" is not an index"
@@ -5474,7 +5474,7 @@ msgid "parallel worker failed to initialize"
 msgstr "并行工作进程初始化失败"
 
 #: access/transam/parallel.c:762 access/transam/parallel.c:892
-#: commands/repack.c:3969 commands/repack.c:4224
+#: commands/repack.c:3988 commands/repack.c:4243
 #, c-format
 msgid "More details may be available in the server log."
 msgstr "服务器日志中可能有更多详情。"
@@ -5484,22 +5484,22 @@ msgstr "服务器日志中可能有更多详情。"
 msgid "postmaster exited during a parallel transaction"
 msgstr "postmaster 在并行事务期间退出"
 
-#: access/transam/parallel.c:1140
+#: access/transam/parallel.c:1145
 #, c-format
 msgid "lost connection to parallel worker"
 msgstr "与并行工作进程的连接已丢失"
 
-#: access/transam/parallel.c:1196 access/transam/parallel.c:1198
+#: access/transam/parallel.c:1201 access/transam/parallel.c:1203
 msgid "parallel worker"
 msgstr "并行工作进程"
 
-#: access/transam/parallel.c:1367 commands/repack_worker.c:78
+#: access/transam/parallel.c:1372 commands/repack_worker.c:78
 #: replication/logical/applyparallelworker.c:909
 #, c-format
 msgid "could not map dynamic shared memory segment"
 msgstr "无法映射动态共享内存段"
 
-#: access/transam/parallel.c:1372 replication/logical/applyparallelworker.c:915
+#: access/transam/parallel.c:1377 replication/logical/applyparallelworker.c:915
 #, c-format
 msgid "invalid magic number in dynamic shared memory segment"
 msgstr "动态共享内存段中的魔数无效"
@@ -6029,7 +6029,7 @@ msgid "could not write to log file \"%s\" at offset %u, length %zu: %m"
 msgstr "无法向日志文件 \"%s\" 的偏移量 %u 处写入长度为 %zu 的数据: %m"
 
 #: access/transam/xlog.c:3803 access/transam/xlogutils.c:844
-#: postmaster/walsummarizer.c:1651 replication/walsender.c:3360
+#: postmaster/walsummarizer.c:1651 replication/walsender.c:3362
 #, c-format
 msgid "requested WAL segment %s has already been removed"
 msgstr "请求的 WAL 段 %s 已删除"
@@ -7929,7 +7929,7 @@ msgstr "权限不足，无法更改默认权限"
 msgid "cannot use IN SCHEMA clause when using %s"
 msgstr "使用 %s 时不能使用 IN SCHEMA 子句"
 
-#: catalog/aclchk.c:1565 catalog/catalog.c:725 catalog/heap.c:3012
+#: catalog/aclchk.c:1565 catalog/catalog.c:735 catalog/heap.c:3012
 #: catalog/heap.c:3334 catalog/objectaddress.c:1537
 #: catalog/pg_publication.c:708 commands/analyze.c:1084 commands/copy.c:1125
 #: commands/sequence.c:1672 commands/tablecmds.c:8358 commands/tablecmds.c:8532
@@ -8389,12 +8389,12 @@ msgstr "OID 为 %u 的模式不存在"
 msgid "type with OID %u does not exist"
 msgstr "OID 为 %u 的类型不存在"
 
-#: catalog/catalog.c:545
+#: catalog/catalog.c:555
 #, c-format
 msgid "still searching for an unused OID in relation \"%s\""
 msgstr "仍在关系 \"%s\" 中查找未使用的 OID"
 
-#: catalog/catalog.c:547
+#: catalog/catalog.c:557
 #, c-format
 msgid ""
 "OID candidates have been checked %<PRIu64> time, but no unused OID has been "
@@ -8404,34 +8404,34 @@ msgid_plural ""
 "found yet."
 msgstr[0] "已检查 OID 候选值 %<PRIu64> 次，但尚未找到未使用的 OID。"
 
-#: catalog/catalog.c:572
+#: catalog/catalog.c:582
 #, c-format
 msgid "new OID has been assigned in relation \"%s\" after %<PRIu64> retry"
 msgid_plural ""
 "new OID has been assigned in relation \"%s\" after %<PRIu64> retries"
 msgstr[0] "已在关系 \"%s\" 中分配新的 OID，共重试 %<PRIu64> 次"
 
-#: catalog/catalog.c:703 catalog/catalog.c:770
+#: catalog/catalog.c:713 catalog/catalog.c:780
 #, c-format
 msgid "must be superuser to call %s()"
 msgstr "必须是超级用户才能调用 %s()"
 
-#: catalog/catalog.c:712
+#: catalog/catalog.c:722
 #, c-format
 msgid "pg_nextoid() can only be used on system catalogs"
 msgstr "pg_nextoid() 只能用于系统目录"
 
-#: catalog/catalog.c:717 parser/parse_utilcmd.c:2471
+#: catalog/catalog.c:727 parser/parse_utilcmd.c:2471
 #, c-format
 msgid "index \"%s\" does not belong to table \"%s\""
 msgstr "索引 \"%s\" 不属于表 \"%s\""
 
-#: catalog/catalog.c:734
+#: catalog/catalog.c:744
 #, c-format
 msgid "column \"%s\" is not of type oid"
 msgstr "列 \"%s\" 不是 oid 类型"
 
-#: catalog/catalog.c:741
+#: catalog/catalog.c:751
 #, c-format
 msgid "index \"%s\" is not the index for column \"%s\""
 msgstr "索引 \"%s\" 不是列 \"%s\" 的索引"
@@ -8905,12 +8905,12 @@ msgstr "DROP INDEX CONCURRENTLY 必须是事务中的第一个操作"
 msgid "cannot reindex temporary tables of other sessions"
 msgstr "不能重建其他会话的临时表的索引"
 
-#: catalog/index.c:3863 commands/indexcmds.c:3888
+#: catalog/index.c:3863 commands/indexcmds.c:3906
 #, c-format
 msgid "cannot reindex invalid index on TOAST table"
 msgstr "不能重建 TOAST 表上的无效索引"
 
-#: catalog/index.c:3879 commands/indexcmds.c:3758 commands/indexcmds.c:3912
+#: catalog/index.c:3879 commands/indexcmds.c:3776 commands/indexcmds.c:3930
 #: commands/tablecmds.c:3759
 #, c-format
 msgid "cannot move system relation \"%s\""
@@ -9583,7 +9583,7 @@ msgstr "关系 %s"
 msgid "operator family %s for access method %s"
 msgstr "访问方法 %2$s 的操作符族 %1$s"
 
-#: catalog/pg_aggregate.c:131 executor/nodeWindowAgg.c:2986
+#: catalog/pg_aggregate.c:131 executor/nodeWindowAgg.c:2989
 #: parser/parse_agg.c:2119 parser/parse_func.c:840 parser/parse_func.c:919
 #, c-format
 msgid "aggregates cannot have more than %d argument"
@@ -9624,7 +9624,7 @@ msgstr "状态转移函数为严格函数且状态类型与输入类型不兼容
 msgid "return type of inverse transition function %s is not %s"
 msgstr "逆向状态转移函数 %s 的返回类型不是 %s"
 
-#: catalog/pg_aggregate.c:354 executor/nodeWindowAgg.c:3209
+#: catalog/pg_aggregate.c:354 executor/nodeWindowAgg.c:3212
 #, c-format
 msgid ""
 "strictness of aggregate's forward and inverse transition functions must match"
@@ -11194,7 +11194,7 @@ msgstr "列 \"%s\" 是生成列"
 msgid "Generated columns cannot be used in COPY."
 msgstr "COPY 中不能使用生成列。"
 
-#: commands/copy.c:1130 commands/indexcmds.c:1991 commands/statscmds.c:260
+#: commands/copy.c:1130 commands/indexcmds.c:2009 commands/statscmds.c:260
 #: commands/tablecmds.c:2650 commands/tablecmds.c:3157
 #: commands/tablecmds.c:3986 parser/parse_relation.c:3821
 #: parser/parse_relation.c:3831 parser/parse_relation.c:3849
@@ -12054,7 +12054,7 @@ msgid "some useless files may be left behind in old database directory \"%s\""
 msgstr "原先的数据库目录 \"%s\" 中可能留下一些无用的文件"
 
 #: commands/dbcommands.c:2391 commands/explain_state.c:170
-#: commands/explain_state.c:427 commands/indexcmds.c:2893 commands/repack.c:299
+#: commands/explain_state.c:427 commands/indexcmds.c:2911 commands/repack.c:299
 #: commands/vacuum.c:236 commands/vacuum.c:299 postmaster/checkpointer.c:1031
 #, c-format
 msgid "unrecognized %s option \"%s\""
@@ -13301,8 +13301,8 @@ msgstr "当前分区键定义不支持 %s 约束"
 msgid "%s constraints cannot be used when partition keys include expressions."
 msgstr "当分区键包含表达式时，不能使用 %s 约束。"
 
-#: commands/indexcmds.c:1079 commands/indexcmds.c:2517
-#: commands/indexcmds.c:2535 executor/execReplication.c:356
+#: commands/indexcmds.c:1079 commands/indexcmds.c:2535
+#: commands/indexcmds.c:2553 executor/execReplication.c:356
 #: parser/parse_cte.c:303 parser/parse_oper.c:224
 #: utils/adt/array_userfuncs.c:1426 utils/adt/array_userfuncs.c:1569
 #: utils/adt/arrayfuncs.c:3906 utils/adt/arrayfuncs.c:4459
@@ -13311,7 +13311,7 @@ msgstr "当分区键包含表达式时，不能使用 %s 约束。"
 msgid "could not identify an equality operator for type %s"
 msgstr "无法确定类型 %s 的相等操作符"
 
-#: commands/indexcmds.c:1080 commands/indexcmds.c:2538
+#: commands/indexcmds.c:1080 commands/indexcmds.c:2556
 #, c-format
 msgid ""
 "There is no suitable operator in operator family \"%s\" for access method "
@@ -13370,220 +13370,220 @@ msgstr "不能在分区表 \"%s\" 上创建唯一索引"
 msgid "Table \"%s\" contains partitions that are foreign tables."
 msgstr "表 \"%s\" 包含本身为外部表的分区。"
 
-#: commands/indexcmds.c:1887
+#: commands/indexcmds.c:1905
 #, c-format
 msgid "functions in index predicate must be marked IMMUTABLE"
 msgstr "索引谓词中的函数必须标记为 IMMUTABLE"
 
-#: commands/indexcmds.c:1985 parser/parse_utilcmd.c:2759
+#: commands/indexcmds.c:2003 parser/parse_utilcmd.c:2759
 #: parser/parse_utilcmd.c:2948
 #, c-format
 msgid "column \"%s\" named in key does not exist"
 msgstr "键中指定的列 \"%s\" 不存在"
 
-#: commands/indexcmds.c:2011 parser/parse_utilcmd.c:2006
+#: commands/indexcmds.c:2029 parser/parse_utilcmd.c:2006
 #, c-format
 msgid "expressions are not supported in included columns"
 msgstr "包含列不支持表达式"
 
-#: commands/indexcmds.c:2053
+#: commands/indexcmds.c:2071
 #, c-format
 msgid "functions in index expression must be marked IMMUTABLE"
 msgstr "索引表达式中的函数必须标记为 IMMUTABLE"
 
-#: commands/indexcmds.c:2069
+#: commands/indexcmds.c:2087
 #, c-format
 msgid "including column does not support a collation"
 msgstr "包含列不支持排序规则"
 
-#: commands/indexcmds.c:2074
+#: commands/indexcmds.c:2092
 #, c-format
 msgid "including column does not support an operator class"
 msgstr "包含列不支持操作符类"
 
-#: commands/indexcmds.c:2079
+#: commands/indexcmds.c:2097
 #, c-format
 msgid "including column does not support ASC/DESC options"
 msgstr "包含列不支持 ASC/DESC 选项"
 
-#: commands/indexcmds.c:2084
+#: commands/indexcmds.c:2102
 #, c-format
 msgid "including column does not support NULLS FIRST/LAST options"
 msgstr "包含列不支持 NULLS FIRST/LAST 选项"
 
-#: commands/indexcmds.c:2128
+#: commands/indexcmds.c:2146
 #, c-format
 msgid "could not determine which collation to use for index expression"
 msgstr "无法确定用于索引表达式的排序规则"
 
-#: commands/indexcmds.c:2137 commands/tablecmds.c:21298 commands/typecmds.c:821
-#: parser/parse_expr.c:2816 parser/parse_type.c:568 parser/parse_utilcmd.c:4098
+#: commands/indexcmds.c:2155 commands/tablecmds.c:21298 commands/typecmds.c:821
+#: parser/parse_expr.c:2811 parser/parse_type.c:568 parser/parse_utilcmd.c:4098
 #: utils/adt/misc.c:601
 #, c-format
 msgid "collations are not supported by type %s"
 msgstr "类型 %s 不支持排序规则"
 
-#: commands/indexcmds.c:2205
+#: commands/indexcmds.c:2223
 #, c-format
 msgid "operator %s is not commutative"
 msgstr "操作符 %s 不是可交换的"
 
-#: commands/indexcmds.c:2207
+#: commands/indexcmds.c:2225
 #, c-format
 msgid "Only commutative operators can be used in exclusion constraints."
 msgstr "只有可交换操作符能够在排他约束中使用。"
 
-#: commands/indexcmds.c:2218
+#: commands/indexcmds.c:2236
 #, c-format
 msgid "operator %s is not a member of operator family \"%s\""
 msgstr "操作符 %s 不是操作符族 \"%s\" 的成员"
 
-#: commands/indexcmds.c:2221
+#: commands/indexcmds.c:2239
 #, c-format
 msgid ""
 "The exclusion operator must be related to the index operator class for the "
 "constraint."
 msgstr "排他操作符必须与该约束所用索引的操作符类相关联。"
 
-#: commands/indexcmds.c:2271
+#: commands/indexcmds.c:2289
 #, c-format
 msgid "access method \"%s\" does not support ASC/DESC options"
 msgstr "访问方法 \"%s\" 不支持 ASC/DESC 选项"
 
-#: commands/indexcmds.c:2277
+#: commands/indexcmds.c:2295
 #, c-format
 msgid "access method \"%s\" does not support NULLS FIRST/LAST options"
 msgstr "访问方法 \"%s\" 不支持 NULLS FIRST/LAST 选项"
 
-#: commands/indexcmds.c:2322 commands/tablecmds.c:21323
+#: commands/indexcmds.c:2340 commands/tablecmds.c:21323
 #: commands/tablecmds.c:21329 commands/typecmds.c:2417
 #, c-format
 msgid "data type %s has no default operator class for access method \"%s\""
 msgstr "数据类型 %1$s 没有用于访问方法 \"%2$s\" 的默认操作符类"
 
-#: commands/indexcmds.c:2324
+#: commands/indexcmds.c:2342
 #, c-format
 msgid ""
 "You must specify an operator class for the index or define a default "
 "operator class for the data type."
 msgstr "必须为索引指定操作符类，或为该数据类型定义默认操作符类。"
 
-#: commands/indexcmds.c:2353 commands/indexcmds.c:2361
+#: commands/indexcmds.c:2371 commands/indexcmds.c:2379
 #: commands/opclasscmds.c:205
 #, c-format
 msgid "operator class \"%s\" does not exist for access method \"%s\""
 msgstr "访问方法 \"%2$s\" 的操作符类 \"%1$s\" 不存在"
 
-#: commands/indexcmds.c:2375 commands/typecmds.c:2405
+#: commands/indexcmds.c:2393 commands/typecmds.c:2405
 #, c-format
 msgid "operator class \"%s\" does not accept data type %s"
 msgstr "操作符类 \"%s\" 不接受数据类型 %s"
 
-#: commands/indexcmds.c:2465
+#: commands/indexcmds.c:2483
 #, c-format
 msgid "there are multiple default operator classes for data type %s"
 msgstr "数据类型 %s 有多个默认操作符类"
 
-#: commands/indexcmds.c:2518 commands/indexcmds.c:2536
+#: commands/indexcmds.c:2536 commands/indexcmds.c:2554
 #, c-format
 msgid "could not identify an overlaps operator for type %s"
 msgstr "无法确定类型 %s 的重叠操作符"
 
-#: commands/indexcmds.c:2519 commands/indexcmds.c:2537
+#: commands/indexcmds.c:2537 commands/indexcmds.c:2555
 #, c-format
 msgid "could not identify a contained-by operator for type %s"
 msgstr "无法确定类型 %s 的被包含操作符"
 
-#: commands/indexcmds.c:2520 commands/tablecmds.c:11000
+#: commands/indexcmds.c:2538 commands/tablecmds.c:11000
 #, c-format
 msgid ""
 "Could not translate compare type %d for operator family \"%s\" of access "
 "method \"%s\"."
 msgstr "无法为访问方法 \"%3$s\" 的操作符族 \"%2$s\" 转换比较类型 %1$d。"
 
-#: commands/indexcmds.c:3075 statistics/stat_utils.c:190
+#: commands/indexcmds.c:3093 statistics/stat_utils.c:190
 #, c-format
 msgid "index \"%s\" was concurrently dropped"
 msgstr "索引 \"%s\" 已被并发删除"
 
-#: commands/indexcmds.c:3125
+#: commands/indexcmds.c:3143
 #, c-format
 msgid "table \"%s\" has no indexes that can be reindexed concurrently"
 msgstr "表 \"%s\" 没有可并发重建的索引"
 
-#: commands/indexcmds.c:3139
+#: commands/indexcmds.c:3157
 #, c-format
 msgid "table \"%s\" has no indexes to reindex"
 msgstr "表 \"%s\" 没有要重建的索引"
 
-#: commands/indexcmds.c:3186 commands/indexcmds.c:3739
-#: commands/indexcmds.c:3877
+#: commands/indexcmds.c:3204 commands/indexcmds.c:3757
+#: commands/indexcmds.c:3895
 #, c-format
 msgid "cannot reindex system catalogs concurrently"
 msgstr "不能并发重建系统目录的索引"
 
-#: commands/indexcmds.c:3210
+#: commands/indexcmds.c:3228
 #, c-format
 msgid "can only reindex the currently open database"
 msgstr "只能在当前打开的数据库上重建索引"
 
-#: commands/indexcmds.c:3302
+#: commands/indexcmds.c:3320
 #, c-format
 msgid "cannot reindex system catalogs concurrently, skipping all"
 msgstr "不能并发重建系统目录的索引，全部跳过"
 
-#: commands/indexcmds.c:3335
+#: commands/indexcmds.c:3353
 #, c-format
 msgid "cannot move system relations, skipping all"
 msgstr "不能移动系统关系，全部跳过"
 
-#: commands/indexcmds.c:3381
+#: commands/indexcmds.c:3399
 #, c-format
 msgid "while reindexing partitioned table \"%s.%s\""
 msgstr "重建分区表 \"%s.%s\" 的索引时"
 
-#: commands/indexcmds.c:3384
+#: commands/indexcmds.c:3402
 #, c-format
 msgid "while reindexing partitioned index \"%s.%s\""
 msgstr "重建分区索引 \"%s.%s\" 时"
 
-#: commands/indexcmds.c:3577 commands/indexcmds.c:4554
+#: commands/indexcmds.c:3595 commands/indexcmds.c:4572
 #, c-format
 msgid "table \"%s.%s\" was reindexed"
 msgstr "表 \"%s.%s\" 的索引已重建"
 
-#: commands/indexcmds.c:3771 commands/indexcmds.c:3828
+#: commands/indexcmds.c:3789 commands/indexcmds.c:3846
 #, c-format
 msgid "skipping reindex of invalid index \"%s.%s\""
 msgstr "跳过无效索引 \"%s.%s\" 的重建"
 
-#: commands/indexcmds.c:3774 commands/indexcmds.c:3831
+#: commands/indexcmds.c:3792 commands/indexcmds.c:3849
 #, c-format
 msgid "Use DROP INDEX or REINDEX INDEX."
 msgstr "使用 DROP INDEX 或 REINDEX INDEX。"
 
-#: commands/indexcmds.c:3778
+#: commands/indexcmds.c:3796
 #, c-format
 msgid ""
 "cannot reindex exclusion constraint index \"%s.%s\" concurrently, skipping"
 msgstr "不能并发重建排他约束索引 \"%s.%s\"，跳过"
 
-#: commands/indexcmds.c:3942
+#: commands/indexcmds.c:3960
 #, c-format
 msgid "cannot reindex this type of relation concurrently"
 msgstr "不能并发重建此类关系的索引"
 
-#: commands/indexcmds.c:3960
+#: commands/indexcmds.c:3978
 #, c-format
 msgid "cannot move non-shared relation to tablespace \"%s\""
 msgstr "不能将非共享关系移动到表空间 \"%s\""
 
-#: commands/indexcmds.c:4535 commands/indexcmds.c:4547
+#: commands/indexcmds.c:4553 commands/indexcmds.c:4565
 #, c-format
 msgid "index \"%s.%s\" was reindexed"
 msgstr "索引 \"%s.%s\" 已重建"
 
-#: commands/indexcmds.c:4537 commands/indexcmds.c:4556
+#: commands/indexcmds.c:4555 commands/indexcmds.c:4574
 #, c-format
 msgid "%s."
 msgstr "%s。"
@@ -14024,7 +14024,7 @@ msgstr "游标 \"%s\" 不存在"
 msgid "invalid statement name: must not be empty"
 msgstr "无效的语句名称: 不得为空"
 
-#: commands/prepare.c:232 commands/prepare.c:237
+#: commands/prepare.c:232 commands/prepare.c:237 commands/prepare.c:662
 #, c-format
 msgid "prepared statement is not a SELECT"
 msgstr "预备语句不是 SELECT"
@@ -14574,13 +14574,13 @@ msgstr "表 \"%2$s\" 的索引 \"%1$s\" 不存在"
 msgid "could not apply concurrent %s on relation \"%s\""
 msgstr "无法对关系 \"%2$s\" 应用并发的 %1$s"
 
-#: commands/repack.c:3876 replication/logical/launcher.c:567
+#: commands/repack.c:3895 replication/logical/launcher.c:567
 #, c-format
 msgid "out of background worker slots"
 msgstr "后台工作进程槽位已耗尽"
 
 #. translator: %s is a GUC variable name
-#: commands/repack.c:3877 replication/logical/launcher.c:470
+#: commands/repack.c:3896 replication/logical/launcher.c:470
 #: replication/logical/launcher.c:568 replication/slot.c:1835
 #: replication/slot.c:1855 storage/lmgr/lock.c:1083 storage/lmgr/lock.c:1121
 #: storage/lmgr/lock.c:3042 storage/lmgr/lock.c:4419 storage/lmgr/lock.c:4484
@@ -14590,22 +14590,22 @@ msgstr "后台工作进程槽位已耗尽"
 msgid "You might need to increase \"%s\"."
 msgstr "可能需要增大 \"%s\"。"
 
-#: commands/repack.c:3968
+#: commands/repack.c:3987
 #, c-format
 msgid "REPACK decoding worker failed to start"
 msgstr "REPACK 解码工作进程启动失败"
 
-#: commands/repack.c:4033
+#: commands/repack.c:4052
 #, c-format
 msgid "postmaster exited during REPACK command"
 msgstr "postmaster 在执行 REPACK 命令期间退出"
 
-#: commands/repack.c:4223
+#: commands/repack.c:4242
 #, c-format
 msgid "lost connection to REPACK decoding worker"
 msgstr "与 REPACK 解码工作进程的连接已丢失"
 
-#: commands/repack.c:4267 commands/repack.c:4269
+#: commands/repack.c:4286 commands/repack.c:4288
 msgid "REPACK decoding worker"
 msgstr "REPACK 解码工作进程"
 
@@ -15630,7 +15630,7 @@ msgid "column \"%s\" has a collation conflict"
 msgstr "列 \"%s\" 存在排序规则冲突"
 
 #: commands/tablecmds.c:3338 commands/tablecmds.c:3504
-#: commands/tablecmds.c:7861 parser/parse_expr.c:4890
+#: commands/tablecmds.c:7861 parser/parse_expr.c:4891
 #, c-format
 msgid "\"%s\" versus \"%s\""
 msgstr "\"%s\" 对 \"%s\""
@@ -18895,7 +18895,7 @@ msgid "ROW() column has type %s instead of type %s"
 msgstr "ROW() 列的类型为 %s，而不是 %s"
 
 #: executor/execExpr.c:2729 executor/execSRF.c:748
-#: executor/nodeWindowAgg.c:1097 parser/parse_func.c:142
+#: executor/nodeWindowAgg.c:1096 parser/parse_func.c:142
 #: parser/parse_func.c:675 parser/parse_func.c:1209 utils/cache/funccache.c:310
 #, c-format
 msgid "cannot pass more than %d argument to a function"
@@ -19457,7 +19457,7 @@ msgstr "SQL 函数不支持返回类型 %s"
 msgid "TSC is not supported as timing clock source"
 msgstr "不支持将 TSC 用作计时时钟源。"
 
-#: executor/nodeAgg.c:4062 executor/nodeWindowAgg.c:3193
+#: executor/nodeAgg.c:4062 executor/nodeWindowAgg.c:3196
 #, c-format
 msgid "aggregate %u needs to have compatible input type and transition type"
 msgstr "聚合函数 %u 的输入类型与状态类型必须兼容"
@@ -19623,37 +19623,37 @@ msgstr "列 \"%s\" 的筛选表达式为 NULL。"
 msgid "null is not allowed in column \"%s\""
 msgstr "列 \"%s\" 中不允许为 NULL"
 
-#: executor/nodeWindowAgg.c:402
+#: executor/nodeWindowAgg.c:401
 #, c-format
 msgid "moving-aggregate transition function must not return null"
 msgstr "移动聚合的状态转移函数不得返回 NULL"
 
-#: executor/nodeWindowAgg.c:2237
+#: executor/nodeWindowAgg.c:2240
 #, c-format
 msgid "frame starting offset must not be null"
 msgstr "窗口帧的起始偏移量不得为 NULL"
 
-#: executor/nodeWindowAgg.c:2251
+#: executor/nodeWindowAgg.c:2254
 #, c-format
 msgid "frame starting offset must not be negative"
 msgstr "窗口帧的起始偏移量不得为负数"
 
-#: executor/nodeWindowAgg.c:2264
+#: executor/nodeWindowAgg.c:2267
 #, c-format
 msgid "frame ending offset must not be null"
 msgstr "窗口帧的结束偏移量不得为 NULL"
 
-#: executor/nodeWindowAgg.c:2278
+#: executor/nodeWindowAgg.c:2281
 #, c-format
 msgid "frame ending offset must not be negative"
 msgstr "窗口帧的结束偏移量不得为负数"
 
-#: executor/nodeWindowAgg.c:3109
+#: executor/nodeWindowAgg.c:3112
 #, c-format
 msgid "aggregate function %s does not support use as a window function"
 msgstr "聚合函数 %s 不支持用作窗口函数"
 
-#: executor/nodeWindowAgg.c:3708
+#: executor/nodeWindowAgg.c:3671
 #, c-format
 msgid "function %s does not allow RESPECT/IGNORE NULLS"
 msgstr "函数 %s 不允许使用 RESPECT/IGNORE NULLS"
@@ -20240,7 +20240,7 @@ msgstr "发现过多的语法错误，放弃文件 \"%s\""
 
 #: jsonpath_gram.y:270 jsonpath_gram.y:631 jsonpath_scan.l:625
 #: jsonpath_scan.l:636 jsonpath_scan.l:646 jsonpath_scan.l:698
-#: utils/adt/bytea.c:258 utils/adt/encode.c:755 utils/adt/encode.c:820
+#: utils/adt/bytea.c:258 utils/adt/encode.c:758 utils/adt/encode.c:823
 #: utils/adt/jsonfuncs.c:662
 #, c-format
 msgid "invalid input syntax for type %s"
@@ -23606,8 +23606,8 @@ msgstr "将偏移量值强制转换为准确的预期类型。"
 
 #: parser/parse_coerce.c:1059 parser/parse_coerce.c:1067
 #: parser/parse_coerce.c:1105 parser/parse_coerce.c:1123
-#: parser/parse_coerce.c:1138 parser/parse_expr.c:2165 parser/parse_expr.c:2785
-#: parser/parse_expr.c:3434 parser/parse_expr.c:3663 parser/parse_expr.c:4187
+#: parser/parse_coerce.c:1138 parser/parse_expr.c:2165 parser/parse_expr.c:2780
+#: parser/parse_expr.c:3429 parser/parse_expr.c:3658 parser/parse_expr.c:4188
 #: parser/parse_target.c:1002
 #, c-format
 msgid "cannot cast type %s to %s"
@@ -24039,13 +24039,13 @@ msgid "there is no parameter $%d"
 msgstr "没有参数 $%d"
 
 #. translator: %s is name of a SQL construct, eg NULLIF
-#: parser/parse_expr.c:1103 parser/parse_expr.c:3094
+#: parser/parse_expr.c:1103 parser/parse_expr.c:3089
 #, c-format
 msgid "%s requires = operator to yield boolean"
 msgstr "%s 需要 = 操作符返回布尔值"
 
 #. translator: %s is name of a SQL construct, eg NULLIF
-#: parser/parse_expr.c:1109 parser/parse_expr.c:3101
+#: parser/parse_expr.c:1109 parser/parse_expr.c:3096
 #, c-format
 msgid "%s must not return a set"
 msgstr "%s 不得返回集合"
@@ -24126,7 +24126,7 @@ msgstr "COPY FROM WHERE 条件中不能使用子查询"
 msgid "cannot use subquery in column generation expression"
 msgstr "列生成表达式中不能使用子查询"
 
-#: parser/parse_expr.c:1925 parser/parse_expr.c:3825
+#: parser/parse_expr.c:1925 parser/parse_expr.c:3826
 #, c-format
 msgid "subquery must return only one column"
 msgstr "子查询必须只能返回一列"
@@ -24181,136 +24181,136 @@ msgstr "XML 属性名称 \"%s\" 出现多次"
 msgid "cannot cast XMLSERIALIZE result to %s"
 msgstr "不能把 XMLSERIALIZE 的结果转换为 %s"
 
-#: parser/parse_expr.c:2856 parser/parse_expr.c:3052
+#: parser/parse_expr.c:2851 parser/parse_expr.c:3047
 #, c-format
 msgid "unequal number of entries in row expressions"
 msgstr "行表达式中的元素数量不相等"
 
-#: parser/parse_expr.c:2866
+#: parser/parse_expr.c:2861
 #, c-format
 msgid "cannot compare rows of zero length"
 msgstr "不能比较长度为零的行"
 
-#: parser/parse_expr.c:2891
+#: parser/parse_expr.c:2886
 #, c-format
 msgid "row comparison operator must yield type boolean, not type %s"
 msgstr "行比较操作符必须返回 boolean 类型，而不是类型 %s"
 
-#: parser/parse_expr.c:2898
+#: parser/parse_expr.c:2893
 #, c-format
 msgid "row comparison operator must not return a set"
 msgstr "行比较操作符不得返回集合"
 
-#: parser/parse_expr.c:2957 parser/parse_expr.c:2998
+#: parser/parse_expr.c:2952 parser/parse_expr.c:2993
 #, c-format
 msgid "could not determine interpretation of row comparison operator %s"
 msgstr "无法确定行比较操作符 %s 的解释"
 
-#: parser/parse_expr.c:2959
+#: parser/parse_expr.c:2954
 #, c-format
 msgid ""
 "Row comparison operators must be associated with btree operator families."
 msgstr "行比较操作符必须与 btree 操作符族关联。"
 
-#: parser/parse_expr.c:3000
+#: parser/parse_expr.c:2995
 #, c-format
 msgid "There are multiple equally-plausible candidates."
 msgstr "存在多个同样合理的候选项。"
 
-#: parser/parse_expr.c:3335
+#: parser/parse_expr.c:3330
 #, c-format
 msgid "JSON ENCODING clause is only allowed for bytea input type"
 msgstr "只有 bytea 输入类型才允许使用 JSON ENCODING 子句"
 
-#: parser/parse_expr.c:3399
+#: parser/parse_expr.c:3394
 #, c-format
 msgid "cannot use non-string types with implicit FORMAT JSON clause"
 msgstr "非字符串类型不能使用隐式 FORMAT JSON 子句"
 
-#: parser/parse_expr.c:3400
+#: parser/parse_expr.c:3395
 #, c-format
 msgid "cannot use non-string types with explicit FORMAT JSON clause"
 msgstr "非字符串类型不能使用显式 FORMAT JSON 子句"
 
-#: parser/parse_expr.c:3489
+#: parser/parse_expr.c:3484
 #, c-format
 msgid "cannot use JSON format with non-string output types"
 msgstr "非字符串输出类型不能使用 JSON 格式"
 
-#: parser/parse_expr.c:3502
+#: parser/parse_expr.c:3497
 #, c-format
 msgid "cannot set JSON encoding for non-bytea output types"
 msgstr "不能为非 bytea 输出类型设置 JSON 编码"
 
-#: parser/parse_expr.c:3507
+#: parser/parse_expr.c:3502
 #, c-format
 msgid "unsupported JSON encoding"
 msgstr "不支持的 JSON 编码"
 
-#: parser/parse_expr.c:3508
+#: parser/parse_expr.c:3503
 #, c-format
 msgid "Only UTF8 JSON encoding is supported."
 msgstr "仅支持 UTF8 JSON 编码。"
 
-#: parser/parse_expr.c:3545
+#: parser/parse_expr.c:3540
 #, c-format
 msgid "returning SETOF types is not supported in SQL/JSON functions"
 msgstr "SQL/JSON 函数不支持返回 SETOF 类型"
 
-#: parser/parse_expr.c:3550
+#: parser/parse_expr.c:3545
 #, c-format
 msgid "returning pseudo-types is not supported in SQL/JSON functions"
 msgstr "SQL/JSON 函数不支持返回伪类型"
 
-#: parser/parse_expr.c:3966 parser/parse_func.c:942
+#: parser/parse_expr.c:3967 parser/parse_func.c:942
 #, c-format
 msgid "aggregate ORDER BY is not implemented for window functions"
 msgstr "尚未实现窗口函数中的聚合 ORDER BY"
 
-#: parser/parse_expr.c:4199
+#: parser/parse_expr.c:4200
 #, c-format
 msgid "cannot use JSON FORMAT ENCODING clause for non-bytea input types"
 msgstr "非 bytea 输入类型不能使用 JSON FORMAT ENCODING 子句"
 
-#: parser/parse_expr.c:4219
+#: parser/parse_expr.c:4220
 #, c-format
 msgid "cannot use type %s in IS JSON predicate"
 msgstr "IS JSON 谓词中不能使用类型 %s"
 
-#: parser/parse_expr.c:4246 parser/parse_expr.c:4367
+#: parser/parse_expr.c:4247 parser/parse_expr.c:4368
 #, c-format
 msgid "cannot use type %s in RETURNING clause of %s"
 msgstr "%2$s 的 RETURNING 子句中不能使用类型 %1$s"
 
-#: parser/parse_expr.c:4248
+#: parser/parse_expr.c:4249
 #, c-format
 msgid "Try returning json or jsonb."
 msgstr "尝试返回 json 或 jsonb。"
 
-#: parser/parse_expr.c:4296
+#: parser/parse_expr.c:4297
 #, c-format
 msgid "cannot use non-string types with WITH UNIQUE KEYS clause"
 msgstr "非字符串类型不能使用 WITH UNIQUE KEYS 子句"
 
-#: parser/parse_expr.c:4370
+#: parser/parse_expr.c:4371
 #, c-format
 msgid "Try returning a string type or bytea."
 msgstr "尝试返回字符串类型或 bytea。"
 
-#: parser/parse_expr.c:4438
+#: parser/parse_expr.c:4439
 #, c-format
 msgid "cannot specify FORMAT JSON in RETURNING clause of %s()"
 msgstr "%s() 的 RETURNING 子句中不能指定 FORMAT JSON"
 
-#: parser/parse_expr.c:4451
+#: parser/parse_expr.c:4452
 #, c-format
 msgid ""
 "SQL/JSON QUOTES behavior must not be specified when WITH WRAPPER is used"
 msgstr "使用 WITH WRAPPER 时，不得指定 SQL/JSON QUOTES 行为"
 
 #. translator: %s is name of a SQL/JSON clause (eg. ON EMPTY)
-#: parser/parse_expr.c:4465 parser/parse_expr.c:4494 parser/parse_expr.c:4525
-#: parser/parse_expr.c:4551 parser/parse_expr.c:4577
+#: parser/parse_expr.c:4466 parser/parse_expr.c:4495 parser/parse_expr.c:4526
+#: parser/parse_expr.c:4552 parser/parse_expr.c:4578
 #: parser/parse_jsontable.c:92
 #, c-format
 msgid "invalid %s behavior"
@@ -24318,7 +24318,7 @@ msgstr "%s 行为无效"
 
 #. translator: first %s is name of a SQL/JSON clause (eg. ON EMPTY),
 #. second %s is a SQL/JSON function name (e.g. JSON_QUERY)
-#: parser/parse_expr.c:4468 parser/parse_expr.c:4497
+#: parser/parse_expr.c:4469 parser/parse_expr.c:4498
 #, c-format
 msgid ""
 "Only ERROR, NULL, EMPTY ARRAY, EMPTY OBJECT, or DEFAULT expression is "
@@ -24330,14 +24330,14 @@ msgstr ""
 #. translator: first %s is name of a SQL/JSON clause (eg. ON EMPTY)
 #. translator: first %s is name a SQL/JSON clause (eg. ON EMPTY)
 #. translator: first %s is name of a SQL/JSON clause (eg. ON EMPTY)
-#: parser/parse_expr.c:4475 parser/parse_expr.c:4504 parser/parse_expr.c:4533
-#: parser/parse_expr.c:4561 parser/parse_expr.c:4587
+#: parser/parse_expr.c:4476 parser/parse_expr.c:4505 parser/parse_expr.c:4534
+#: parser/parse_expr.c:4562 parser/parse_expr.c:4588
 #, c-format
 msgid "invalid %s behavior for column \"%s\""
 msgstr "列 \"%2$s\" 的 %1$s 行为无效"
 
 #. translator: %s is name of a SQL/JSON clause (eg. ON EMPTY)
-#: parser/parse_expr.c:4478 parser/parse_expr.c:4507
+#: parser/parse_expr.c:4479 parser/parse_expr.c:4508
 #, c-format
 msgid ""
 "Only ERROR, NULL, EMPTY ARRAY, EMPTY OBJECT, or DEFAULT expression is "
@@ -24346,13 +24346,13 @@ msgstr ""
 "格式化列的 %s 中只允许使用 ERROR, NULL, EMPTY ARRAY, EMPTY OBJECT 或 DEFAULT "
 "表达式。"
 
-#: parser/parse_expr.c:4526
+#: parser/parse_expr.c:4527
 #, c-format
 msgid "Only ERROR, TRUE, FALSE, or UNKNOWN is allowed in %s for %s."
 msgstr "%2$s 的 %1$s 中只允许使用 ERROR, TRUE, FALSE 或 UNKNOWN。"
 
 #. translator: %s is name of a SQL/JSON clause (eg. ON EMPTY)
-#: parser/parse_expr.c:4536
+#: parser/parse_expr.c:4537
 #, c-format
 msgid ""
 "Only ERROR, TRUE, FALSE, or UNKNOWN is allowed in %s for EXISTS columns."
@@ -24360,51 +24360,51 @@ msgstr "EXISTS 列的 %s 中只允许使用 ERROR, TRUE, FALSE 或 UNKNOWN。"
 
 #. translator: first %s is name of a SQL/JSON clause (eg. ON EMPTY),
 #. second %s is a SQL/JSON function name (e.g. JSON_QUERY)
-#: parser/parse_expr.c:4554 parser/parse_expr.c:4580
+#: parser/parse_expr.c:4555 parser/parse_expr.c:4581
 #, c-format
 msgid "Only ERROR, NULL, or DEFAULT expression is allowed in %s for %s."
 msgstr "%2$s 的 %1$s 中只允许使用 ERROR, NULL 或 DEFAULT 表达式。"
 
 #. translator: %s is name of a SQL/JSON clause (eg. ON EMPTY)
-#: parser/parse_expr.c:4564 parser/parse_expr.c:4590
+#: parser/parse_expr.c:4565 parser/parse_expr.c:4591
 #, c-format
 msgid ""
 "Only ERROR, NULL, or DEFAULT expression is allowed in %s for scalar columns."
 msgstr "标量列的 %s 中只允许使用 ERROR, NULL 或 DEFAULT 表达式。"
 
-#: parser/parse_expr.c:4624
+#: parser/parse_expr.c:4625
 #, c-format
 msgid "JSON path expression must be of type %s, not of type %s"
 msgstr "JSON 路径表达式必须是类型 %s，而不是类型 %s"
 
-#: parser/parse_expr.c:4864
+#: parser/parse_expr.c:4865
 #, c-format
 msgid ""
 "can only specify a constant, non-aggregate function, or operator expression "
 "for DEFAULT"
 msgstr "DEFAULT 只能指定常量、非聚合函数或操作符表达式"
 
-#: parser/parse_expr.c:4869
+#: parser/parse_expr.c:4870
 #, c-format
 msgid "DEFAULT expression must not contain column references"
 msgstr "DEFAULT 表达式不得包含列引用"
 
-#: parser/parse_expr.c:4874
+#: parser/parse_expr.c:4875
 #, c-format
 msgid "DEFAULT expression must not return a set"
 msgstr "DEFAULT 表达式不得返回集合"
 
-#: parser/parse_expr.c:4889
+#: parser/parse_expr.c:4890
 #, c-format
 msgid "collation of DEFAULT expression conflicts with RETURNING clause"
 msgstr "DEFAULT 表达式的排序规则与 RETURNING 子句冲突"
 
-#: parser/parse_expr.c:4977 parser/parse_expr.c:4986
+#: parser/parse_expr.c:4978 parser/parse_expr.c:4987
 #, c-format
 msgid "cannot cast behavior expression of type %s to %s"
 msgstr "不能将类型为 %s 的行为表达式转换为 %s"
 
-#: parser/parse_expr.c:4980
+#: parser/parse_expr.c:4981
 #, c-format
 msgid "You will need to explicitly cast the expression to type %s."
 msgstr "需要将表达式显式转换为类型 %s。"
@@ -27225,7 +27225,7 @@ msgstr "正在创建复制冲突检测槽"
 msgid "logical decoding requires a database connection"
 msgstr "逻辑解码需要数据库连接"
 
-#: replication/logical/logical.c:172 replication/logical/logicalctl.c:404
+#: replication/logical/logical.c:172 replication/logical/logicalctl.c:419
 #, c-format
 msgid ""
 "logical decoding on standby requires \"effective_wal_level\" >= \"logical\" "
@@ -27346,20 +27346,20 @@ msgstr "逻辑流式传输需要 %s 回调"
 msgid "logical streaming at prepare time requires a %s callback"
 msgstr "在预备阶段进行逻辑流式传输需要 %s 回调"
 
-#: replication/logical/logicalctl.c:405
+#: replication/logical/logicalctl.c:420
 #, c-format
 msgid ""
 "Logical decoding was concurrently disabled during the logical replication "
 "slot creation."
 msgstr "创建逻辑复制槽期间，逻辑解码被并发禁用。"
 
-#: replication/logical/logicalctl.c:540
+#: replication/logical/logicalctl.c:555
 #, c-format
 msgid ""
 "logical decoding is enabled upon creating a new logical replication slot"
 msgstr "已在创建新的逻辑复制槽时启用逻辑解码"
 
-#: replication/logical/logicalctl.c:677
+#: replication/logical/logicalctl.c:692
 #, c-format
 msgid ""
 "logical decoding is disabled because there are no valid logical replication "
@@ -27769,14 +27769,14 @@ msgid ""
 "replication slot synchronization requires \"%s\" to be specified in \"%s\""
 msgstr "复制槽同步需要在 \"%2$s\" 中指定 \"%1$s\""
 
-#: replication/logical/slotsync.c:1273
+#: replication/logical/slotsync.c:1283
 #, c-format
 msgid ""
 "replication slot synchronization requires \"effective_wal_level\" >= "
 "\"logical\" on the primary"
 msgstr "复制槽同步需要主库的 \"effective_wal_level\" >= \"logical\""
 
-#: replication/logical/slotsync.c:1274
+#: replication/logical/slotsync.c:1284
 #, c-format
 msgid ""
 "To enable logical decoding on primary, set \"wal_level\" >= \"logical\" or "
@@ -27786,74 +27786,74 @@ msgstr ""
 "\"wal_level\" = \"replica\" 时创建至少一个逻辑槽。"
 
 #. translator: %s is a GUC variable name
-#: replication/logical/slotsync.c:1290 replication/logical/slotsync.c:1318
+#: replication/logical/slotsync.c:1300 replication/logical/slotsync.c:1328
 #, c-format
 msgid "replication slot synchronization requires \"%s\" to be set"
 msgstr "复制槽同步需要设置 \"%s\""
 
 #. translator: %s is a GUC variable name
-#: replication/logical/slotsync.c:1304
+#: replication/logical/slotsync.c:1314
 #, c-format
 msgid "replication slot synchronization requires \"%s\" to be enabled"
 msgstr "复制槽同步需要启用 \"%s\""
 
 #. translator: %s is a GUC variable name
-#: replication/logical/slotsync.c:1361
+#: replication/logical/slotsync.c:1371
 #, c-format
 msgid ""
 "replication slot synchronization worker will stop because \"%s\" is disabled"
 msgstr "复制槽同步工作进程将停止，因为 \"%s\" 已禁用"
 
-#: replication/logical/slotsync.c:1379
+#: replication/logical/slotsync.c:1389
 #, c-format
 msgid ""
 "replication slot synchronization worker will restart because of a parameter "
 "change"
 msgstr "复制槽同步工作进程将因参数更改而重启"
 
-#: replication/logical/slotsync.c:1404
+#: replication/logical/slotsync.c:1414
 #, c-format
 msgid "aborting replication slot synchronization because of a parameter change"
 msgstr "因参数更改而中止复制槽同步"
 
-#: replication/logical/slotsync.c:1440
+#: replication/logical/slotsync.c:1450
 #, c-format
 msgid ""
 "replication slot synchronization worker will stop because promotion is "
 "triggered"
 msgstr "复制槽同步工作进程将停止，因为已触发提升"
 
-#: replication/logical/slotsync.c:1454
+#: replication/logical/slotsync.c:1464
 #, c-format
 msgid ""
 "replication slot synchronization will stop because promotion is triggered"
 msgstr "复制槽同步将停止，因为已触发提升"
 
-#: replication/logical/slotsync.c:1574
+#: replication/logical/slotsync.c:1584
 #, c-format
 msgid ""
 "replication slot synchronization worker will not start because promotion was "
 "triggered"
 msgstr "复制槽同步工作进程不会启动，因为已触发提升"
 
-#: replication/logical/slotsync.c:1586
+#: replication/logical/slotsync.c:1596
 #, c-format
 msgid ""
 "replication slot synchronization will not start because promotion was "
 "triggered"
 msgstr "复制槽同步不会启动，因为已触发提升"
 
-#: replication/logical/slotsync.c:1595
+#: replication/logical/slotsync.c:1605
 #, c-format
 msgid "cannot synchronize replication slots concurrently"
 msgstr "不能并发同步复制槽"
 
-#: replication/logical/slotsync.c:1715
+#: replication/logical/slotsync.c:1725
 #, c-format
 msgid "slot sync worker started"
 msgstr "槽同步工作进程已启动"
 
-#: replication/logical/slotsync.c:1777 replication/slotfuncs.c:962
+#: replication/logical/slotsync.c:1787 replication/slotfuncs.c:972
 #, c-format
 msgid ""
 "synchronization worker \"%s\" could not connect to the primary server: %s"
@@ -28432,7 +28432,7 @@ msgstr "所有的复制槽都在使用中"
 msgid "Free one or increase \"%s\"."
 msgstr "释放一个槽，或增大 \"%s\"。"
 
-#: replication/slot.c:652 replication/slotfuncs.c:698
+#: replication/slot.c:652 replication/slotfuncs.c:705
 #: utils/activity/pgstat_replslot.c:55 utils/adt/genfile.c:740
 #, c-format
 msgid "replication slot \"%s\" does not exist"
@@ -28712,13 +28712,12 @@ msgstr "此槽以前从未保留过 WAL，或已失效。"
 msgid "cannot advance replication slot to %X/%08X, minimum is %X/%08X"
 msgstr "不能将复制槽推进到 %X/%08X，最小位置为 %X/%08X"
 
-#: replication/slotfuncs.c:710
+#: replication/slotfuncs.c:669
 #, c-format
-msgid ""
-"cannot copy physical replication slot \"%s\" as a logical replication slot"
-msgstr "不能将物理复制槽 \"%s\" 复制为逻辑复制槽"
+msgid "cannot copy replication slot \"%s\" to itself"
+msgstr "目标槽与源复制槽 \"%s\" 同名，无法复制"
 
-#: replication/slotfuncs.c:712
+#: replication/slotfuncs.c:717
 #, c-format
 msgid ""
 "cannot copy logical replication slot \"%s\" as a physical replication slot"
@@ -28726,47 +28725,53 @@ msgstr "不能将逻辑复制槽 \"%s\" 复制为物理复制槽"
 
 #: replication/slotfuncs.c:719
 #, c-format
+msgid ""
+"cannot copy physical replication slot \"%s\" as a logical replication slot"
+msgstr "不能将物理复制槽 \"%s\" 复制为逻辑复制槽"
+
+#: replication/slotfuncs.c:726
+#, c-format
 msgid "cannot copy a replication slot that doesn't reserve WAL"
 msgstr "不能复制不保留 WAL 的复制槽"
 
-#: replication/slotfuncs.c:725
+#: replication/slotfuncs.c:732
 #, c-format
 msgid "cannot copy invalidated replication slot \"%s\""
 msgstr "不能复制已失效的复制槽 \"%s\""
 
-#: replication/slotfuncs.c:817
+#: replication/slotfuncs.c:827
 #, c-format
 msgid "could not copy replication slot \"%s\""
 msgstr "无法复制复制槽 \"%s\""
 
-#: replication/slotfuncs.c:819
+#: replication/slotfuncs.c:829
 #, c-format
 msgid ""
 "The source replication slot was modified incompatibly during the copy "
 "operation."
 msgstr "源复制槽在复制操作期间被不兼容地修改。"
 
-#: replication/slotfuncs.c:825
+#: replication/slotfuncs.c:835
 #, c-format
 msgid "cannot copy unfinished logical replication slot \"%s\""
 msgstr "不能复制尚未完成初始化的逻辑复制槽 \"%s\""
 
-#: replication/slotfuncs.c:827
+#: replication/slotfuncs.c:837
 #, c-format
 msgid "Retry when the source replication slot's confirmed_flush_lsn is valid."
 msgstr "在源复制槽的 confirmed_flush_lsn 有效后重试。"
 
-#: replication/slotfuncs.c:839
+#: replication/slotfuncs.c:849
 #, c-format
 msgid "cannot copy replication slot \"%s\""
 msgstr "无法复制复制槽 \"%s\""
 
-#: replication/slotfuncs.c:841
+#: replication/slotfuncs.c:851
 #, c-format
 msgid "The source replication slot was invalidated during the copy operation."
 msgstr "源复制槽在复制操作期间失效。"
 
-#: replication/slotfuncs.c:940
+#: replication/slotfuncs.c:950
 #, c-format
 msgid "replication slots can only be synchronized to a standby server"
 msgstr "复制槽只能同步到备库"
@@ -28988,22 +28993,22 @@ msgstr "%s 不得在子事务中调用"
 msgid "terminating walsender process after promotion"
 msgstr "提升后正在终止 walsender 进程"
 
-#: replication/walsender.c:2124
+#: replication/walsender.c:2126
 #, c-format
 msgid "cannot execute new commands while WAL sender is in stopping mode"
 msgstr "当 WAL 发送进程处于停止模式时，不能执行新命令"
 
-#: replication/walsender.c:2181
+#: replication/walsender.c:2183
 #, c-format
 msgid "cannot execute SQL commands in WAL sender for physical replication"
 msgstr "用于物理复制的 WAL 发送进程中不能执行 SQL 命令"
 
-#: replication/walsender.c:2212
+#: replication/walsender.c:2214
 #, c-format
 msgid "received replication command: %s"
 msgstr "收到的复制命令: %s"
 
-#: replication/walsender.c:2220 tcop/fastpath.c:208 tcop/postgres.c:1155
+#: replication/walsender.c:2222 tcop/fastpath.c:208 tcop/postgres.c:1155
 #: tcop/postgres.c:1511 tcop/postgres.c:1762 tcop/postgres.c:2270
 #: tcop/postgres.c:2692 tcop/postgres.c:2768
 #, c-format
@@ -29012,32 +29017,32 @@ msgid ""
 "block"
 msgstr "当前事务已中止，事务块结束之前的命令将被忽略"
 
-#: replication/walsender.c:2379 replication/walsender.c:2414
+#: replication/walsender.c:2381 replication/walsender.c:2416
 #, c-format
 msgid "unexpected EOF on standby connection"
 msgstr "备库连接上出现意外的 EOF"
 
-#: replication/walsender.c:2402
+#: replication/walsender.c:2404
 #, c-format
 msgid "invalid standby message type \"%c\""
 msgstr "无效的备库消息类型 \"%c\""
 
-#: replication/walsender.c:2498
+#: replication/walsender.c:2500
 #, c-format
 msgid "unexpected message type \"%c\""
 msgstr "意外的消息类型 \"%c\""
 
-#: replication/walsender.c:3019
+#: replication/walsender.c:3021
 #, c-format
 msgid "terminating walsender process due to replication timeout"
 msgstr "复制超时，正在终止 walsender 进程"
 
-#: replication/walsender.c:3813
+#: replication/walsender.c:3815
 #, c-format
 msgid "terminating walsender process due to replication shutdown timeout"
 msgstr "复制关闭超时，正在终止 walsender 进程"
 
-#: replication/walsender.c:3814
+#: replication/walsender.c:3816
 #, c-format
 msgid ""
 "Walsender process might have been terminated before all WAL data was "
@@ -29906,12 +29911,12 @@ msgid ""
 "function returning record called in context that cannot accept type record"
 msgstr "在不能接受 record 类型的上下文中调用返回 record 类型的函数"
 
-#: statistics/mcv.c:2274
+#: statistics/mcv.c:2281
 #, c-format
 msgid "could not parse MCV element \"%s\": incorrect value"
 msgstr "无法解析 MCV 元素 \"%s\": 值不正确"
 
-#: statistics/mcv.c:2325
+#: statistics/mcv.c:2332
 #, c-format
 msgid "could not import MCV list"
 msgstr "无法导入 MCV 列表"
@@ -30707,39 +30712,39 @@ msgstr "由于与恢复操作冲突，正在取消语句"
 msgid "User transaction caused buffer deadlock with recovery."
 msgstr "用户事务导致与恢复操作之间的缓冲区死锁。"
 
-#: storage/ipc/standby.c:1523
+#: storage/ipc/standby.c:1558
 msgid "unknown reason"
 msgstr "未知原因"
 
-#: storage/ipc/standby.c:1528
+#: storage/ipc/standby.c:1563
 msgid "recovery conflict on buffer pin"
 msgstr "缓冲区钉住引起的恢复冲突"
 
-#: storage/ipc/standby.c:1531
+#: storage/ipc/standby.c:1566
 msgid "recovery conflict on lock"
 msgstr "锁引起的恢复冲突"
 
-#: storage/ipc/standby.c:1534
+#: storage/ipc/standby.c:1569
 msgid "recovery conflict on tablespace"
 msgstr "表空间引起的恢复冲突"
 
-#: storage/ipc/standby.c:1537
+#: storage/ipc/standby.c:1572
 msgid "recovery conflict on snapshot"
 msgstr "快照引起的恢复冲突"
 
-#: storage/ipc/standby.c:1540
+#: storage/ipc/standby.c:1575
 msgid "recovery conflict on replication slot"
 msgstr "复制槽引起的恢复冲突"
 
-#: storage/ipc/standby.c:1543
+#: storage/ipc/standby.c:1578
 msgid "recovery conflict on deadlock"
 msgstr "死锁引起的恢复冲突"
 
-#: storage/ipc/standby.c:1546
+#: storage/ipc/standby.c:1581
 msgid "recovery conflict on buffer deadlock"
 msgstr "缓冲区死锁引起的恢复冲突"
 
-#: storage/ipc/standby.c:1549
+#: storage/ipc/standby.c:1584
 msgid "recovery conflict on database"
 msgstr "数据库引起的恢复冲突"
 
@@ -33046,32 +33051,32 @@ msgstr "无效的十六进制数字: \"%.*s\""
 msgid "invalid hexadecimal data: odd number of digits"
 msgstr "无效的十六进制数据: 数字位数为奇数"
 
-#: utils/adt/encode.c:551
+#: utils/adt/encode.c:554
 #, c-format
 msgid "unexpected \"=\" while decoding %s sequence"
 msgstr "解码 %s 序列时出现意外的 \"=\""
 
-#: utils/adt/encode.c:566
+#: utils/adt/encode.c:569
 #, c-format
 msgid "invalid symbol \"%.*s\" found while decoding %s sequence"
 msgstr "解码 %3$s 序列时发现无效符号 \"%2$.*1$s\""
 
-#: utils/adt/encode.c:602
+#: utils/adt/encode.c:605
 #, c-format
 msgid "invalid %s end sequence"
 msgstr "无效的 %s 结束序列"
 
-#: utils/adt/encode.c:603
+#: utils/adt/encode.c:606
 #, c-format
 msgid "Input data is missing padding, is truncated, or is otherwise corrupted."
 msgstr "输入数据缺少填充、被截断或存在其他损坏。"
 
-#: utils/adt/encode.c:929
+#: utils/adt/encode.c:932
 #, c-format
 msgid "unexpected \"=\" while decoding base32hex sequence"
 msgstr "解码 base32hex 序列时出现意外的 \"=\""
 
-#: utils/adt/encode.c:940 utils/adt/encode.c:950
+#: utils/adt/encode.c:943 utils/adt/encode.c:953
 #, c-format
 msgid "invalid symbol \"%.*s\" found while decoding base32hex sequence"
 msgstr "解码 base32hex 序列时发现无效符号 \"%.*s\""
@@ -35092,7 +35097,7 @@ msgstr "逗号过多。"
 msgid "Junk after right parenthesis or bracket."
 msgstr "右圆括号或右方括号后有多余内容。"
 
-#: utils/adt/regexp.c:304 utils/adt/regexp.c:2069 utils/adt/varlena.c:3414
+#: utils/adt/regexp.c:304 utils/adt/regexp.c:2082 utils/adt/varlena.c:3414
 #, c-format
 msgid "regular expression failed: %s"
 msgstr "正则表达式失败: %s"
@@ -35110,15 +35115,15 @@ msgid ""
 msgstr ""
 "如果要使用带 start 参数的 regexp_replace()，将第四个参数显式转换为 integer。"
 
-#: utils/adt/regexp.c:717 utils/adt/regexp.c:726 utils/adt/regexp.c:1154
-#: utils/adt/regexp.c:1218 utils/adt/regexp.c:1227 utils/adt/regexp.c:1236
-#: utils/adt/regexp.c:1245 utils/adt/regexp.c:1926 utils/adt/regexp.c:1935
-#: utils/adt/regexp.c:1944 utils/misc/guc.c:6698 utils/misc/guc.c:6732
+#: utils/adt/regexp.c:717 utils/adt/regexp.c:726 utils/adt/regexp.c:1167
+#: utils/adt/regexp.c:1231 utils/adt/regexp.c:1240 utils/adt/regexp.c:1249
+#: utils/adt/regexp.c:1258 utils/adt/regexp.c:1939 utils/adt/regexp.c:1948
+#: utils/adt/regexp.c:1957 utils/misc/guc.c:6698 utils/misc/guc.c:6732
 #, c-format
 msgid "invalid value for parameter \"%s\": %d"
 msgstr "参数 \"%s\" 的值无效: %d"
 
-#: utils/adt/regexp.c:951
+#: utils/adt/regexp.c:964
 #, c-format
 msgid ""
 "SQL regular expression may not contain more than two escape-double-quote "
@@ -35126,19 +35131,19 @@ msgid ""
 msgstr "SQL 正则表达式不得包含超过两个转义双引号分隔符"
 
 #. translator: %s is a SQL function name
-#: utils/adt/regexp.c:1165 utils/adt/regexp.c:1256 utils/adt/regexp.c:1343
-#: utils/adt/regexp.c:1382 utils/adt/regexp.c:1771 utils/adt/regexp.c:1826
-#: utils/adt/regexp.c:1955
+#: utils/adt/regexp.c:1178 utils/adt/regexp.c:1269 utils/adt/regexp.c:1356
+#: utils/adt/regexp.c:1395 utils/adt/regexp.c:1784 utils/adt/regexp.c:1839
+#: utils/adt/regexp.c:1968
 #, c-format
 msgid "%s does not support the \"global\" option"
 msgstr "%s 不支持 \"global\" 选项"
 
-#: utils/adt/regexp.c:1384
+#: utils/adt/regexp.c:1397
 #, c-format
 msgid "Use the regexp_matches function instead."
 msgstr "改用 regexp_matches 函数。"
 
-#: utils/adt/regexp.c:1572
+#: utils/adt/regexp.c:1585
 #, c-format
 msgid "too many regular expression matches"
 msgstr "正则表达式匹配结果过多"
@@ -37626,11 +37631,12 @@ msgstr "键值 %s 重复。"
 msgid "Duplicate keys exist."
 msgstr "存在重复键。"
 
-#: utils/sort/tuplestore.c:553 utils/sort/tuplestore.c:563
-#: utils/sort/tuplestore.c:922 utils/sort/tuplestore.c:1026
-#: utils/sort/tuplestore.c:1090 utils/sort/tuplestore.c:1107
-#: utils/sort/tuplestore.c:1353 utils/sort/tuplestore.c:1418
-#: utils/sort/tuplestore.c:1427
+#: utils/sort/tuplestore.c:621 utils/sort/tuplestore.c:631
+#: utils/sort/tuplestore.c:972 utils/sort/tuplestore.c:1144
+#: utils/sort/tuplestore.c:1163 utils/sort/tuplestore.c:1389
+#: utils/sort/tuplestore.c:1479 utils/sort/tuplestore.c:1503
+#: utils/sort/tuplestore.c:1527 utils/sort/tuplestore.c:1562
+#: utils/sort/tuplestore.c:1629 utils/sort/tuplestore.c:1638
 #, c-format
 msgid "could not seek in tuplestore temporary file"
 msgstr "无法在元组存储临时文件中定位"

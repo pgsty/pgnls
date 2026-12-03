@@ -7,7 +7,7 @@
 [![Review Workbench](https://img.shields.io/badge/Review_Workbench-pgsql.cc%2Fnls-2f6fa3?style=for-the-badge&logo=postgresql&logoColor=white)](https://pgsql.cc/nls)
 
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14--19-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Messages](https://img.shields.io/badge/messages-67%2C826-informational)](https://pgsql.cc/nls)
+[![Messages](https://img.shields.io/badge/messages-67%2C831-informational)](https://pgsql.cc/nls)
 [![Translated](https://img.shields.io/badge/translated-100%25-brightgreen)](https://pgsql.cc/nls)
 [![Fuzzy](https://img.shields.io/badge/fuzzy-0-brightgreen)](https://pgsql.cc/nls)
 [![msgfmt](https://img.shields.io/badge/msgfmt-clean-brightgreen)](https://www.gnu.org/software/gettext/)
@@ -15,7 +15,7 @@
 
 </div>
 
-**162 files and 67,826 messages per language; 324 files and 135,652 messages in total.** Both languages are 100% translated, with zero fuzzy and zero untranslated entries — every file clean under `msgfmt --check --check-format`.
+**162 files and 67,831 messages per language; 324 files and 135,662 messages in total.** Both languages are 100% translated, with zero fuzzy and zero untranslated entries — every file clean under `msgfmt --check --check-format`.
 
 The initial `zh_CN` baseline from `pgtranslation/messages.git` dated from 2019; its headers still read `Project-Id-Version: postgres (PostgreSQL) 12`. Across PostgreSQL 14 – 19 it carried a reviewed translation for 77.1% of messages; of the remaining 15,475, some 11,770 were fuzzy entries that babel matched by similarity and 3,705 were empty. This repository is a complete set rebuilt from the current templates, with terminology held to a single glossary shared across all catalogs and all six branches, and every message verified against its English original. How that was done is spelled out in [How this was made](#how-this-was-made).
 
@@ -27,18 +27,20 @@ The bilingual review corpus is browsable at **<https://pgsql.cc/nls>** — the E
 
 | Upstream branch | PG | Catalogs | Messages | Initial upstream | Here | Workbench | Issue | Downloads |
 |:---|:---:|---:|---:|---:|:---:|:---:|:---:|:---:|
-| [`master`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/master) | 19 | 28 | 12,710 | 65.3% | **100%** | [browse](https://pgsql.cc/nls/?v=19) | [#8123](https://redmine.postgresql.org/issues/8123) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-master-20261124.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-master-20261124.tar.gz) |
-| [`REL_18_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_18_STABLE) | 18 | 28 | 12,151 | 69.9% | **100%** | [browse](https://pgsql.cc/nls/?v=18) | [#8118](https://redmine.postgresql.org/issues/8118) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-REL_18_STABLE-20261124.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-REL_18_STABLE-20261124.tar.gz) |
-| [`REL_17_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_17_STABLE) | 17 | 28 | 11,562 | 74.9% | **100%** | [browse](https://pgsql.cc/nls/?v=17) | [#8119](https://redmine.postgresql.org/issues/8119) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-REL_17_STABLE-20261124.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-REL_17_STABLE-20261124.tar.gz) |
-| [`REL_16_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_16_STABLE) | 16 | 26 | 10,709 | 79.0% | **100%** | [browse](https://pgsql.cc/nls/?v=16) | [#8120](https://redmine.postgresql.org/issues/8120) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-REL_16_STABLE-20261124.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-REL_16_STABLE-20261124.tar.gz) |
-| [`REL_15_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_15_STABLE) | 15 | 26 | 10,516 | 85.7% | **100%** | [browse](https://pgsql.cc/nls/?v=15) | [#8121](https://redmine.postgresql.org/issues/8121) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-REL_15_STABLE-20261124.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-REL_15_STABLE-20261124.tar.gz) |
-| [`REL_14_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_14_STABLE) | 14 | 26 | 10,178 | 91.8% | **100%** | [browse](https://pgsql.cc/nls/?v=14) | [#8122](https://redmine.postgresql.org/issues/8122) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-REL_14_STABLE-20261124.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-REL_14_STABLE-20261124.tar.gz) |
+| [`master`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/master) | 19 | 28 | 12,711 | 65.3% | **100%** | [browse](https://pgsql.cc/nls/?v=19) | [#8123](https://redmine.postgresql.org/issues/8123) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-master-20261204.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-master-20261204.tar.gz) |
+| [`REL_18_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_18_STABLE) | 18 | 28 | 12,152 | 69.9% | **100%** | [browse](https://pgsql.cc/nls/?v=18) | [#8118](https://redmine.postgresql.org/issues/8118) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-REL_18_STABLE-20261204.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-REL_18_STABLE-20261204.tar.gz) |
+| [`REL_17_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_17_STABLE) | 17 | 28 | 11,563 | 74.9% | **100%** | [browse](https://pgsql.cc/nls/?v=17) | [#8119](https://redmine.postgresql.org/issues/8119) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-REL_17_STABLE-20261204.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-REL_17_STABLE-20261204.tar.gz) |
+| [`REL_16_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_16_STABLE) | 16 | 26 | 10,710 | 79.0% | **100%** | [browse](https://pgsql.cc/nls/?v=16) | [#8120](https://redmine.postgresql.org/issues/8120) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-REL_16_STABLE-20261204.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-REL_16_STABLE-20261204.tar.gz) |
+| [`REL_15_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_15_STABLE) | 15 | 26 | 10,517 | 85.7% | **100%** | [browse](https://pgsql.cc/nls/?v=15) | [#8121](https://redmine.postgresql.org/issues/8121) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-REL_15_STABLE-20261204.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-REL_15_STABLE-20261204.tar.gz) |
+| [`REL_14_STABLE`](https://git.postgresql.org/gitweb/?p=pgtranslation/messages.git;a=tree;f=zh_CN;hb=refs/heads/REL_14_STABLE) | 14 | 26 | 10,178 | 91.8% | **100%** | [browse](https://pgsql.cc/nls/?v=14) | [#8122](https://redmine.postgresql.org/issues/8122) | [zh_CN](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-REL_14_STABLE-20261204.tar.gz) / [zh_TW](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-REL_14_STABLE-20261204.tar.gz) |
 
 </div>
 
 Catalog and message counts are per language and describe the current `main` branch.
-Download links point to the latest published release, 20261124.
+Download links point to the 20261204 release.
 The upstream percentages describe the initial `zh_CN` baseline.
+
+The 2026-12-04 release adds two diagnostics in both Chinese variants for PostgreSQL 15–19. `postgres.po` explains why a replication slot cannot be copied when the target has the same name as the source. `pg_basebackup.po` includes the November 29 `pg_receivewal` warning for an incomplete compressed segment. Together these add 20 translated instances since 20261124.
 
 The 2026-11-29 update adds the `pg_receivewal` warning
 `compressed segment file "%s" is incomplete, skipping` to `pg_basebackup.po`
@@ -48,8 +50,7 @@ retained translations and the existing obsolete history are unchanged.
 PG15–19 template dates and source references match the November 28 UTC Babel
 builds verified on November 29. Only the ten translated catalogs receive a new
 translation revision date. Babel's PG14 directory is unavailable, so its 52
-catalogs retain their last verified contents. These changes are on `main`;
-the latest published release remains 20261124.
+catalogs retain their last verified contents. These changes are included in the 20261204 release.
 
 The 2026-11-24 release includes all approved updates through the November 24
 Babel snapshot. Since the previous release, 20261116, it adds 82 translated
@@ -169,45 +170,33 @@ PostgreSQL 19 lives on `master` there; there is no `REL_19_STABLE`. From PG17 on
 
 ## Download
 
-Release [`20261124`](https://github.com/pgsty/pgnls/releases/tag/20261124) provides
-complete Simplified and Traditional Chinese catalogs for PostgreSQL 14–19:
-**324 PO files and 135,642 translated messages**. Each language has 162 files
-and 67,821 messages, with zero active fuzzy or untranslated entries.
+Release [`20261204`](https://github.com/pgsty/pgnls/releases/tag/20261204) provides 324 Simplified and Traditional Chinese PO files for PostgreSQL 14–19. Each language contains 162 files and 67,831 translated messages, for 135,662 instances across both languages.
 
-Compared with the previous release, 20261116, this edition adds 82 translated
-language/version instances across nine distinct English messages and retires
-72 instances. All 135,560 retained translations remain unchanged.
-Compared with the upstream submission baseline, **20261112**, the totals are
-88 added or revised instances across twelve English messages and 76 retired
-instances, with 135,554 unchanged retained translations. Both comparisons
-identify the same thirty changed PO files in PG15–19. PG14 has no message or
-translation changes.
+Compared with 20261124, each language gains two messages per version in PG15–19:
 
-The updates cover whole-row casts, backup-result diagnostics, WAL flush
-locations, replication slots, and zero-padded tuple/attribute version numbers.
-The submission comparison also includes three PG19 array-validation messages
-already present in release 20261116. Template dates and source references
-match the verified November 24 Babel snapshot; every PO revision date records
-the final release calibration time.
+- `postgres.po` adds `cannot copy replication slot "%s" to itself`.
+- `pg_basebackup.po` adds `compressed segment file "%s" is incomplete, skipping`.
+
+All 272 PG15–19 catalogs follow the December 3 UTC Babel builds verified on December 4. The release carries the 52 PG14 catalogs from 20261124 because Babel no longer serves its PG14 directory.
 
 | Archive | Covers | Catalogs | Messages |
 |:---|:---|---:|---:|
-| [`pg-messages-zh_CN-zh_TW-20261124.tar.gz`](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-zh_TW-20261124.tar.gz) | Both languages, all six branches | 324 | 135,642 |
-| [`pg-messages-zh_CN-20261124.tar.gz`](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-20261124.tar.gz) | Simplified Chinese, all six branches | 162 | 67,821 |
-| [`pg-messages-zh_TW-20261124.tar.gz`](https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_TW-20261124.tar.gz) | Traditional Chinese, all six branches | 162 | 67,821 |
+| [`pg-messages-zh_CN-zh_TW-20261204.tar.gz`](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-zh_TW-20261204.tar.gz) | Both languages, all six branches | 324 | 135,662 |
+| [`pg-messages-zh_CN-20261204.tar.gz`](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-20261204.tar.gz) | Simplified Chinese, all six branches | 162 | 67,831 |
+| [`pg-messages-zh_TW-20261204.tar.gz`](https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_TW-20261204.tar.gz) | Traditional Chinese, all six branches | 162 | 67,831 |
 
 The version table above links to the twelve individual language/branch archives.
 Every archive contains only complete PO files under
 `<language>/<branch>/<catalog>.po`. To use one language and branch:
 
 ```bash
-curl -LO https://github.com/pgsty/pgnls/releases/download/20261124/pg-messages-zh_CN-REL_18_STABLE-20261124.tar.gz
-tar -xzf pg-messages-zh_CN-REL_18_STABLE-20261124.tar.gz
+curl -LO https://github.com/pgsty/pgnls/releases/download/20261204/pg-messages-zh_CN-REL_18_STABLE-20261204.tar.gz
+tar -xzf pg-messages-zh_CN-REL_18_STABLE-20261204.tar.gz
 cp zh_CN/REL_18_STABLE/*.po /path/to/messages/zh_CN/
 ```
 
 Checksums for all fifteen archives are in
-[`SHA256SUMS`](https://github.com/pgsty/pgnls/releases/download/20261124/SHA256SUMS).
+[`SHA256SUMS`](https://github.com/pgsty/pgnls/releases/download/20261204/SHA256SUMS).
 Earlier editions remain available in the [release history](https://github.com/pgsty/pgnls/releases).
 
 ## Layout
@@ -235,7 +224,7 @@ The two views differ by design: translations on shared msgids are
 byte-identical, but the aligned view carries the day's msgid sets (new strings
 empty, reworded ones fuzzy-matched, dropped ones as `#~`) while the raw one
 keeps each translator's last word. `main` also carries the curated `zh_TW/`
-catalogs: 67,826 messages across the same six branches, all translated.
+catalogs: 67,831 messages across the same six branches, all translated.
 
 ## Usage
 
@@ -262,9 +251,9 @@ for local use.
 Set `STAMP` to choose the release label and `DIST` to choose the output directory:
 
 ```bash
-STAMP=20261124 make dist
+STAMP=20261204 make dist
 # Or build another copy in a fresh directory:
-STAMP=20261124 DIST=/tmp/pgnls-20261124 make dist
+STAMP=20261204 DIST=/tmp/pgnls-20261204 make dist
 ```
 
 The default output directory is `dist/<STAMP>/`. Existing release files are
@@ -337,7 +326,7 @@ the long version; [`ref/errata.md`](ref/errata.md) has the known defects.
 
 ## File handling
 
-- **Templates** — all 272 PG15–19 Babel catalogs were rechecked on 2026-11-29 against the November 28 UTC builds. Both languages carry the snapshot's per-file `POT-Creation-Date`, active-message source references (`#:`), and format flags. Babel's PG14 directory is unavailable; those 52 catalogs preserve the November 16 UTC build last fully verified on November 24. Missing upstream downloads are not treated as message deletions.
+- **Templates** — the 272 PG15–19 catalogs follow the December 3 UTC Babel builds verified on December 4. Their template dates, active source references and format flags match Babel. The 52 PG14 catalogs use the November 16 UTC build last verified on November 24 and retain their original revision dates.
 - **Only what should change** — translation edits affect `msgstr` values, `fuzzy` flags, and `#|` previous-message comments. Explicit template refreshes synchronize `POT-Creation-Date`, source references (`#:`), format flags, and template order while preserving reviewed translations. Metadata-only refreshes preserve `PO-Revision-Date`; a full calibration records the actual revision time. Retained entries preserve their English text, translation formatting and translator comments.
 - **Removed messages** — when a template refresh removes an active message, delete the entire old entry from `main`, including any `#~` copy created during the refresh. Compare the corresponding language, PostgreSQL branch, and catalog; a message still used elsewhere remains there. Git records superseded translations. The raw `babel` and `message` branches mirror their respective upstream sources verbatim, including any obsolete entries those sources contain.
 - **Plurals** — normalised to the Chinese standard `nplurals=1; plural=0;`. The existing headers disagree: `postgres` and `psql` declared 1, nine directories declared 2, and `libpq` and `initdb` carried plural entries with no `Plural-Forms` header at all. `pg_dump`'s circular foreign-key warning uses the number-neutral wording `以下表涉及循环外键约束:` so the single Chinese plural form covers both self-references within one table and cycles among multiple tables.
@@ -404,8 +393,8 @@ The translations follow PostgreSQL itself and are available under the [PostgreSQ
 
 Ruohang Feng &lt;rh@vonng.com&gt; · 2026-10
 
-Catalogs last updated: 2026-11-29 08:09+0800 · zh_CN / zh_TW · PostgreSQL 14–19
+Catalogs last updated: 2026-12-04 07:02+0800 · zh_CN / zh_TW · PostgreSQL 14–19
 
-Latest full translation calibration: 2026-11-24 11:24+0800 · latest published release: 20261124
+Latest release: 20261204 · PG15–19 calibrated 2026-12-04 07:02+0800 · PG14 last calibrated 2026-11-24
 
 </div>
