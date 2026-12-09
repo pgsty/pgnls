@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postgres (PostgreSQL) 19\n"
 "Report-Msgid-Bugs-To: pgsql-bugs@lists.postgresql.org\n"
-"POT-Creation-Date: 2026-12-03 21:47+0000\n"
-"PO-Revision-Date: 2026-12-04 07:02+0800\n"
+"POT-Creation-Date: 2026-12-08 16:17+0000\n"
+"PO-Revision-Date: 2026-12-09 08:44+0800\n"
 "Last-Translator: Ruohang Feng <rh@vonng.com>\n"
 "Language-Team: Chinese (Traditional) <pgsql-translators@postgresql.org>\n"
 "Language: zh_TW\n"
@@ -821,7 +821,7 @@ msgstr "無法從子行程取得結束碼: 錯誤碼 %lu"
 # access/transam/xlog.c:1944 access/transam/xlog.c:5453
 # access/transam/xlog.c:5607 postmaster/postmaster.c:3504
 #: ../common/rmtree.c:97 access/heap/rewriteheap.c:1227
-#: access/transam/twophase.c:1739 access/transam/twophase.c:1943
+#: access/transam/twophase.c:1739 access/transam/twophase.c:1952
 #: access/transam/xlogarchive.c:120 access/transam/xlogarchive.c:400
 #: backup/walsummary.c:254 postmaster/postmaster.c:1083
 #: postmaster/syslogger.c:1511 replication/logical/origin.c:632
@@ -4149,13 +4149,13 @@ msgstr "無法取得群組 PowerUsers 的 SID: 錯誤碼 %lu\n"
 msgid "could not check access token membership: error code %lu\n"
 msgstr "無法檢查存取權杖的成員資格: 錯誤碼 %lu\n"
 
-#: access/brin/brin.c:425
+#: access/brin/brin.c:426
 #, c-format
 msgid "request for BRIN range summarization for index \"%s\" page %u was not recorded"
 msgstr "未記錄索引 \"%s\" 對頁面 %u 所在範圍的 BRIN 摘要產生請求"
 
 # access/transam/xlog.c:4178
-#: access/brin/brin.c:1408 access/brin/brin.c:1515 access/gin/ginfast.c:1043
+#: access/brin/brin.c:1409 access/brin/brin.c:1516 access/gin/ginfast.c:1043
 #: access/transam/xlogfuncs.c:214 access/transam/xlogfuncs.c:239
 #: access/transam/xlogfuncs.c:272 access/transam/xlogfuncs.c:311
 #: access/transam/xlogfuncs.c:332 access/transam/xlogfuncs.c:353
@@ -4168,13 +4168,13 @@ msgstr "未記錄索引 \"%s\" 對頁面 %u 所在範圍的 BRIN 摘要產生請
 msgid "recovery is in progress"
 msgstr "進行復原中"
 
-#: access/brin/brin.c:1409 access/brin/brin.c:1516
+#: access/brin/brin.c:1410 access/brin/brin.c:1517
 #, c-format
 msgid "BRIN control functions cannot be executed during recovery."
 msgstr "復原期間不能執行 BRIN 控制函式。"
 
 # fe-exec.c:1922
-#: access/brin/brin.c:1414 access/brin/brin.c:1521
+#: access/brin/brin.c:1415 access/brin/brin.c:1522
 #, c-format
 msgid "block number out of range: %<PRId64>"
 msgstr "區塊編號超出範圍: %<PRId64>"
@@ -4182,18 +4182,18 @@ msgstr "區塊編號超出範圍: %<PRId64>"
 # access/index/indexam.c:139 access/index/indexam.c:164
 # access/index/indexam.c:189 commands/comment.c:327 commands/indexcmds.c:873
 # commands/indexcmds.c:903 tcop/utility.c:93
-#: access/brin/brin.c:1458 access/brin/brin.c:1547
+#: access/brin/brin.c:1459 access/brin/brin.c:1548
 #, c-format
 msgid "\"%s\" is not a BRIN index"
 msgstr "\"%s\" 不是 BRIN 索引"
 
-#: access/brin/brin.c:1474 access/brin/brin.c:1563
+#: access/brin/brin.c:1475 access/brin/brin.c:1564
 #, c-format
 msgid "could not open parent table of index \"%s\""
 msgstr "無法開啟索引 \"%s\" 的所屬資料表"
 
 # access/hash/hashutil.c:127
-#: access/brin/brin.c:1483 access/brin/brin.c:1579 access/gin/ginfast.c:1088
+#: access/brin/brin.c:1484 access/brin/brin.c:1580 access/gin/ginfast.c:1088
 #: parser/parse_utilcmd.c:2478
 #, c-format
 msgid "index \"%s\" is not valid"
@@ -4201,7 +4201,7 @@ msgstr "索引 \"%s\" 不是有效的"
 
 # utils/adt/pseudotypes.c:94
 #: access/brin/brin_bloom.c:786 access/brin/brin_bloom.c:828
-#: access/brin/brin_minmax_multi.c:3010 access/brin/brin_minmax_multi.c:3147
+#: access/brin/brin_minmax_multi.c:3020 access/brin/brin_minmax_multi.c:3157
 #: statistics/mcv.c:1478 statistics/mcv.c:1509 utils/adt/pg_dependencies.c:857
 #: utils/adt/pg_ndistinct.c:836 utils/adt/pseudotypes.c:40
 #: utils/adt/pseudotypes.c:74 utils/adt/tsgistidx.c:94
@@ -5654,12 +5654,12 @@ msgstr "將 \"max_prepared_transactions\" 設為非零值。"
 msgid "transaction identifier \"%s\" is already in use"
 msgstr "交易識別字 \"%s\" 已在使用中"
 
-#: access/transam/twophase.c:411 access/transam/twophase.c:2624
+#: access/transam/twophase.c:411 access/transam/twophase.c:2633
 #, c-format
 msgid "maximum number of prepared transactions reached"
 msgstr "達到預備交易數目上限"
 
-#: access/transam/twophase.c:412 access/transam/twophase.c:2625
+#: access/transam/twophase.c:412 access/transam/twophase.c:2634
 #, c-format
 msgid "Increase \"max_prepared_transactions\" (currently %d)."
 msgstr "增大 \"max_prepared_transactions\" (目前為 %d)。"
@@ -5776,62 +5776,62 @@ msgstr "%X/%08X 處的 WAL 中不存在預期的兩階段狀態資料"
 msgid "could not recreate file \"%s\": %m"
 msgstr "無法重新建立檔案 \"%s\": %m"
 
-#: access/transam/twophase.c:1908
+#: access/transam/twophase.c:1917
 #, c-format
 msgid "%u two-phase state file was written for a long-running prepared transaction"
 msgid_plural "%u two-phase state files were written for long-running prepared transactions"
 msgstr[0] "已為長時間處於預備狀態的交易寫入 %u 個兩階段狀態檔"
 
 # access/transam/xlog.c:3965
-#: access/transam/twophase.c:2148
+#: access/transam/twophase.c:2157
 #, c-format
 msgid "recovering prepared transaction %u of epoch %u from shared memory"
 msgstr "正在從共享記憶體復原交易 %u (紀元 %u) 的預備狀態"
 
-#: access/transam/twophase.c:2244
+#: access/transam/twophase.c:2253
 #, c-format
 msgid "removing stale two-phase state file for transaction %u of epoch %u"
 msgstr "正在刪除交易 %u (紀元 %u) 遺留的兩階段狀態檔"
 
-#: access/transam/twophase.c:2252
+#: access/transam/twophase.c:2261
 #, c-format
 msgid "removing stale two-phase state from memory for transaction %u of epoch %u"
 msgstr "正在從記憶體移除交易 %u (紀元 %u) 遺留的兩階段狀態"
 
-#: access/transam/twophase.c:2266
+#: access/transam/twophase.c:2275
 #, c-format
 msgid "removing future two-phase state file for transaction %u of epoch %u"
 msgstr "正在刪除未來交易 %u (紀元 %u) 的兩階段狀態檔"
 
-#: access/transam/twophase.c:2274
+#: access/transam/twophase.c:2283
 #, c-format
 msgid "removing future two-phase state from memory for transaction %u of epoch %u"
 msgstr "正在從記憶體移除未來交易 %u (紀元 %u) 的兩階段狀態"
 
-#: access/transam/twophase.c:2300
+#: access/transam/twophase.c:2309
 #, c-format
 msgid "corrupted two-phase state file for transaction %u of epoch %u"
 msgstr "交易 %u (紀元 %u) 的兩階段狀態檔已損毀"
 
-#: access/transam/twophase.c:2306
+#: access/transam/twophase.c:2315
 #, c-format
 msgid "corrupted two-phase state in memory for transaction %u of epoch %u"
 msgstr "交易 %u (紀元 %u) 在記憶體中的兩階段狀態已損毀"
 
 # access/transam/xlog.c:1944 access/transam/xlog.c:5453
 # access/transam/xlog.c:5607 postmaster/postmaster.c:3504
-#: access/transam/twophase.c:2607
+#: access/transam/twophase.c:2616
 #, c-format
 msgid "could not recover two-phase state file for transaction %u"
 msgstr "無法復原交易 %u 的兩階段狀態檔"
 
-#: access/transam/twophase.c:2609
+#: access/transam/twophase.c:2618
 #, c-format
 msgid "Two-phase state file has been found in WAL record %X/%08X, but this transaction has already been restored from disk."
 msgstr "已在 WAL 記錄 %X/%08X 中找到兩階段狀態檔案，但此交易已從磁碟還原。"
 
 # utils/fmgr/dfmgr.c:107 utils/fmgr/dfmgr.c:209 utils/fmgr/dfmgr.c:263
-#: access/transam/twophase.c:2617 storage/file/fd.c:515 utils/fmgr/dfmgr.c:214
+#: access/transam/twophase.c:2626 storage/file/fd.c:515 utils/fmgr/dfmgr.c:214
 #, c-format
 msgid "could not access file \"%s\": %m"
 msgstr "無法存取檔案 \"%s\": %m"
@@ -6392,7 +6392,7 @@ msgid "WAL level not sufficient for making an online backup"
 msgstr "產生線上備份的 WAL 等級不足"
 
 #: access/transam/xlog.c:9036 access/transam/xlog.c:9366
-#: access/transam/xlogfuncs.c:279 commands/subscriptioncmds.c:3306
+#: access/transam/xlogfuncs.c:279 commands/subscriptioncmds.c:3316
 #, c-format
 msgid "\"wal_level\" must be set to \"replica\" or \"logical\" at server start."
 msgstr "伺服器啟動時必須將 \"wal_level\" 設為 \"replica\" 或 \"logical\"。"
@@ -10800,8 +10800,8 @@ msgstr ", \"%s\""
 # commands/user.c:899 commands/user.c:1012 commands/user.c:1104
 # commands/user.c:1233 commands/variable.c:664 utils/cache/lsyscache.c:2064
 # utils/init/miscinit.c:335
-#: catalog/pg_subscription.c:218 commands/subscriptioncmds.c:2044
-#: commands/subscriptioncmds.c:2403
+#: catalog/pg_subscription.c:218 commands/subscriptioncmds.c:2054
+#: commands/subscriptioncmds.c:2413
 #, c-format
 msgid "subscription owner \"%s\" does not have permission on foreign server \"%s\""
 msgstr "訂閱擁有者 \"%1$s\" 對外部伺服器 \"%2$s\" 的權限不足"
@@ -11059,14 +11059,14 @@ msgstr "必須是超級使用者才能重新命名 %s"
 
 #: commands/alter.c:250 commands/subscriptioncmds.c:720
 #: commands/subscriptioncmds.c:1694 commands/subscriptioncmds.c:1769
-#: commands/subscriptioncmds.c:2797
+#: commands/subscriptioncmds.c:2807
 #, c-format
 msgid "password_required=false is superuser-only"
 msgstr "password_required=false 僅限超級使用者使用"
 
 #: commands/alter.c:251 commands/subscriptioncmds.c:721
 #: commands/subscriptioncmds.c:1695 commands/subscriptioncmds.c:1770
-#: commands/subscriptioncmds.c:2798
+#: commands/subscriptioncmds.c:2808
 #, c-format
 msgid "Subscriptions with the password_required option set to false may only be created or modified by the superuser."
 msgstr "只有超級使用者才能建立或修改 password_required 選項設為 false 的訂閱。"
@@ -11335,7 +11335,7 @@ msgstr "不能重新整理預設定序的版本"
 # rewrite/rewriteDefine.c:258
 #. translator: %s is an SQL command
 #. translator: %s is an SQL ALTER command
-#: commands/collationcmds.c:448 commands/subscriptioncmds.c:2174
+#: commands/collationcmds.c:448 commands/subscriptioncmds.c:2184
 #: commands/tablecmds.c:8749 commands/tablecmds.c:8759
 #: commands/tablecmds.c:8761 commands/tablecmds.c:17434
 #: commands/tablecmds.c:20981 commands/tablecmds.c:21002
@@ -11729,7 +11729,7 @@ msgstr "COPY 中不能使用產生欄位。"
 #: commands/tablecmds.c:3986 parser/parse_relation.c:3821
 #: parser/parse_relation.c:3831 parser/parse_relation.c:3849
 #: parser/parse_relation.c:3856 parser/parse_relation.c:3870
-#: utils/adt/tsvector_op.c:2879
+#: utils/adt/tsvector_op.c:2880
 #, c-format
 msgid "column \"%s\" does not exist"
 msgstr "欄位 \"%s\" 不存在"
@@ -15927,7 +15927,7 @@ msgid "Foreign-data wrapper must be defined with CONNECTION specified."
 msgstr "定義外部資料包裝器時必須指定 CONNECTION。"
 
 #: commands/subscriptioncmds.c:925 commands/subscriptioncmds.c:1096
-#: commands/subscriptioncmds.c:1365 commands/subscriptioncmds.c:2341
+#: commands/subscriptioncmds.c:1365 commands/subscriptioncmds.c:2351
 #, c-format
 msgid "subscription \"%s\" could not connect to the publisher: %s"
 msgstr "訂閱 \"%1$s\" 無法連線到發布伺服器: %2$s"
@@ -15965,8 +15965,8 @@ msgstr "不能為沒有槽名稱的訂閱設定選項 \"%s\""
 
 # utils/adt/acl.c:1875 utils/adt/regproc.c:117 utils/adt/regproc.c:138
 # utils/adt/regproc.c:290
-#: commands/subscriptioncmds.c:1568 commands/subscriptioncmds.c:2457
-#: commands/subscriptioncmds.c:2863 utils/cache/lsyscache.c:4018
+#: commands/subscriptioncmds.c:1568 commands/subscriptioncmds.c:2467
+#: commands/subscriptioncmds.c:2873 utils/cache/lsyscache.c:4018
 #, c-format
 msgid "subscription \"%s\" does not exist"
 msgstr "訂閱 \"%s\" 不存在"
@@ -15987,7 +15987,7 @@ msgstr "不能同時修改 \"slot_name\" 和 \"two_phase\""
 msgid "cannot alter \"two_phase\" when logical replication worker is still running"
 msgstr "邏輯複寫工作行程仍在執行時，不能修改 \"two_phase\""
 
-#: commands/subscriptioncmds.c:1825 commands/subscriptioncmds.c:1917
+#: commands/subscriptioncmds.c:1825 commands/subscriptioncmds.c:1927
 #, c-format
 msgid "Try again after some time."
 msgstr "稍後重試。"
@@ -16003,60 +16003,65 @@ msgstr "存在預備交易時，不能停用 \"two_phase\""
 msgid "Resolve these transactions and try again."
 msgstr "先處理完這些交易，然後重試。"
 
-#: commands/subscriptioncmds.c:1915
+#: commands/subscriptioncmds.c:1876
+#, c-format
+msgid "\"slot_name\" and \"failover\" cannot be altered at the same time"
+msgstr "不能同時修改 \"slot_name\" 和 \"failover\""
+
+#: commands/subscriptioncmds.c:1925
 #, c-format
 msgid "cannot alter option \"%s\" when logical replication worker is still running"
 msgstr "邏輯複寫工作行程仍在執行時，不能修改選項 \"%s\""
 
-#: commands/subscriptioncmds.c:1989
+#: commands/subscriptioncmds.c:1999
 #, c-format
 msgid "cannot enable subscription that does not have a slot name"
 msgstr "不能啟用沒有槽名稱的訂閱"
 
-#: commands/subscriptioncmds.c:2124 commands/subscriptioncmds.c:2172
+#: commands/subscriptioncmds.c:2134 commands/subscriptioncmds.c:2182
 #, c-format
 msgid "ALTER SUBSCRIPTION with refresh is not allowed for disabled subscriptions"
 msgstr "已停用的訂閱不允許使用帶重新整理的 ALTER SUBSCRIPTION"
 
-#: commands/subscriptioncmds.c:2125
+#: commands/subscriptioncmds.c:2135
 #, c-format
 msgid "Use ALTER SUBSCRIPTION ... SET PUBLICATION ... WITH (refresh = false)."
 msgstr "使用 ALTER SUBSCRIPTION ... SET PUBLICATION ... WITH (refresh = false)。"
 
-#: commands/subscriptioncmds.c:2134 commands/subscriptioncmds.c:2186
+#: commands/subscriptioncmds.c:2144 commands/subscriptioncmds.c:2196
 #, c-format
 msgid "ALTER SUBSCRIPTION with refresh and copy_data is not allowed when two_phase is enabled"
 msgstr "啟用 two_phase 時，不允許在 ALTER SUBSCRIPTION 中同時啟用 refresh 和 copy_data"
 
-#: commands/subscriptioncmds.c:2135
+#: commands/subscriptioncmds.c:2145
 #, c-format
 msgid "Use ALTER SUBSCRIPTION ... SET PUBLICATION with refresh = false, or with copy_data = false, or use DROP/CREATE SUBSCRIPTION."
 msgstr "使用帶有 refresh = false 或 copy_data = false 的 ALTER SUBSCRIPTION ... SET PUBLICATION，或使用 DROP/CREATE SUBSCRIPTION。"
 
 #. translator: %s is an SQL ALTER command
-#: commands/subscriptioncmds.c:2188
+#: commands/subscriptioncmds.c:2198
 #, c-format
 msgid "Use %s with refresh = false, or with copy_data = false, or use DROP/CREATE SUBSCRIPTION."
 msgstr "使用帶有 refresh = false 或 copy_data = false 的 %s，或使用 DROP/CREATE SUBSCRIPTION。"
 
 #  translator: %s is a SQL statement name
 # executor/functions.c:117
-#: commands/subscriptioncmds.c:2211 commands/subscriptioncmds.c:2250
+#: commands/subscriptioncmds.c:2221 commands/subscriptioncmds.c:2260
 #, c-format
 msgid "%s is not allowed for disabled subscriptions"
 msgstr "已停用的訂閱不允許執行 %s"
 
-#: commands/subscriptioncmds.c:2234
+#: commands/subscriptioncmds.c:2244
 #, c-format
 msgid "ALTER SUBSCRIPTION ... REFRESH PUBLICATION with copy_data is not allowed when two_phase is enabled"
 msgstr "啟用 two_phase 時，不允許在 ALTER SUBSCRIPTION ... REFRESH PUBLICATION 中啟用 copy_data"
 
-#: commands/subscriptioncmds.c:2235
+#: commands/subscriptioncmds.c:2245
 #, c-format
 msgid "Use ALTER SUBSCRIPTION ... REFRESH PUBLICATION with copy_data = false, or use DROP/CREATE SUBSCRIPTION."
 msgstr "使用帶有 copy_data = false 的 ALTER SUBSCRIPTION ... REFRESH PUBLICATION，或使用 DROP/CREATE SUBSCRIPTION。"
 
-#: commands/subscriptioncmds.c:2282
+#: commands/subscriptioncmds.c:2292
 #, c-format
 msgid "skip WAL location (LSN %X/%08X) must be greater than origin LSN %X/%08X"
 msgstr "要跳過的 WAL 位置 (LSN %X/%08X) 必須大於複寫來源 LSN %X/%08X"
@@ -16064,173 +16069,173 @@ msgstr "要跳過的 WAL 位置 (LSN %X/%08X) 必須大於複寫來源 LSN %X/%0
 # catalog/pg_conversion.c:307 commands/comment.c:958
 # commands/conversioncmds.c:109 commands/conversioncmds.c:133
 # commands/conversioncmds.c:192
-#: commands/subscriptioncmds.c:2461
+#: commands/subscriptioncmds.c:2471
 #, c-format
 msgid "subscription \"%s\" does not exist, skipping"
 msgstr "訂閱 \"%s\" 不存在，跳過"
 
-#: commands/subscriptioncmds.c:2739
+#: commands/subscriptioncmds.c:2749
 #, c-format
 msgid "dropped replication slot \"%s\" on publisher"
 msgstr "已在發布伺服器上刪除複寫槽 \"%s\""
 
-#: commands/subscriptioncmds.c:2748 commands/subscriptioncmds.c:2756
+#: commands/subscriptioncmds.c:2758 commands/subscriptioncmds.c:2766
 #, c-format
 msgid "could not drop replication slot \"%s\" on publisher: %s"
 msgstr "無法在發布伺服器上刪除複寫槽 \"%s\": %s"
 
 # catalog/aclchk.c:1548 catalog/aclchk.c:1973 tcop/fastpath.c:230
-#: commands/subscriptioncmds.c:2896
+#: commands/subscriptioncmds.c:2906
 #, c-format
 msgid "subscription with OID %u does not exist"
 msgstr "OID 為 %u 的訂閱不存在"
 
 # fe-misc.c:610
 # fe-misc.c:701
-#: commands/subscriptioncmds.c:3031 commands/subscriptioncmds.c:3432
+#: commands/subscriptioncmds.c:3041 commands/subscriptioncmds.c:3442
 #, c-format
 msgid "could not receive list of replicated tables from the publisher: %s"
 msgstr "無法從發布伺服器接收參與複寫的資料表清單: %s"
 
-#: commands/subscriptioncmds.c:3070
+#: commands/subscriptioncmds.c:3080
 #, c-format
 msgid "subscription \"%s\" requested copy_data with origin = NONE but might copy data that had a different origin"
 msgstr "訂閱 \"%s\" 請求在 origin = NONE 時執行 copy_data，但可能複製來自其他來源的資料"
 
-#: commands/subscriptioncmds.c:3072 commands/subscriptioncmds.c:3081
+#: commands/subscriptioncmds.c:3082 commands/subscriptioncmds.c:3091
 #, c-format
 msgid "The subscription subscribes to a publication (%s) that contains tables that are written to by other subscriptions."
 msgid_plural "The subscription subscribes to publications (%s) that contain tables that are written to by other subscriptions."
 msgstr[0] "該訂閱所訂閱的發布 (%s) 包含由其他訂閱寫入的資料表。"
 
-#: commands/subscriptioncmds.c:3075
+#: commands/subscriptioncmds.c:3085
 #, c-format
 msgid "Verify that initial data copied from the publisher tables did not come from other origins."
 msgstr "確認從發布伺服器資料表複製的初始資料並非來自其他來源。"
 
-#: commands/subscriptioncmds.c:3079
+#: commands/subscriptioncmds.c:3089
 #, c-format
 msgid "subscription \"%s\" enabled retain_dead_tuples but might not reliably detect conflicts for changes from different origins"
 msgstr "訂閱 \"%s\" 已啟用 retain_dead_tuples，但可能無法可靠偵測來自不同來源的變更所產生的衝突"
 
-#: commands/subscriptioncmds.c:3084
+#: commands/subscriptioncmds.c:3094
 #, c-format
 msgid "Consider using origin = NONE or disabling retain_dead_tuples."
 msgstr "可考慮使用 origin = NONE 或停用 retain_dead_tuples。"
 
 # fe-misc.c:610
 # fe-misc.c:701
-#: commands/subscriptioncmds.c:3170
+#: commands/subscriptioncmds.c:3180
 #, c-format
 msgid "could not receive list of replicated sequences from the publisher: %s"
 msgstr "無法從發布伺服器接收參與複寫的序列清單: %s"
 
-#: commands/subscriptioncmds.c:3202
+#: commands/subscriptioncmds.c:3212
 #, c-format
 msgid "subscription \"%s\" requested origin = NONE but might synchronize sequence values that had a different origin"
 msgstr "訂閱 \"%s\" 已請求 origin = NONE，但可能同步來自其他來源的序列值"
 
-#: commands/subscriptioncmds.c:3204
+#: commands/subscriptioncmds.c:3214
 #, c-format
 msgid "The subscription subscribes to a publication (%s) that contains sequences that are synchronized from other subscriptions."
 msgid_plural "The subscription subscribes to publications (%s) that contain sequences that are synchronized from other subscriptions."
 msgstr[0] "該訂閱所訂閱的發布 (%s) 包含從其他訂閱同步的序列。"
 
-#: commands/subscriptioncmds.c:3207
+#: commands/subscriptioncmds.c:3217
 #, c-format
 msgid "Verify that the initial values copied from the publisher sequences did not come from other origins."
 msgstr "確認從發布伺服器序列複製的初始值並非來自其他來源。"
 
-#: commands/subscriptioncmds.c:3242
+#: commands/subscriptioncmds.c:3252
 #, c-format
 msgid "cannot enable retain_dead_tuples if the publisher is running a version earlier than PostgreSQL 19"
 msgstr "發布伺服器執行的版本早於 PostgreSQL 19 時，不能啟用 retain_dead_tuples"
 
 # fe-exec.c:2204
-#: commands/subscriptioncmds.c:3249
+#: commands/subscriptioncmds.c:3259
 #, c-format
 msgid "could not obtain recovery progress from the publisher: %s"
 msgstr "無法從發布伺服器取得復原進度: %s"
 
-#: commands/subscriptioncmds.c:3261
+#: commands/subscriptioncmds.c:3271
 #, c-format
 msgid "cannot enable retain_dead_tuples if the publisher is in recovery"
 msgstr "發布伺服器處於復原狀態時，不能啟用 retain_dead_tuples"
 
-#: commands/subscriptioncmds.c:3305
+#: commands/subscriptioncmds.c:3315
 #, c-format
 msgid "\"wal_level\" is insufficient to create the replication slot required by retain_dead_tuples"
 msgstr "\"wal_level\" 不足以建立 retain_dead_tuples 所需的複寫槽"
 
-#: commands/subscriptioncmds.c:3311
+#: commands/subscriptioncmds.c:3321
 #, c-format
 msgid "commit timestamp and origin data required for detecting conflicts won't be retained"
 msgstr "不會保留偵測衝突所需的提交時間戳記和複寫來源資料"
 
-#: commands/subscriptioncmds.c:3312
+#: commands/subscriptioncmds.c:3322
 #, c-format
 msgid "Consider setting \"%s\" to true."
 msgstr "可考慮將 \"%s\" 設定為 true。"
 
-#: commands/subscriptioncmds.c:3318
+#: commands/subscriptioncmds.c:3328
 #, c-format
 msgid "deleted rows to detect conflicts would not be removed until the subscription is enabled"
 msgstr "為偵測衝突而保留的已刪除資料列，在啟用訂閱之前不會被刪除"
 
 # commands/dbcommands.c:139
-#: commands/subscriptioncmds.c:3320
+#: commands/subscriptioncmds.c:3330
 #, c-format
 msgid "Consider setting %s to false."
 msgstr "可考慮將 %s 設定為 false。"
 
-#: commands/subscriptioncmds.c:3327
+#: commands/subscriptioncmds.c:3337
 #, c-format
 msgid "max_retention_duration is ineffective when retain_dead_tuples is disabled"
 msgstr "停用 retain_dead_tuples 時，max_retention_duration 不起作用"
 
-#: commands/subscriptioncmds.c:3460 replication/logical/tablesync.c:851
+#: commands/subscriptioncmds.c:3470 replication/logical/tablesync.c:851
 #: replication/pgoutput/pgoutput.c:1191
 #, c-format
 msgid "cannot use different column lists for table \"%s.%s\" in different publications"
 msgstr "不能在不同發布中為資料表 \"%s.%s\" 使用不同的欄位清單"
 
-#: commands/subscriptioncmds.c:3510
+#: commands/subscriptioncmds.c:3520
 #, c-format
 msgid "could not connect to publisher when attempting to drop replication slot \"%s\": %s"
 msgstr "嘗試刪除複寫槽 \"%s\" 時無法連線到發布伺服器: %s"
 
 #. translator: %s is an SQL ALTER command
-#: commands/subscriptioncmds.c:3513
+#: commands/subscriptioncmds.c:3523
 #, c-format
 msgid "Use %s to disable the subscription, and then use %s to disassociate it from the slot."
 msgstr "使用 %s 停用訂閱，然後使用 %s 解除訂閱與複寫槽的關聯。"
 
 # commands/copy.c:2716 parser/parse_target.c:648 parser/parse_target.c:658
-#: commands/subscriptioncmds.c:3544
+#: commands/subscriptioncmds.c:3554
 #, c-format
 msgid "publication name \"%s\" used more than once"
 msgstr "多次使用發布名稱 \"%s\""
 
 # commands/aggregatecmds.c:264 commands/functioncmds.c:699
-#: commands/subscriptioncmds.c:3588
+#: commands/subscriptioncmds.c:3598
 #, c-format
 msgid "publication \"%s\" is already in subscription \"%s\""
 msgstr "發布 \"%s\" 已包含在訂閱 \"%s\" 中"
 
 # catalog/namespace.c:200 utils/adt/regproc.c:837
-#: commands/subscriptioncmds.c:3602
+#: commands/subscriptioncmds.c:3612
 #, c-format
 msgid "publication \"%s\" is not in subscription \"%s\""
 msgstr "發布 \"%s\" 不在訂閱 \"%s\" 中"
 
 # sql_help.h:45
-#: commands/subscriptioncmds.c:3613
+#: commands/subscriptioncmds.c:3623
 #, c-format
 msgid "cannot drop all the publications from a subscription"
 msgstr "不能從訂閱中移除全部發布"
 
 # utils/misc/guc.c:3419
-#: commands/subscriptioncmds.c:3670
+#: commands/subscriptioncmds.c:3680
 #, c-format
 msgid "%s requires a Boolean value or \"parallel\""
 msgstr "%s 需要布林值或 \"parallel\""
@@ -20228,8 +20233,8 @@ msgid "no value found for parameter %d"
 msgstr "未發現參數 %d 的值"
 
 #: executor/execExpr.c:667 executor/execExpr.c:674 executor/execExpr.c:680
-#: executor/execExprInterp.c:5553 executor/execExprInterp.c:5570
-#: executor/execExprInterp.c:5669 executor/nodeModifyTable.c:229
+#: executor/execExprInterp.c:5569 executor/execExprInterp.c:5586
+#: executor/execExprInterp.c:5685 executor/nodeModifyTable.c:229
 #: executor/nodeModifyTable.c:248 executor/nodeModifyTable.c:265
 #: executor/nodeModifyTable.c:275 executor/nodeModifyTable.c:285
 #, c-format
@@ -20247,7 +20252,7 @@ msgstr "查詢的欄位過多。"
 msgid "Query provides a value for a dropped column at ordinal position %d."
 msgstr "查詢在序數位置 %d 提供已捨棄欄位的值。"
 
-#: executor/execExpr.c:681 executor/execExprInterp.c:5571
+#: executor/execExpr.c:681 executor/execExprInterp.c:5587
 #: executor/nodeModifyTable.c:276
 #, c-format
 msgid "Table has type %s at ordinal position %d, but query expects %s."
@@ -20300,13 +20305,13 @@ msgid "set-valued function called in context that cannot accept a set"
 msgstr "在不能接受集合的情境中呼叫傳回集合的函式"
 
 # parser/parse_node.c:95
-#: executor/execExpr.c:3264 parser/parse_node.c:272 parser/parse_node.c:322
+#: executor/execExpr.c:3279 parser/parse_node.c:272 parser/parse_node.c:322
 #, c-format
 msgid "cannot subscript type %s because it does not support subscripting"
 msgstr "不能對型別 %s 使用下標，因為該型別不支援下標操作"
 
 # describe.c:117
-#: executor/execExpr.c:3392 executor/execExpr.c:3414
+#: executor/execExpr.c:3407 executor/execExpr.c:3429
 #, c-format
 msgid "type %s does not support subscripted assignment"
 msgstr "型別 %s 不支援下標指派"
@@ -20400,13 +20405,13 @@ msgstr "未找到指定路徑對應的 SQL/JSON 項"
 msgid "could not coerce %s expression (%s) to the RETURNING type"
 msgstr "無法將 %s 運算式 (%s) 轉換為 RETURNING 型別"
 
-#: executor/execExprInterp.c:5554
+#: executor/execExprInterp.c:5570
 #, c-format
 msgid "Table row contains %d attribute, but query expects %d."
 msgid_plural "Table row contains %d attributes, but query expects %d."
 msgstr[0] "資料表資料列包含 %d 個屬性，但是查詢預期 %d 個。"
 
-#: executor/execExprInterp.c:5670 executor/execSRF.c:1051
+#: executor/execExprInterp.c:5686 executor/execSRF.c:1051
 #, c-format
 msgid "Physical storage mismatch on dropped attribute at ordinal position %d."
 msgstr "序數位置 %d 上已捨棄之屬性的實體儲存不符。"
@@ -38188,47 +38193,47 @@ msgid "weight array may not contain nulls"
 msgstr "權重陣列不得包含 NULL"
 
 # parser/parse_expr.c:492
-#: utils/adt/tsvector_op.c:2621
+#: utils/adt/tsvector_op.c:2622
 #, c-format
 msgid "ts_stat query must return one tsvector column"
 msgstr "ts_stat 查詢必須傳回一個 tsvector 欄位"
 
 # commands/indexcmds.c:461 commands/tablecmds.c:1299 parser/parse_expr.c:1084
-#: utils/adt/tsvector_op.c:2814
+#: utils/adt/tsvector_op.c:2815
 #, c-format
 msgid "tsvector column \"%s\" does not exist"
 msgstr "tsvector 欄位 \"%s\" 不存在"
 
 # commands/tablecmds.c:4647
-#: utils/adt/tsvector_op.c:2821
+#: utils/adt/tsvector_op.c:2822
 #, c-format
 msgid "column \"%s\" is not of tsvector type"
 msgstr "欄位 \"%s\" 不是 tsvector 型別"
 
 # commands/indexcmds.c:461 commands/tablecmds.c:1299 parser/parse_expr.c:1084
-#: utils/adt/tsvector_op.c:2833
+#: utils/adt/tsvector_op.c:2834
 #, c-format
 msgid "configuration column \"%s\" does not exist"
 msgstr "組態欄位 \"%s\" 不存在"
 
 # commands/indexcmds.c:461 commands/tablecmds.c:1299 parser/parse_expr.c:1084
-#: utils/adt/tsvector_op.c:2839
+#: utils/adt/tsvector_op.c:2840
 #, c-format
 msgid "column \"%s\" is not of regconfig type"
 msgstr "欄位 \"%s\" 不是 regconfig 型別"
 
-#: utils/adt/tsvector_op.c:2846
+#: utils/adt/tsvector_op.c:2847
 #, c-format
 msgid "configuration column \"%s\" must not be null"
 msgstr "組態欄位 \"%s\" 不可以是 NULL"
 
-#: utils/adt/tsvector_op.c:2859
+#: utils/adt/tsvector_op.c:2860
 #, c-format
 msgid "text search configuration name \"%s\" must be schema-qualified"
 msgstr "文字搜尋組態名稱 \"%s\" 必須是 schema 限定名稱"
 
 # commands/tablecmds.c:3115
-#: utils/adt/tsvector_op.c:2884
+#: utils/adt/tsvector_op.c:2885
 #, c-format
 msgid "column \"%s\" is not of a character type"
 msgstr "欄位 \"%s\" 不是字元型別"

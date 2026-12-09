@@ -18,7 +18,7 @@ import poio
 
 BRANCHES = [('master', 19), ('REL_18_STABLE', 18), ('REL_17_STABLE', 17),
             ('REL_16_STABLE', 16), ('REL_15_STABLE', 15), ('REL_14_STABLE', 14)]
-EXPECTED = {'master': (28, 12711), 'REL_18_STABLE': (28, 12152), 'REL_17_STABLE': (28, 11563),
+EXPECTED = {'master': (28, 12712), 'REL_18_STABLE': (28, 12153), 'REL_17_STABLE': (28, 11564),
             'REL_16_STABLE': (26, 10710), 'REL_15_STABLE': (26, 10517), 'REL_14_STABLE': (26, 10178)}
 HEADER = {
     'Report-Msgid-Bugs-To': 'pgsql-bugs@lists.postgresql.org',

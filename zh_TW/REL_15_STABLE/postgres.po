@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postgres (PostgreSQL) 15\n"
 "Report-Msgid-Bugs-To: pgsql-bugs@lists.postgresql.org\n"
-"POT-Creation-Date: 2026-12-03 18:43+0000\n"
+"POT-Creation-Date: 2026-12-08 17:13+0000\n"
 "PO-Revision-Date: 2026-12-04 07:02+0800\n"
 "Last-Translator: Ruohang Feng <rh@vonng.com>\n"
 "Language-Team: Chinese (Traditional) <pgsql-translators@postgresql.org>\n"
@@ -834,7 +834,7 @@ msgstr "索引 \"%s\" 不是有效的"
 
 # utils/adt/pseudotypes.c:94
 #: access/brin/brin_bloom.c:754 access/brin/brin_bloom.c:796
-#: access/brin/brin_minmax_multi.c:3003 access/brin/brin_minmax_multi.c:3146
+#: access/brin/brin_minmax_multi.c:3013 access/brin/brin_minmax_multi.c:3156
 #: statistics/dependencies.c:663 statistics/dependencies.c:716
 #: statistics/mcv.c:1501 statistics/mcv.c:1532 statistics/mvdistinct.c:357
 #: statistics/mvdistinct.c:410 utils/adt/pseudotypes.c:43
@@ -1445,7 +1445,7 @@ msgstr "無法寫入檔案 \"%s\": %m"
 # access/transam/xlog.c:1944 access/transam/xlog.c:5453
 # access/transam/xlog.c:5607 postmaster/postmaster.c:3504
 #: access/heap/rewriteheap.c:1259 access/transam/twophase.c:1714
-#: access/transam/twophase.c:1918 access/transam/xlogarchive.c:119
+#: access/transam/twophase.c:1927 access/transam/xlogarchive.c:119
 #: access/transam/xlogarchive.c:436 postmaster/postmaster.c:1158
 #: postmaster/syslogger.c:1540 replication/logical/origin.c:575
 #: replication/logical/reorderbuffer.c:4702
@@ -2247,12 +2247,12 @@ msgstr "將 max_prepared_transactions 設為非零值。"
 msgid "transaction identifier \"%s\" is already in use"
 msgstr "交易識別字 \"%s\" 已在使用中"
 
-#: access/transam/twophase.c:423 access/transam/twophase.c:2566
+#: access/transam/twophase.c:423 access/transam/twophase.c:2575
 #, c-format
 msgid "maximum number of prepared transactions reached"
 msgstr "達到預備交易數目上限"
 
-#: access/transam/twophase.c:424 access/transam/twophase.c:2567
+#: access/transam/twophase.c:424 access/transam/twophase.c:2576
 #, c-format
 msgid "Increase max_prepared_transactions (currently %d)."
 msgstr "增加 max_prepared_transactions (目前是 %d)。"
@@ -2373,66 +2373,66 @@ msgstr "%X/%X 處的 WAL 中不存在預期的兩階段狀態資料"
 msgid "could not recreate file \"%s\": %m"
 msgstr "無法重新建立檔案 \"%s\": %m"
 
-#: access/transam/twophase.c:1883
+#: access/transam/twophase.c:1892
 #, c-format
 msgid "%u two-phase state file was written for a long-running prepared transaction"
 msgid_plural "%u two-phase state files were written for long-running prepared transactions"
 msgstr[0] "已為長時間處於預備狀態的交易寫入 %u 個兩階段狀態檔"
 
 # access/transam/xlog.c:3965
-#: access/transam/twophase.c:2129
+#: access/transam/twophase.c:2138
 #, c-format
 msgid "recovering prepared transaction %u from shared memory"
 msgstr "正在從共用記憶體復原交易 %u 的預備狀態"
 
 # access/transam/xlog.c:2163
-#: access/transam/twophase.c:2222
+#: access/transam/twophase.c:2231
 #, c-format
 msgid "removing stale two-phase state file for transaction %u"
 msgstr "正在刪除交易 %u 遺留的兩階段狀態檔案"
 
 # access/transam/xlog.c:2163
-#: access/transam/twophase.c:2229
+#: access/transam/twophase.c:2238
 #, c-format
 msgid "removing stale two-phase state from memory for transaction %u"
 msgstr "正在從記憶體移除交易 %u 遺留的兩階段狀態"
 
 # access/transam/xlog.c:2163
-#: access/transam/twophase.c:2242
+#: access/transam/twophase.c:2251
 #, c-format
 msgid "removing future two-phase state file for transaction %u"
 msgstr "正在刪除未來交易 %u 的兩階段狀態檔案"
 
 # access/transam/xlog.c:2163
-#: access/transam/twophase.c:2249
+#: access/transam/twophase.c:2258
 #, c-format
 msgid "removing future two-phase state from memory for transaction %u"
 msgstr "正在從記憶體移除未來交易 %u 的兩階段狀態"
 
-#: access/transam/twophase.c:2274
+#: access/transam/twophase.c:2283
 #, c-format
 msgid "corrupted two-phase state file for transaction %u"
 msgstr "交易 %u 的兩階段狀態檔案已損毀"
 
-#: access/transam/twophase.c:2279
+#: access/transam/twophase.c:2288
 #, c-format
 msgid "corrupted two-phase state in memory for transaction %u"
 msgstr "交易 %u 在記憶體中的兩階段狀態已損毀"
 
 # access/transam/xlog.c:1944 access/transam/xlog.c:5453
 # access/transam/xlog.c:5607 postmaster/postmaster.c:3504
-#: access/transam/twophase.c:2549
+#: access/transam/twophase.c:2558
 #, c-format
 msgid "could not recover two-phase state file for transaction %u"
 msgstr "無法復原交易 %u 的兩階段狀態檔"
 
-#: access/transam/twophase.c:2551
+#: access/transam/twophase.c:2560
 #, c-format
 msgid "Two-phase state file has been found in WAL record %X/%X, but this transaction has already been restored from disk."
 msgstr "已在 WAL 記錄 %X/%X 中找到兩階段狀態檔案，但此交易已從磁碟還原。"
 
 # utils/fmgr/dfmgr.c:107 utils/fmgr/dfmgr.c:209 utils/fmgr/dfmgr.c:263
-#: access/transam/twophase.c:2559 jit/jit.c:205 utils/fmgr/dfmgr.c:209
+#: access/transam/twophase.c:2568 jit/jit.c:205 utils/fmgr/dfmgr.c:209
 #: utils/fmgr/dfmgr.c:415
 #, c-format
 msgid "could not access file \"%s\": %m"
@@ -8041,7 +8041,7 @@ msgstr "COPY 中不能使用產生欄位。"
 #: commands/copy.c:824 commands/indexcmds.c:1870 commands/statscmds.c:260
 #: commands/tablecmds.c:2420 commands/tablecmds.c:3076
 #: commands/tablecmds.c:3585 parser/parse_relation.c:3669
-#: parser/parse_relation.c:3689 utils/adt/tsvector_op.c:2713
+#: parser/parse_relation.c:3689 utils/adt/tsvector_op.c:2714
 #, c-format
 msgid "column \"%s\" does not exist"
 msgstr "欄位 \"%s\" 不存在"
@@ -30433,47 +30433,47 @@ msgid "weight array may not contain nulls"
 msgstr "權重陣列不得包含 NULL"
 
 # parser/parse_expr.c:492
-#: utils/adt/tsvector_op.c:2455
+#: utils/adt/tsvector_op.c:2456
 #, c-format
 msgid "ts_stat query must return one tsvector column"
 msgstr "ts_stat 查詢必須傳回一個 tsvector 欄位"
 
 # commands/indexcmds.c:461 commands/tablecmds.c:1299 parser/parse_expr.c:1084
-#: utils/adt/tsvector_op.c:2648
+#: utils/adt/tsvector_op.c:2649
 #, c-format
 msgid "tsvector column \"%s\" does not exist"
 msgstr "tsvector 欄位 \"%s\" 不存在"
 
 # commands/tablecmds.c:4647
-#: utils/adt/tsvector_op.c:2655
+#: utils/adt/tsvector_op.c:2656
 #, c-format
 msgid "column \"%s\" is not of tsvector type"
 msgstr "欄位 \"%s\" 不是 tsvector 型別"
 
 # commands/indexcmds.c:461 commands/tablecmds.c:1299 parser/parse_expr.c:1084
-#: utils/adt/tsvector_op.c:2667
+#: utils/adt/tsvector_op.c:2668
 #, c-format
 msgid "configuration column \"%s\" does not exist"
 msgstr "組態欄位 \"%s\" 不存在"
 
 # commands/indexcmds.c:461 commands/tablecmds.c:1299 parser/parse_expr.c:1084
-#: utils/adt/tsvector_op.c:2673
+#: utils/adt/tsvector_op.c:2674
 #, c-format
 msgid "column \"%s\" is not of regconfig type"
 msgstr "欄位 \"%s\" 不是 regconfig 型別"
 
-#: utils/adt/tsvector_op.c:2680
+#: utils/adt/tsvector_op.c:2681
 #, c-format
 msgid "configuration column \"%s\" must not be null"
 msgstr "組態欄位 \"%s\" 不可以是 NULL"
 
-#: utils/adt/tsvector_op.c:2693
+#: utils/adt/tsvector_op.c:2694
 #, c-format
 msgid "text search configuration name \"%s\" must be schema-qualified"
 msgstr "文字搜尋組態名稱 \"%s\" 必須是 schema 限定名稱"
 
 # commands/tablecmds.c:3115
-#: utils/adt/tsvector_op.c:2718
+#: utils/adt/tsvector_op.c:2719
 #, c-format
 msgid "column \"%s\" is not of a character type"
 msgstr "欄位 \"%s\" 不是字元型別"
@@ -34484,18 +34484,18 @@ msgid "cannot have more than %d runs for an external sort"
 msgstr "外部排序的有序段數量不能超過 %d"
 
 # utils/sort/tuplesort.c:2082
-#: utils/sort/tuplesort.c:4451
+#: utils/sort/tuplesort.c:4454
 #, c-format
 msgid "could not create unique index \"%s\""
 msgstr "無法建立唯一索引 \"%s\""
 
 # commands/user.c:1396
-#: utils/sort/tuplesort.c:4453
+#: utils/sort/tuplesort.c:4456
 #, c-format
 msgid "Key %s is duplicated."
 msgstr "鍵值 %s 重複。"
 
-#: utils/sort/tuplesort.c:4454
+#: utils/sort/tuplesort.c:4457
 #, c-format
 msgid "Duplicate keys exist."
 msgstr "存在重複的索引鍵。"
