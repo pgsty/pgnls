@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pg_basebackup (PostgreSQL) 19\n"
 "Report-Msgid-Bugs-To: pgsql-bugs@lists.postgresql.org\n"
-"POT-Creation-Date: 2026-12-03 21:48+0000\n"
+"POT-Creation-Date: 2026-12-08 16:18+0000\n"
 "PO-Revision-Date: 2026-11-04 08:45+0800\n"
 "Last-Translator: Ruohang Feng <rh@vonng.com>\n"
 "Language-Team: Chinese (Simplified) <pgsql-translators@postgresql.org>\n"
@@ -200,7 +200,7 @@ msgstr "无法打开目录 \"%s\": %m"
 msgid "could not read directory \"%s\": %m"
 msgstr "无法读取目录 \"%s\": %m"
 
-#: ../../common/file_utils.c:520 pg_basebackup.c:2334 walmethods.c:464
+#: ../../common/file_utils.c:520 pg_basebackup.c:2334 walmethods.c:473
 #, c-format
 msgid "could not rename file \"%s\" to \"%s\": %m"
 msgstr "无法把文件 \"%s\" 重命名为 \"%s\": %m"
@@ -314,7 +314,7 @@ msgstr "无法写入压缩文件 \"%s\": %s"
 msgid "could not close compressed file \"%s\": %m"
 msgstr "无法关闭压缩文件 \"%s\": %m"
 
-#: ../../fe_utils/astreamer_gzip.c:272 walmethods.c:884
+#: ../../fe_utils/astreamer_gzip.c:272 walmethods.c:893
 #, c-format
 msgid "could not initialize compression library"
 msgstr "无法初始化压缩库"
@@ -325,7 +325,7 @@ msgstr "无法初始化压缩库"
 msgid "could not decompress data: %s"
 msgstr "无法解压缩数据: %s"
 
-#: ../../fe_utils/astreamer_gzip.c:349 walmethods.c:759
+#: ../../fe_utils/astreamer_gzip.c:349 walmethods.c:768
 #, c-format
 msgid "could not reset compression stream"
 msgstr "无法重置压缩流"
@@ -2684,7 +2684,7 @@ msgstr "时间线结束后收到意外的结果集: 实际为 %d 行和 %d 个�
 msgid "could not parse next timeline's starting point \"%s\""
 msgstr "无法解析下一条时间线的起始位置 \"%s\""
 
-#: receivelog.c:795 receivelog.c:1050 walmethods.c:1210
+#: receivelog.c:795 receivelog.c:1050 walmethods.c:1219
 #, c-format
 msgid "could not fsync file \"%s\": %s"
 msgstr "无法对文件 \"%s\" 执行 fsync: %s"
@@ -2794,27 +2794,27 @@ msgstr "无法创建复制槽 \"%s\": 实际为 %d 行和 %d 个字段，预期�
 msgid "could not drop replication slot \"%s\": got %d rows and %d fields, expected %d rows and %d fields"
 msgstr "无法删除复制槽 \"%s\": 实际为 %d 行和 %d 个字段，预期为 %d 行和 %d 个字段"
 
-#: walmethods.c:730 walmethods.c:1273
+#: walmethods.c:739 walmethods.c:1282
 msgid "could not compress data"
 msgstr "无法压缩数据"
 
-#: walmethods.c:896
+#: walmethods.c:905
 msgid "implementation error: tar files can't have more than one open file"
 msgstr "实现错误: tar 文件不能有多个打开的文件"
 
-#: walmethods.c:911
+#: walmethods.c:920
 msgid "could not create tar header"
 msgstr "无法创建 tar 头部"
 
-#: walmethods.c:928 walmethods.c:969 walmethods.c:1175 walmethods.c:1188
+#: walmethods.c:937 walmethods.c:978 walmethods.c:1184 walmethods.c:1197
 msgid "could not change compression parameters"
 msgstr "无法更改压缩参数"
 
-#: walmethods.c:1060
+#: walmethods.c:1069
 msgid "unlink not supported with compression"
 msgstr "压缩模式下不支持 unlink"
 
-#: walmethods.c:1297
+#: walmethods.c:1306
 msgid "could not close compression stream"
 msgstr "无法关闭压缩流"
 
